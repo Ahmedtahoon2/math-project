@@ -1,0 +1,28 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import GlossaryBrowser from '@/components/GlossaryBrowser';
+
+const glossaryData = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'public/data/glossary.json'), 'utf8')
+);
+---
+
+<BaseLayout title="المعجم الرياضي ثنائي اللغة | MAT114">
+  <div data-pagefind-body class="mx-auto max-w-5xl space-y-6 pb-12">
+    <div class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5">
+      <span class="rounded-md bg-[var(--crimson-primary)] px-2.5 py-0.5 text-xs font-extrabold text-white">
+        {glossaryData.total} مصطلح علمي
+      </span>
+      <h1 class="mt-2 text-2xl font-extrabold text-[var(--text-primary)]">
+        المعجم الرياضي ثنائي اللغة (عربي / إنجليزي)
+      </h1>
+      <p class="mt-1 text-xs text-[var(--text-secondary)]">
+        كما يمكنك الضغط أو تمرير المؤشر فوق أي مصطلح إنجليزي مسطّر داخل صفحات الوحدات لقراءة معناه فوراً.
+      </p>
+    </div>
+
+    <GlossaryBrowser client:load terms={glossaryData.terms} />
+  </div>
+</BaseLayout>

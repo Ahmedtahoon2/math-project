@@ -1,0 +1,447 @@
+---
+import 'katex/dist/katex.min.css';
+import 'mafs/core.css';
+import 'mafs/font.css';
+import '@/styles/global.css';
+import CrimsonIntegralLogo from '@/components/CrimsonIntegralLogo.astro';
+import Sidebar from '@/components/Sidebar.astro';
+import type { TocHeading } from '@/lib/markdown';
+import { pwaInfo } from 'virtual:pwa-info';
+
+interface Props {
+  title: string;
+  description?: string;
+  activeSlug?: string;
+  toc?: TocHeading[];
+  hideSidebar?: boolean;
+  isPrintBook?: boolean;
+}
+
+const {
+  title,
+  description = 'منصة MAT114 الدراسية المتكاملة — الهندسة التحليلية والتفاضل 1',
+  activeSlug,
+  toc = [],
+  hideSidebar = false,
+  isPrintBook = false,
+} = Astro.props;
+
+const currentPath = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="ar" dir="rtl" data-print-book={isPrintBook ? 'true' : 'false'}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#8F1A1D" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {pwaInfo && <Fragment set:html={pwaInfo.webManifest.linkTag} />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>{title}</title>
+    <script is:inline>
+      (() => {
+        try {
+          const isPrint = document.documentElement.dataset.printBook === 'true';
+          const saved = localStorage.getItem('mat114_theme');
+          if (!isPrint && (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches))) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body class={isPrintBook ? 'book-print-root bg-white text-[#1F2937]' : 'min-h-screen flex flex-col'}>
+    {
+      !isPrintBook && (
+        <header class="print-hide sticky top-0 z-50 border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/95 backdrop-blur">
+          <div class="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-3 px-4">
+            <div class="flex items-center gap-3">
+              {!hideSidebar && (
+                <button
+                  id="sidebar-toggle-btn"
+                  type="button"
+                  class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border-subtle)] text-[var(--text-primary)] hover:border-[var(--crimson-primary)] lg:hidden"
+                  aria-label="فتح القائمة الجانبية"
+                >
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+                </button>
+              )}
+              <a href="/" class="flex items-center gap-2.5">
+                <CrimsonIntegralLogo size={36} variant="badge" />
+                <div class="leading-tight">
+                  <div class="text-sm font-extrabold tracking-tight text-[var(--text-primary)] sm:text-base">
+                    <bdi dir="ltr" class="en-term text-[var(--crimson-text)]">MAT114</bdi> المرجع الأكاديمي
+                  </div>
+                  <div class="hidden text-[11px] font-semibold text-[var(--text-muted)] sm:block">
+                    الهندسة التحليلية والتفاضل 1
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <button
+                id="pwa-install-btn"
+                type="button"
+                class="hidden items-center gap-1 rounded-lg border border-[#8F1A1D]/40 bg-[var(--crimson-tint)] px-2.5 py-1.5 text-xs font-extrabold text-[var(--crimson-text)] hover:bg-[#8F1A1D] hover:text-white"
+              >
+                تثبيت التطبيق
+              </button>
+              <span
+                id="offline-status-pill"
+                class="hidden items-center gap-1 rounded-lg border border-amber-500/40 bg-amber-50 dark:bg-amber-950/40 px-2.5 py-1 text-[11px] font-bold text-amber-700 dark:text-amber-300"
+              >
+                وضع عدم الاتصال
+              </span>
+              <button
+                id="search-open-btn"
+                type="button"
+                class="inline-flex items-center gap-2 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:border-[var(--crimson-primary)] hover:text-[var(--crimson-text)]"
+                title="بحث شامل (Ctrl+K)"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <span class="hidden sm:inline">بحث في المنهج</span>
+                <kbd dir="ltr" class="hidden rounded border border-[var(--border-strong)] px-1.5 py-0.5 text-[10px] font-mono sm:inline">Ctrl+K</kbd>
+              </button>
+
+              <button
+                id="sync-modal-open-btn"
+                type="button"
+                class="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-2.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:border-[var(--crimson-primary)] hover:text-[var(--crimson-text)]"
+                title="مزامنة التقدم والأخطاء (JSON)"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
+                <span class="hidden md:inline">مزامنة</span>
+              </button>
+
+              <button
+                id="theme-toggle-btn"
+                type="button"
+                class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] transition hover:border-[var(--crimson-primary)] hover:text-[var(--crimson-text)]"
+                aria-label="تبديل المظهر الفاتح/الداكن"
+              >
+                <svg class="hidden dark:block" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                <svg class="block dark:hidden" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              </button>
+            </div>
+          </div>
+        </header>
+      )
+    }
+
+    <div class={isPrintBook ? '' : 'mx-auto flex w-full max-w-[1440px] flex-1'}>
+      {!hideSidebar && !isPrintBook && <Sidebar activeSlug={activeSlug} currentPath={currentPath} toc={toc} />}
+
+      <main class={isPrintBook ? 'w-full' : 'min-w-0 flex-1 px-4 py-6 sm:px-6 lg:px-10'}>
+        <slot />
+      </main>
+    </div>
+
+    {
+      !isPrintBook && (
+        <div
+          id="sidebar-backdrop"
+          class="fixed inset-0 z-30 hidden bg-black/45 lg:hidden"
+        ></div>
+      )
+    }
+
+    <!-- Global Search Modal (Pagefind) -->
+    {
+      !isPrintBook && (
+        <div
+          id="search-modal"
+          class="print-hide fixed inset-0 z-50 hidden items-start justify-center bg-black/50 p-4 pt-16 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          aria-label="البحث في المنهج"
+        >
+          <div class="w-full max-w-2xl rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-4 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
+              <span class="text-sm font-extrabold text-[var(--crimson-text)]">البحث الشامل في وحدات MAT114</span>
+              <button id="search-close-btn" type="button" class="rounded-lg px-2 py-1 text-xs font-bold text-[var(--text-muted)] hover:bg-[var(--bg-surface)]">ESC</button>
+            </div>
+            <input
+              id="pagefind-input"
+              type="search"
+              placeholder="ابحث بالعربية أو الإنجليزية (مثلاً: Derivative، النهاية، التوازي، Asymptote)..."
+              class="mt-3 w-full rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] focus:border-[#8F1A1D] focus:outline-none"
+            />
+            <div id="pagefind-container" class="mt-3 max-h-[58vh] space-y-2 overflow-y-auto text-xs">
+              <div class="py-6 text-center text-[var(--text-muted)]">اكتب كلمة للبحث في جميع الوحدات العشر والمعجم.</div>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    <!-- Cross-Device JSON Sync Modal -->
+    {
+      !isPrintBook && (
+        <div
+          id="sync-modal"
+          class="print-hide fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
+          role="dialog"
+          aria-modal="true"
+          aria-label="مزامنة التقدم بين الأجهزة"
+        >
+          <div class="w-full max-w-lg rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-5 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
+              <h3 class="text-base font-extrabold text-[var(--crimson-text)]">نسخ احتياطي ومزامنة التقدم (JSON)</h3>
+              <button id="sync-modal-close-btn" type="button" class="rounded-lg px-2 py-1 text-xs font-bold text-[var(--text-muted)] hover:bg-[var(--bg-surface)]">إغلاق</button>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-[var(--text-secondary)]">
+              يمكنك تصدير جميع بياناتك (الوحدات المكتملة، العلامات المرجعية، وبنك الأخطاء) كملف JSON ونقلها بسهولة بين الهاتف واللابتوب.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2.5">
+              <button id="sync-export-btn" type="button" class="rounded-lg bg-[var(--crimson-primary)] px-4 py-2 text-xs font-bold text-white hover:bg-[var(--crimson-hover)]">
+                تصدير ملف المزامنة (.json)
+              </button>
+              <label class="cursor-pointer rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2 text-xs font-bold text-[var(--text-primary)] hover:border-[var(--crimson-primary)]">
+                استيراد ملف JSON
+                <input id="sync-import-input" type="file" accept="application/json,.json" class="hidden" />
+              </label>
+            </div>
+            <div id="sync-status-msg" class="mt-3 text-xs font-semibold text-emerald-600 dark:text-emerald-400"></div>
+          </div>
+        </div>
+      )
+    }
+
+    <script is:inline>
+      (() => {
+        // Theme toggle
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        themeBtn?.addEventListener('click', () => {
+          const isDark = document.documentElement.classList.toggle('dark');
+          localStorage.setItem('mat114_theme', isDark ? 'dark' : 'light');
+        });
+
+        // Mobile sidebar drawer
+        const sidebar = document.getElementById('app-sidebar');
+        const backdrop = document.getElementById('sidebar-backdrop');
+        const toggleBtn = document.getElementById('sidebar-toggle-btn');
+        const closeSidebar = () => {
+          sidebar?.classList.add('translate-x-full');
+          backdrop?.classList.add('hidden');
+        };
+        toggleBtn?.addEventListener('click', () => {
+          const open = sidebar?.classList.contains('translate-x-full');
+          if (open) {
+            sidebar?.classList.remove('translate-x-full');
+            backdrop?.classList.remove('hidden');
+          } else {
+            closeSidebar();
+          }
+        });
+        backdrop?.addEventListener('click', closeSidebar);
+
+        // Progress sync in sidebar
+        function refreshProgressUI() {
+          try {
+            const completed = JSON.parse(localStorage.getItem('mat114_completed_modules') || '[]');
+            const set = new Set(completed.map(String));
+            document.querySelectorAll('[data-module-check]').forEach((el) => {
+              const num = el.getAttribute('data-module-check');
+              if (num && set.has(num)) el.classList.remove('hidden');
+              else el.classList.add('hidden');
+            });
+            const count = set.size;
+            const txt = document.getElementById('sidebar-progress-text');
+            const bar = document.getElementById('sidebar-progress-bar');
+            if (txt) txt.textContent = `${count} / 10`;
+            if (bar) bar.style.width = `${Math.round((count / 10) * 100)}%`;
+          } catch {}
+        }
+        refreshProgressUI();
+        window.addEventListener('mat114-progress-updated', refreshProgressUI);
+
+        // JSON Sync Modal
+        const syncModal = document.getElementById('sync-modal');
+        document.getElementById('sync-modal-open-btn')?.addEventListener('click', () => {
+          syncModal?.classList.remove('hidden');
+          syncModal?.classList.add('flex');
+        });
+        document.getElementById('sync-modal-close-btn')?.addEventListener('click', () => {
+          syncModal?.classList.add('hidden');
+          syncModal?.classList.remove('flex');
+        });
+        document.getElementById('sync-export-btn')?.addEventListener('click', () => {
+          const payload = {
+            version: 1,
+            exportedAt: new Date().toISOString(),
+            completedModules: JSON.parse(localStorage.getItem('mat114_completed_modules') || '[]'),
+            mistakes: JSON.parse(localStorage.getItem('mat114_mistakes') || '[]'),
+            bookmarks: JSON.parse(localStorage.getItem('mat114_bookmarks') || '[]'),
+            recallMode: localStorage.getItem('mat114_recall_mode') || 'active',
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = `mat114-study-sync-${new Date().toISOString().slice(0, 10)}.json`;
+          a.click();
+          const msg = document.getElementById('sync-status-msg');
+          if (msg) msg.textContent = 'تم تصدير ملف المزامنة بنجاح.';
+        });
+        document.getElementById('sync-import-input')?.addEventListener('change', async (e) => {
+          const file = e.target?.files?.[0];
+          if (!file) return;
+          try {
+            const data = JSON.parse(await file.text());
+            if (Array.isArray(data.completedModules)) {
+              localStorage.setItem('mat114_completed_modules', JSON.stringify(data.completedModules));
+            }
+            if (Array.isArray(data.mistakes)) {
+              localStorage.setItem('mat114_mistakes', JSON.stringify(data.mistakes));
+            }
+            if (Array.isArray(data.bookmarks)) {
+              localStorage.setItem('mat114_bookmarks', JSON.stringify(data.bookmarks));
+            }
+            if (data.recallMode) {
+              localStorage.setItem('mat114_recall_mode', data.recallMode);
+            }
+            window.dispatchEvent(new Event('mat114-progress-updated'));
+            const msg = document.getElementById('sync-status-msg');
+            if (msg) msg.textContent = 'تم استيراد بياناتك وتحديث التقدم وبنك الأخطاء بنجاح.';
+          } catch {
+            const msg = document.getElementById('sync-status-msg');
+            if (msg) msg.textContent = 'تعذر قراءة الملف: تأكد من اختيار ملف JSON صالح.';
+          }
+        });
+
+        // Pagefind Search Modal (Ctrl+K or /)
+        const searchModal = document.getElementById('search-modal');
+        const searchInput = document.getElementById('pagefind-input');
+        const searchResults = document.getElementById('pagefind-container');
+        let pagefindMod = null;
+
+        async function loadPagefind() {
+          if (pagefindMod) return pagefindMod;
+          try {
+            pagefindMod = await import('/pagefind/pagefind.js');
+            await pagefindMod.init();
+            return pagefindMod;
+          } catch {
+            return null;
+          }
+        }
+
+        function openSearch() {
+          searchModal?.classList.remove('hidden');
+          searchModal?.classList.add('flex');
+          setTimeout(() => searchInput?.focus(), 40);
+          loadPagefind();
+        }
+        function closeSearch() {
+          searchModal?.classList.add('hidden');
+          searchModal?.classList.remove('flex');
+        }
+
+        document.getElementById('search-open-btn')?.addEventListener('click', openSearch);
+        document.getElementById('search-close-btn')?.addEventListener('click', closeSearch);
+        searchModal?.addEventListener('click', (e) => {
+          if (e.target === searchModal) closeSearch();
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            openSearch();
+          } else if (
+            e.key === '/' &&
+            !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName || '')
+          ) {
+            e.preventDefault();
+            openSearch();
+          } else if (e.key === 'Escape') {
+            closeSearch();
+          }
+        });
+
+        let searchTimer = null;
+        searchInput?.addEventListener('input', () => {
+          clearTimeout(searchTimer);
+          const q = searchInput.value.trim();
+          if (!q) {
+            if (searchResults) {
+              searchResults.innerHTML = '<div class="py-6 text-center text-[var(--text-muted)]">اكتب كلمة للبحث في جميع الوحدات العشر والمعجم.</div>';
+            }
+            return;
+          }
+          searchTimer = setTimeout(async () => {
+            const pf = await loadPagefind();
+            if (!pf) {
+              if (searchResults) {
+                searchResults.innerHTML = '<div class="py-6 text-center text-[var(--text-muted)]">فهرس البحث متاح في نسخة البناء الإنتاجي (npm run build && npm run preview).</div>';
+              }
+              return;
+            }
+            const res = await pf.search(q);
+            const items = await Promise.all(res.results.slice(0, 12).map((r) => r.data()));
+            if (!searchResults) return;
+            if (items.length === 0) {
+              searchResults.innerHTML = '<div class="py-6 text-center text-[var(--text-muted)]">لا توجد نتائج مطابقة.</div>';
+              return;
+            }
+            searchResults.innerHTML = items
+              .map(
+                (item) =>
+                  `<a href="${item.url}" class="block rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-3 hover:border-[#8F1A1D]">
+                    <div class="font-extrabold text-[var(--crimson-text)]">${item.meta?.title || item.url}</div>
+                    <div class="mt-1 text-[var(--text-secondary)] leading-relaxed">${item.excerpt}</div>
+                  </a>`
+              )
+              .join('');
+          }, 160);
+        });
+
+        // Offline status & PWA install prompt + Service Worker registration
+        const offlinePill = document.getElementById('offline-status-pill');
+        function syncOnlineStatus() {
+          if (!offlinePill) return;
+          if (navigator.onLine) {
+            offlinePill.classList.add('hidden');
+            offlinePill.classList.remove('inline-flex');
+          } else {
+            offlinePill.classList.remove('hidden');
+            offlinePill.classList.add('inline-flex');
+          }
+        }
+        window.addEventListener('online', syncOnlineStatus);
+        window.addEventListener('offline', syncOnlineStatus);
+        syncOnlineStatus();
+
+        let deferredPrompt = null;
+        const installBtn = document.getElementById('pwa-install-btn');
+        window.addEventListener('beforeinstallprompt', (e) => {
+          e.preventDefault();
+          deferredPrompt = e;
+          installBtn?.classList.remove('hidden');
+          installBtn?.classList.add('inline-flex');
+        });
+        installBtn?.addEventListener('click', async () => {
+          if (!deferredPrompt) return;
+          deferredPrompt.prompt();
+          await deferredPrompt.userChoice;
+          deferredPrompt = null;
+          installBtn.classList.add('hidden');
+        });
+
+        if ('serviceWorker' in navigator && document.documentElement.dataset.printBook !== 'true') {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register('/sw.js').catch(() => {});
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

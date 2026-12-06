@@ -1,0 +1,854 @@
+{
+  ".astro/content-assets.mjs": {
+    "mtime": 1796239088.6838293,
+    "seen": 1796318404.2934892,
+    "ast_hash": "8aeea624d36ca2b4c7d0e0748b76ba28",
+    "semantic_hash": "8aeea624d36ca2b4c7d0e0748b76ba28"
+  },
+  ".astro/content-modules.mjs": {
+    "mtime": 1796239088.686832,
+    "seen": 1796318404.293543,
+    "ast_hash": "8aeea624d36ca2b4c7d0e0748b76ba28",
+    "semantic_hash": "8aeea624d36ca2b4c7d0e0748b76ba28"
+  },
+  ".astro/content.d.ts": {
+    "mtime": 1796312382.865268,
+    "seen": 1796318404.293567,
+    "ast_hash": "d14f0d5daa5c75a8810dbb105e2221a9",
+    "semantic_hash": "d14f0d5daa5c75a8810dbb105e2221a9"
+  },
+  ".astro/data-store.json": {
+    "mtime": 1796239845.115485,
+    "seen": 1796318404.293578,
+    "ast_hash": "9c5aca72bcfde59e428bb5177d9eb275",
+    "semantic_hash": "9c5aca72bcfde59e428bb5177d9eb275"
+  },
+  ".astro/settings.json": {
+    "mtime": 1796239845.466899,
+    "seen": 1796318404.2935872,
+    "ast_hash": "832ec5588f65c32629ba2417cdfedd5f",
+    "semantic_hash": "832ec5588f65c32629ba2417cdfedd5f"
+  },
+  ".astro/types.d.ts": {
+    "mtime": 1796312382.8672686,
+    "seen": 1796318404.2935963,
+    "ast_hash": "f3d48b2aa569815a445d3509aa161559",
+    "semantic_hash": "f3d48b2aa569815a445d3509aa161559"
+  },
+  "assets/MAT114_Question_Bank_Part1.json": {
+    "mtime": 1796238027.2059402,
+    "seen": 1796318404.2936063,
+    "ast_hash": "f7957564450ab5623cfcdbf0ee8a9c0b",
+    "semantic_hash": "f7957564450ab5623cfcdbf0ee8a9c0b"
+  },
+  "assets/MAT114_Question_Bank_Part2.json": {
+    "mtime": 1796238032.8420472,
+    "seen": 1796318404.2936141,
+    "ast_hash": "598a26113ca8941c68fb2a803eb283f0",
+    "semantic_hash": "598a26113ca8941c68fb2a803eb283f0"
+  },
+  "astro.config.mjs": {
+    "mtime": 1796239506.7576587,
+    "seen": 1796318404.2936223,
+    "ast_hash": "71349a91df93e3ebf2ce2da198e9bf67",
+    "semantic_hash": "71349a91df93e3ebf2ce2da198e9bf67"
+  },
+  "opencode.json": {
+    "mtime": 1796317207.1890602,
+    "seen": 1796318404.2936294,
+    "ast_hash": "2d7f91119b66ac56c81a9bb8e3ee0e8d",
+    "semantic_hash": "2d7f91119b66ac56c81a9bb8e3ee0e8d"
+  },
+  "package.json": {
+    "mtime": 1796239593.152817,
+    "seen": 1796318404.293637,
+    "ast_hash": "9fdd02b9204f704be7b5e84ae4445a61",
+    "semantic_hash": "9fdd02b9204f704be7b5e84ae4445a61"
+  },
+  "public/anki/anki-manifest.json": {
+    "mtime": 1796318299.759132,
+    "seen": 1796318404.2936463,
+    "ast_hash": "5938240d4379f6beb18e314ac3c78a22",
+    "semantic_hash": "5938240d4379f6beb18e314ac3c78a22"
+  },
+  "public/data/formulas.json": {
+    "mtime": 1796318300.1618383,
+    "seen": 1796318404.2936542,
+    "ast_hash": "73173163e52e48ae6844b5e2d631b362",
+    "semantic_hash": "73173163e52e48ae6844b5e2d631b362"
+  },
+  "public/data/glossary.json": {
+    "mtime": 1796318299.925881,
+    "seen": 1796318404.2936618,
+    "ast_hash": "138770d53b19d2a785ddaee670f4b395",
+    "semantic_hash": "138770d53b19d2a785ddaee670f4b395"
+  },
+  "public/data/questions.json": {
+    "mtime": 1796318299.6019163,
+    "seen": 1796318404.2936692,
+    "ast_hash": "cad2439278b2d3d0144a18d3cc037519",
+    "semantic_hash": "cad2439278b2d3d0144a18d3cc037519"
+  },
+  "repomix.config.json": {
+    "mtime": 1784410637.700513,
+    "seen": 1796318404.2936766,
+    "ast_hash": "d040bb8e7a0f01f11d7cd89e3f47c14c",
+    "semantic_hash": "d040bb8e7a0f01f11d7cd89e3f47c14c"
+  },
+  "scripts/audit-build.mjs": {
+    "mtime": 1796239702.3600717,
+    "seen": 1796318404.2936845,
+    "ast_hash": "d3de7dbec54aa4354ff3e7101af7d565",
+    "semantic_hash": "d3de7dbec54aa4354ff3e7101af7d565"
+  },
+  "scripts/build-anki.mjs": {
+    "mtime": 1796318199.4094281,
+    "seen": 1796318404.2936914,
+    "ast_hash": "699ec4d8774eb23b087833e1b4e491a3",
+    "semantic_hash": "699ec4d8774eb23b087833e1b4e491a3"
+  },
+  "scripts/export-pdf.mjs": {
+    "mtime": 1796239478.3357434,
+    "seen": 1796318404.2936988,
+    "ast_hash": "a4827471ae83671fa83269a00ecf02fd",
+    "semantic_hash": "a4827471ae83671fa83269a00ecf02fd"
+  },
+  "scripts/extract-formulas.mjs": {
+    "mtime": 1796318199.4094281,
+    "seen": 1796318404.2937062,
+    "ast_hash": "662aeb1ea6be750522f48128f63089db",
+    "semantic_hash": "662aeb1ea6be750522f48128f63089db"
+  },
+  "scripts/extract-glossary.mjs": {
+    "mtime": 1796239174.5243528,
+    "seen": 1796318404.2937143,
+    "ast_hash": "c5442815bab3b639ff276139bc50e4f9",
+    "semantic_hash": "c5442815bab3b639ff276139bc50e4f9"
+  },
+  "scripts/generate-pwa-icons.mjs": {
+    "mtime": 1796239590.710963,
+    "seen": 1796318404.293722,
+    "ast_hash": "76ee96a12f9842cf80b3ee8f4fc6a9f1",
+    "semantic_hash": "76ee96a12f9842cf80b3ee8f4fc6a9f1"
+  },
+  "scripts/inject-pagefind-sw.mjs": {
+    "mtime": 1796239592.1292536,
+    "seen": 1796318404.2937336,
+    "ast_hash": "c46a815b69aaaa3c3b57249cd9e8e961",
+    "semantic_hash": "c46a815b69aaaa3c3b57249cd9e8e961"
+  },
+  "scripts/process-questions.mjs": {
+    "mtime": 1796317772.600955,
+    "seen": 1796318404.2937448,
+    "ast_hash": "c6f79d7eb931dc5d0fc4c2bb861cfe11",
+    "semantic_hash": "c6f79d7eb931dc5d0fc4c2bb861cfe11"
+  },
+  "scripts/visual-qa.mjs": {
+    "mtime": 1796239703.6249256,
+    "seen": 1796318404.293758,
+    "ast_hash": "aa622ad8a6d8b562e17328daac455e9f",
+    "semantic_hash": "aa622ad8a6d8b562e17328daac455e9f"
+  },
+  "src/components/CrimsonIntegralLogo.astro": {
+    "mtime": 1796239023.3965282,
+    "seen": 1796318404.2937708,
+    "ast_hash": "f1903b6787a85d5e577e3d0791f6c439",
+    "semantic_hash": "f1903b6787a85d5e577e3d0791f6c439"
+  },
+  "src/components/GlossaryBrowser.tsx": {
+    "mtime": 1796239382.9171474,
+    "seen": 1796318404.2937837,
+    "ast_hash": "aa7e94741d82f214e9200edfe3c0bf4f",
+    "semantic_hash": "aa7e94741d82f214e9200edfe3c0bf4f"
+  },
+  "src/components/Sidebar.astro": {
+    "mtime": 1796239069.5747447,
+    "seen": 1796318404.293796,
+    "ast_hash": "8a84939d7ab12371b74efa6517f95371",
+    "semantic_hash": "8a84939d7ab12371b74efa6517f95371"
+  },
+  "src/components/book/StaticBookDiagrams.astro": {
+    "mtime": 1796239472.687329,
+    "seen": 1796318404.2938144,
+    "ast_hash": "5cc25145d43ef1381b2fb289e23a70bd",
+    "semantic_hash": "5cc25145d43ef1381b2fb289e23a70bd"
+  },
+  "src/components/exam/ExamSimulator.tsx": {
+    "mtime": 1796239346.1203957,
+    "seen": 1796318404.2938292,
+    "ast_hash": "56e35df70486f22a4c53bdf19d0e7597",
+    "semantic_hash": "56e35df70486f22a4c53bdf19d0e7597"
+  },
+  "src/components/exam/MistakeBank.tsx": {
+    "mtime": 1796239379.4326937,
+    "seen": 1796318404.2938406,
+    "ast_hash": "41266e9d522a00cd9b8f22ca9b8af0e1",
+    "semantic_hash": "41266e9d522a00cd9b8f22ca9b8af0e1"
+  },
+  "src/components/exam/ScratchpadCanvas.tsx": {
+    "mtime": 1796239344.3341773,
+    "seen": 1796318404.2938485,
+    "ast_hash": "db5a48f7cd329ac0db6777831a083198",
+    "semantic_hash": "db5a48f7cd329ac0db6777831a083198"
+  },
+  "src/components/labs/ContinuityAsymptotesLab.tsx": {
+    "mtime": 1796239269.9942038,
+    "seen": 1796318404.2938569,
+    "ast_hash": "2c5f3e27b21d675ca2578ed01a20d953",
+    "semantic_hash": "2c5f3e27b21d675ca2578ed01a20d953"
+  },
+  "src/components/labs/DerivativeTangentLab.tsx": {
+    "mtime": 1796239271.0607367,
+    "seen": 1796318404.2938647,
+    "ast_hash": "9727ab6242ff9f702fd6dfe6529860a5",
+    "semantic_hash": "9727ab6242ff9f702fd6dfe6529860a5"
+  },
+  "src/components/labs/ExpLogTransformLab.tsx": {
+    "mtime": 1796239267.9161243,
+    "seen": 1796318404.2938724,
+    "ast_hash": "da7a00c137b15d537e1882c8b2dad034",
+    "semantic_hash": "da7a00c137b15d537e1882c8b2dad034"
+  },
+  "src/components/labs/FunctionSandbox.tsx": {
+    "mtime": 1796239305.987753,
+    "seen": 1796318404.2938797,
+    "ast_hash": "bcbdaa5682f9096b71e98462a82ab93b",
+    "semantic_hash": "bcbdaa5682f9096b71e98462a82ab93b"
+  },
+  "src/components/labs/InverseLab.tsx": {
+    "mtime": 1796239241.4668305,
+    "seen": 1796318404.2938879,
+    "ast_hash": "f1b3a9b96a6c4e33d7ed00f432fe380d",
+    "semantic_hash": "f1b3a9b96a6c4e33d7ed00f432fe380d"
+  },
+  "src/components/labs/LimitExplorerLab.tsx": {
+    "mtime": 1796239268.781942,
+    "seen": 1796318404.2938957,
+    "ast_hash": "29a512a2ad1a3adce9bc0ed223e103a8",
+    "semantic_hash": "29a512a2ad1a3adce9bc0ed223e103a8"
+  },
+  "src/components/labs/ModuleLabHost.tsx": {
+    "mtime": 1796239272.2850876,
+    "seen": 1796318404.2939036,
+    "ast_hash": "34c02fd8df236f26dfa7376084cc90ed",
+    "semantic_hash": "34c02fd8df236f26dfa7376084cc90ed"
+  },
+  "src/components/labs/NumberLineLab.tsx": {
+    "mtime": 1796239238.1116862,
+    "seen": 1796318404.2939112,
+    "ast_hash": "592e121e93e715ec3aa02dbbe1db605a",
+    "semantic_hash": "592e121e93e715ec3aa02dbbe1db605a"
+  },
+  "src/components/labs/SlopeLab.tsx": {
+    "mtime": 1796239239.116045,
+    "seen": 1796318404.2939193,
+    "ast_hash": "070c5afafb9d4a94f798b7aec7223c63",
+    "semantic_hash": "070c5afafb9d4a94f798b7aec7223c63"
+  },
+  "src/components/labs/UnitCircleLab.tsx": {
+    "mtime": 1796239243.0129352,
+    "seen": 1796318404.2939649,
+    "ast_hash": "68a22870dad5c3e064f70b3076609a4f",
+    "semantic_hash": "68a22870dad5c3e064f70b3076609a4f"
+  },
+  "src/components/labs/VltParityLab.tsx": {
+    "mtime": 1796239240.2096267,
+    "seen": 1796318404.2939727,
+    "ast_hash": "2d2690ebeffdf974f934fe19aaaae740",
+    "semantic_hash": "2d2690ebeffdf974f934fe19aaaae740"
+  },
+  "src/content.config.ts": {
+    "mtime": 1796239170.3043597,
+    "seen": 1796318404.2939858,
+    "ast_hash": "d83a78ee0b353b47594e8ceb85f9b5e2",
+    "semantic_hash": "d83a78ee0b353b47594e8ceb85f9b5e2"
+  },
+  "src/layouts/BaseLayout.astro": {
+    "mtime": 1796239601.0385861,
+    "seen": 1796318404.2939937,
+    "ast_hash": "f9b7b51d7b301c624dc179a27713109f",
+    "semantic_hash": "f9b7b51d7b301c624dc179a27713109f"
+  },
+  "src/lib/markdown.ts": {
+    "mtime": 1796317682.240936,
+    "seen": 1796318404.294001,
+    "ast_hash": "2684a6a0dc2cdba998230376ce3c0c04",
+    "semantic_hash": "2684a6a0dc2cdba998230376ce3c0c04"
+  },
+  "src/lib/math-normalizer.d.ts": {
+    "mtime": 1796238910.5237176,
+    "seen": 1796318404.2940085,
+    "ast_hash": "62079392c67ca2152233b59b3655bf33",
+    "semantic_hash": "62079392c67ca2152233b59b3655bf33"
+  },
+  "src/lib/math-normalizer.mjs": {
+    "mtime": 1796238970.066944,
+    "seen": 1796318404.2940164,
+    "ast_hash": "1fbded8e9c781adc5347959dda552508",
+    "semantic_hash": "1fbded8e9c781adc5347959dda552508"
+  },
+  "src/lib/modules-meta.ts": {
+    "mtime": 1796238842.880221,
+    "seen": 1796318404.2940238,
+    "ast_hash": "27a79bb20ef945714f85d3bf1723ff28",
+    "semantic_hash": "27a79bb20ef945714f85d3bf1723ff28"
+  },
+  "src/pages/exam.astro": {
+    "mtime": 1796239347.492425,
+    "seen": 1796318404.2940314,
+    "ast_hash": "039936c78df8daeac1c0886f8d0f500a",
+    "semantic_hash": "039936c78df8daeac1c0886f8d0f500a"
+  },
+  "src/pages/formulas.astro": {
+    "mtime": 1796239381.898011,
+    "seen": 1796318404.2940388,
+    "ast_hash": "2252fefbf481cf7ebef9abeec93e6703",
+    "semantic_hash": "2252fefbf481cf7ebef9abeec93e6703"
+  },
+  "src/pages/full-book.astro": {
+    "mtime": 1796239474.7623527,
+    "seen": 1796318404.2940464,
+    "ast_hash": "30a3d08e7871559a15496921df509625",
+    "semantic_hash": "30a3d08e7871559a15496921df509625"
+  },
+  "src/pages/glossary.astro": {
+    "mtime": 1796239508.2086763,
+    "seen": 1796318404.2940538,
+    "ast_hash": "e74c7a4dac094e45fd5acffb5b57e916",
+    "semantic_hash": "e74c7a4dac094e45fd5acffb5b57e916"
+  },
+  "src/pages/index.astro": {
+    "mtime": 1796239071.9939525,
+    "seen": 1796318404.294062,
+    "ast_hash": "b6d541a09db8c73cacf661cc34724daa",
+    "semantic_hash": "b6d541a09db8c73cacf661cc34724daa"
+  },
+  "src/pages/mistakes.astro": {
+    "mtime": 1796239380.7427526,
+    "seen": 1796318404.2940695,
+    "ast_hash": "1be9ef505a8e1b3c1c264b0a868c1281",
+    "semantic_hash": "1be9ef505a8e1b3c1c264b0a868c1281"
+  },
+  "src/pages/modules/[slug].astro": {
+    "mtime": 1796239304.495325,
+    "seen": 1796318404.294077,
+    "ast_hash": "e34cb9ca895e3ab6d7bf5ccc043ba332",
+    "semantic_hash": "e34cb9ca895e3ab6d7bf5ccc043ba332"
+  },
+  "src/pages/sandbox.astro": {
+    "mtime": 1796239307.6385903,
+    "seen": 1796318404.294085,
+    "ast_hash": "709a4fc3819eecd83f13867332828124",
+    "semantic_hash": "709a4fc3819eecd83f13867332828124"
+  },
+  "src/styles/global.css": {
+    "mtime": 1796239022.401129,
+    "seen": 1796318404.294093,
+    "ast_hash": "69c53e9a1713b693ff226b4c672e1f21",
+    "semantic_hash": "69c53e9a1713b693ff226b4c672e1f21"
+  },
+  "tsconfig.json": {
+    "mtime": 1796238840.603712,
+    "seen": 1796318404.2941,
+    "ast_hash": "8c9307b548ae7f775aa10f88db89395b",
+    "semantic_hash": "8c9307b548ae7f775aa10f88db89395b"
+  },
+  ".agents/skills/mat114-a11y-rtl-i18n/SKILL.md": {
+    "mtime": 1796315930.4942975,
+    "seen": 1796318404.2941077,
+    "ast_hash": "b2ec5bfbfe7bcd66da7e9c251473bcf7",
+    "semantic_hash": "b2ec5bfbfe7bcd66da7e9c251473bcf7"
+  },
+  ".agents/skills/mat114-audit-reproducibility/SKILL.md": {
+    "mtime": 1796315826.9525955,
+    "seen": 1796318404.2941155,
+    "ast_hash": "683ebd4ef632afeb99f740a9461aeeb1",
+    "semantic_hash": "683ebd4ef632afeb99f740a9461aeeb1"
+  },
+  ".agents/skills/mat114-content-math-fix/SKILL.md": {
+    "mtime": 1796315754.968462,
+    "seen": 1796318404.294124,
+    "ast_hash": "736ed1bd51eb40aec540c413be038963",
+    "semantic_hash": "736ed1bd51eb40aec540c413be038963"
+  },
+  ".agents/skills/mat114-content-source-of-truth/SKILL.md": {
+    "mtime": 1796315875.84563,
+    "seen": 1796318404.2941318,
+    "ast_hash": "5772414bc3fad70ca7feb33d64a0472a",
+    "semantic_hash": "5772414bc3fad70ca7feb33d64a0472a"
+  },
+  ".agents/skills/mat114-exam-persistence-fix/SKILL.md": {
+    "mtime": 1796315754.967459,
+    "seen": 1796318404.2941394,
+    "ast_hash": "2dce7960313a2c6099fbc9167db42e07",
+    "semantic_hash": "2dce7960313a2c6099fbc9167db42e07"
+  },
+  ".agents/skills/mat114-performance-seo-pwa/SKILL.md": {
+    "mtime": 1796315930.4942975,
+    "seen": 1796318404.2941475,
+    "ast_hash": "5260e9c0e8c9b84295f0bee008f1a59b",
+    "semantic_hash": "5260e9c0e8c9b84295f0bee008f1a59b"
+  },
+  ".agents/skills/mat114-pipeline-data-fix/SKILL.md": {
+    "mtime": 1796315715.5239162,
+    "seen": 1796318404.2941556,
+    "ast_hash": "1013b07770b41ef255aa252037a4ce08",
+    "semantic_hash": "1013b07770b41ef255aa252037a4ce08"
+  },
+  ".agents/skills/mat114-repo-hygiene/SKILL.md": {
+    "mtime": 1796315875.84463,
+    "seen": 1796318404.2941632,
+    "ast_hash": "654aff183cd6d6a39605cbc5e01905f2",
+    "semantic_hash": "654aff183cd6d6a39605cbc5e01905f2"
+  },
+  ".agents/skills/mat114-test-build/SKILL.md": {
+    "mtime": 1796315950.8064532,
+    "seen": 1796318404.2941706,
+    "ast_hash": "7123e46a4800a082f52f99d64d66857a",
+    "semantic_hash": "7123e46a4800a082f52f99d64d66857a"
+  },
+  ".agents/skills/mat114-typecheck/SKILL.md": {
+    "mtime": 1796315826.9530575,
+    "seen": 1796318404.2941787,
+    "ast_hash": "fdbe98c34cca798c9b203d3aef70b3af",
+    "semantic_hash": "fdbe98c34cca798c9b203d3aef70b3af"
+  },
+  ".claude/skills/mat114-a11y-rtl-i18n/SKILL.md": {
+    "mtime": 1796315930.4942975,
+    "seen": 1796318404.2941866,
+    "ast_hash": "b2ec5bfbfe7bcd66da7e9c251473bcf7",
+    "semantic_hash": "b2ec5bfbfe7bcd66da7e9c251473bcf7"
+  },
+  ".claude/skills/mat114-audit-reproducibility/SKILL.md": {
+    "mtime": 1796315826.9525955,
+    "seen": 1796318404.2941942,
+    "ast_hash": "683ebd4ef632afeb99f740a9461aeeb1",
+    "semantic_hash": "683ebd4ef632afeb99f740a9461aeeb1"
+  },
+  ".claude/skills/mat114-content-math-fix/SKILL.md": {
+    "mtime": 1796315754.968462,
+    "seen": 1796318404.2942019,
+    "ast_hash": "736ed1bd51eb40aec540c413be038963",
+    "semantic_hash": "736ed1bd51eb40aec540c413be038963"
+  },
+  ".claude/skills/mat114-content-source-of-truth/SKILL.md": {
+    "mtime": 1796315875.84563,
+    "seen": 1796318404.29421,
+    "ast_hash": "5772414bc3fad70ca7feb33d64a0472a",
+    "semantic_hash": "5772414bc3fad70ca7feb33d64a0472a"
+  },
+  ".claude/skills/mat114-exam-persistence-fix/SKILL.md": {
+    "mtime": 1796315754.967459,
+    "seen": 1796318404.2942178,
+    "ast_hash": "2dce7960313a2c6099fbc9167db42e07",
+    "semantic_hash": "2dce7960313a2c6099fbc9167db42e07"
+  },
+  ".claude/skills/mat114-performance-seo-pwa/SKILL.md": {
+    "mtime": 1796315930.4942975,
+    "seen": 1796318404.2942257,
+    "ast_hash": "5260e9c0e8c9b84295f0bee008f1a59b",
+    "semantic_hash": "5260e9c0e8c9b84295f0bee008f1a59b"
+  },
+  ".claude/skills/mat114-pipeline-data-fix/SKILL.md": {
+    "mtime": 1796315715.5239162,
+    "seen": 1796318404.2942333,
+    "ast_hash": "1013b07770b41ef255aa252037a4ce08",
+    "semantic_hash": "1013b07770b41ef255aa252037a4ce08"
+  },
+  ".claude/skills/mat114-repo-hygiene/SKILL.md": {
+    "mtime": 1796315875.84463,
+    "seen": 1796318404.2942412,
+    "ast_hash": "654aff183cd6d6a39605cbc5e01905f2",
+    "semantic_hash": "654aff183cd6d6a39605cbc5e01905f2"
+  },
+  ".claude/skills/mat114-test-build/SKILL.md": {
+    "mtime": 1796315950.8064532,
+    "seen": 1796318404.2942488,
+    "ast_hash": "7123e46a4800a082f52f99d64d66857a",
+    "semantic_hash": "7123e46a4800a082f52f99d64d66857a"
+  },
+  ".claude/skills/mat114-typecheck/SKILL.md": {
+    "mtime": 1796315826.9530575,
+    "seen": 1796318404.2942567,
+    "ast_hash": "fdbe98c34cca798c9b203d3aef70b3af",
+    "semantic_hash": "fdbe98c34cca798c9b203d3aef70b3af"
+  },
+  "AGENTS.md": {
+    "mtime": 1796315112.8085642,
+    "seen": 1796318404.2942648,
+    "ast_hash": "7dfefc782c9984f2358e81954b72fb2e",
+    "semantic_hash": "7dfefc782c9984f2358e81954b72fb2e"
+  },
+  "assets/part-01.md": {
+    "mtime": 1796234813.2754316,
+    "seen": 1796318404.2942724,
+    "ast_hash": "67059f0033d31b75bd01b96a456816cf",
+    "semantic_hash": "67059f0033d31b75bd01b96a456816cf"
+  },
+  "assets/part-02.md": {
+    "mtime": 1796234901.9021535,
+    "seen": 1796318404.2942803,
+    "ast_hash": "3266b9178523ddee118da0995f4bf490",
+    "semantic_hash": "3266b9178523ddee118da0995f4bf490"
+  },
+  "assets/part-03.md": {
+    "mtime": 1796234971.2167487,
+    "seen": 1796318404.2942877,
+    "ast_hash": "91a7048af79c5f71fa3f347f32665040",
+    "semantic_hash": "91a7048af79c5f71fa3f347f32665040"
+  },
+  "assets/part-04.md": {
+    "mtime": 1796235098.9827003,
+    "seen": 1796318404.2942948,
+    "ast_hash": "f1a6e7760db8ef00ad7c973b25088b2e",
+    "semantic_hash": "f1a6e7760db8ef00ad7c973b25088b2e"
+  },
+  "assets/part-05.md": {
+    "mtime": 1796235299.6712186,
+    "seen": 1796318404.294302,
+    "ast_hash": "76ee776a2a0ae0d0943a11fc66bc3ab5",
+    "semantic_hash": "76ee776a2a0ae0d0943a11fc66bc3ab5"
+  },
+  "assets/part-06.md": {
+    "mtime": 1796235455.206426,
+    "seen": 1796318404.2943091,
+    "ast_hash": "2b9251e8484e3d14ef8c3efa6e1324c4",
+    "semantic_hash": "2b9251e8484e3d14ef8c3efa6e1324c4"
+  },
+  "assets/part-07.md": {
+    "mtime": 1796235572.0620801,
+    "seen": 1796318404.2943213,
+    "ast_hash": "2da44e6261e52c6765e12be281a8b20b",
+    "semantic_hash": "2da44e6261e52c6765e12be281a8b20b"
+  },
+  "assets/part-08.md": {
+    "mtime": 1796235682.2983773,
+    "seen": 1796318404.2943292,
+    "ast_hash": "3096cfe6be8fda4193ed30b7df24c316",
+    "semantic_hash": "3096cfe6be8fda4193ed30b7df24c316"
+  },
+  "assets/part-09.md": {
+    "mtime": 1796235866.8781435,
+    "seen": 1796318404.2943366,
+    "ast_hash": "392187bd737e5b80f3eaa22c1dbd9082",
+    "semantic_hash": "392187bd737e5b80f3eaa22c1dbd9082"
+  },
+  "assets/part-10.md": {
+    "mtime": 1796236008.0013616,
+    "seen": 1796318404.294344,
+    "ast_hash": "ce91b615318acbe91eae35f926d988fb",
+    "semantic_hash": "ce91b615318acbe91eae35f926d988fb"
+  },
+  "docs/README.md": {
+    "mtime": 1796315165.1718013,
+    "seen": 1796318404.294351,
+    "ast_hash": "3ef37023106c6221eaf254bf6fe70e2c",
+    "semantic_hash": "3ef37023106c6221eaf254bf6fe70e2c"
+  },
+  "docs/agents/AGENT-GUIDE.md": {
+    "mtime": 1796315645.8873134,
+    "seen": 1796318404.2943587,
+    "ast_hash": "7255d8465ed9d438869d63b835cef212",
+    "semantic_hash": "7255d8465ed9d438869d63b835cef212"
+  },
+  "docs/agents/HANDOFF.md": {
+    "mtime": 1796315645.8873134,
+    "seen": 1796318404.294366,
+    "ast_hash": "6208d47315c03bb1fc0730581bf2ba31",
+    "semantic_hash": "6208d47315c03bb1fc0730581bf2ba31"
+  },
+  "docs/agents/PROMPTS.md": {
+    "mtime": 1796315673.9682946,
+    "seen": 1796318404.294373,
+    "ast_hash": "50c0abc2b9861b55dac62eba35d468e8",
+    "semantic_hash": "50c0abc2b9861b55dac62eba35d468e8"
+  },
+  "docs/agents/SKILLS-INDEX.md": {
+    "mtime": 1796315715.5229168,
+    "seen": 1796318404.2943804,
+    "ast_hash": "1bfcb291bc0d5f859b8ae2ff65e1d633",
+    "semantic_hash": "1bfcb291bc0d5f859b8ae2ff65e1d633"
+  },
+  "docs/plan/DEFINITION-OF-DONE.md": {
+    "mtime": 1796315599.6549013,
+    "seen": 1796318404.2943883,
+    "ast_hash": "411db91c0032578245e957d175aab2c3",
+    "semantic_hash": "411db91c0032578245e957d175aab2c3"
+  },
+  "docs/plan/EXECUTION-PLAN.md": {
+    "mtime": 1796315513.2333882,
+    "seen": 1796318404.294396,
+    "ast_hash": "f655069e81b8c584c959e9f8eeb65cb8",
+    "semantic_hash": "f655069e81b8c584c959e9f8eeb65cb8"
+  },
+  "docs/plan/GIT-AND-BRANCHING.md": {
+    "mtime": 1796315614.2282188,
+    "seen": 1796318404.2944036,
+    "ast_hash": "4b8b66271d5f3b0a043db48913fe3c8c",
+    "semantic_hash": "4b8b66271d5f3b0a043db48913fe3c8c"
+  },
+  "docs/plan/TASKS.md": {
+    "mtime": 1796315573.643883,
+    "seen": 1796318404.294411,
+    "ast_hash": "c31f2c8767df20602db150f784e9ea37",
+    "semantic_hash": "c31f2c8767df20602db150f784e9ea37"
+  },
+  "docs/plan/VERIFICATION.md": {
+    "mtime": 1796315599.7741668,
+    "seen": 1796318404.2944186,
+    "ast_hash": "13bc45c873eef6875ce8156441e49ed2",
+    "semantic_hash": "13bc45c873eef6875ce8156441e49ed2"
+  },
+  "docs/review/EVIDENCE.md": {
+    "mtime": 1796315472.1591175,
+    "seen": 1796318404.2944267,
+    "ast_hash": "bd7261bc9cbcb25673440c177795227d",
+    "semantic_hash": "bd7261bc9cbcb25673440c177795227d"
+  },
+  "docs/review/PROBLEMS.md": {
+    "mtime": 1796315438.1993709,
+    "seen": 1796318404.294434,
+    "ast_hash": "600ef84659e4a5b7b6f3a648ddadba17",
+    "semantic_hash": "600ef84659e4a5b7b6f3a648ddadba17"
+  },
+  "docs/review/REPOMIX-REPORT-ANALYSIS.md": {
+    "mtime": 1796315165.1718013,
+    "seen": 1796318404.2944417,
+    "ast_hash": "61d09d4adc7d3fe20fb231218858842e",
+    "semantic_hash": "61d09d4adc7d3fe20fb231218858842e"
+  },
+  "docs/review/REVIEW-REPORT.md": {
+    "mtime": 1796315273.0826395,
+    "seen": 1796318404.294449,
+    "ast_hash": "2801e8a22c12e1c28b4d47f841efc809",
+    "semantic_hash": "2801e8a22c12e1c28b4d47f841efc809"
+  },
+  "docs/review/WHATS-MISSING.md": {
+    "mtime": 1796315349.2296813,
+    "seen": 1796318404.2944565,
+    "ast_hash": "7464f113053c774055ea65361535abc1",
+    "semantic_hash": "7464f113053c774055ea65361535abc1"
+  },
+  "public/anki/MAT114_All_Modules_Anki.txt": {
+    "mtime": 1796318299.7570658,
+    "seen": 1796318404.2944643,
+    "ast_hash": "15c6792576bd5c034de549f4eb9890c6",
+    "semantic_hash": "15c6792576bd5c034de549f4eb9890c6"
+  },
+  "public/anki/MAT114_Module_01_Anki.txt": {
+    "mtime": 1796318299.7351496,
+    "seen": 1796318404.2944722,
+    "ast_hash": "4683ec6048f91254d26ff8cea7147d30",
+    "semantic_hash": "4683ec6048f91254d26ff8cea7147d30"
+  },
+  "public/anki/MAT114_Module_02_Anki.txt": {
+    "mtime": 1796318299.737686,
+    "seen": 1796318404.294481,
+    "ast_hash": "b26a4ce4f31f22192c340d3f627abde6",
+    "semantic_hash": "b26a4ce4f31f22192c340d3f627abde6"
+  },
+  "public/anki/MAT114_Module_03_Anki.txt": {
+    "mtime": 1796318299.740697,
+    "seen": 1796318404.2944896,
+    "ast_hash": "e7fcd3172598130f2682ad555a336d3c",
+    "semantic_hash": "e7fcd3172598130f2682ad555a336d3c"
+  },
+  "public/anki/MAT114_Module_04_Anki.txt": {
+    "mtime": 1796318299.7426968,
+    "seen": 1796318404.2944973,
+    "ast_hash": "47b0737717c154fbb5d38800011530d0",
+    "semantic_hash": "47b0737717c154fbb5d38800011530d0"
+  },
+  "public/anki/MAT114_Module_05_Anki.txt": {
+    "mtime": 1796318299.7456987,
+    "seen": 1796318404.294505,
+    "ast_hash": "10f7b0d72ae1fb50c7dd3dc3a705f417",
+    "semantic_hash": "10f7b0d72ae1fb50c7dd3dc3a705f417"
+  },
+  "public/anki/MAT114_Module_06_Anki.txt": {
+    "mtime": 1796318299.748033,
+    "seen": 1796318404.294513,
+    "ast_hash": "7d773ea9795445bcbb78414b0ef27245",
+    "semantic_hash": "7d773ea9795445bcbb78414b0ef27245"
+  },
+  "public/anki/MAT114_Module_07_Anki.txt": {
+    "mtime": 1796318299.7500403,
+    "seen": 1796318404.2945206,
+    "ast_hash": "1d7d7ce815d08da2ecb6edfcc8caf9f4",
+    "semantic_hash": "1d7d7ce815d08da2ecb6edfcc8caf9f4"
+  },
+  "public/anki/MAT114_Module_08_Anki.txt": {
+    "mtime": 1796318299.7520394,
+    "seen": 1796318404.294528,
+    "ast_hash": "a213873107b3a8eab3062bd550e324f1",
+    "semantic_hash": "a213873107b3a8eab3062bd550e324f1"
+  },
+  "public/anki/MAT114_Module_09_Anki.txt": {
+    "mtime": 1796318299.7540486,
+    "seen": 1796318404.2945356,
+    "ast_hash": "37d73f607ea2e225b82ba71c7ff24cf3",
+    "semantic_hash": "37d73f607ea2e225b82ba71c7ff24cf3"
+  },
+  "public/anki/MAT114_Module_10_Anki.txt": {
+    "mtime": 1796318299.7560484,
+    "seen": 1796318404.294543,
+    "ast_hash": "8d82feee96cef03285c9b188cb1e5a03",
+    "semantic_hash": "8d82feee96cef03285c9b188cb1e5a03"
+  },
+  "repomix-output.md": {
+    "mtime": 1796311427.2582722,
+    "seen": 1796318404.294551,
+    "ast_hash": "13868a2f107d504b3cfe3a878cdab7f3",
+    "semantic_hash": "13868a2f107d504b3cfe3a878cdab7f3"
+  },
+  "src/content/modules/part-01.md": {
+    "mtime": 1796234813.2754316,
+    "seen": 1796318404.2945583,
+    "ast_hash": "67059f0033d31b75bd01b96a456816cf",
+    "semantic_hash": "67059f0033d31b75bd01b96a456816cf"
+  },
+  "src/content/modules/part-02.md": {
+    "mtime": 1796234901.9021535,
+    "seen": 1796318404.294566,
+    "ast_hash": "3266b9178523ddee118da0995f4bf490",
+    "semantic_hash": "3266b9178523ddee118da0995f4bf490"
+  },
+  "src/content/modules/part-03.md": {
+    "mtime": 1796234971.2167487,
+    "seen": 1796318404.2945738,
+    "ast_hash": "91a7048af79c5f71fa3f347f32665040",
+    "semantic_hash": "91a7048af79c5f71fa3f347f32665040"
+  },
+  "src/content/modules/part-04.md": {
+    "mtime": 1796235098.9827003,
+    "seen": 1796318404.2945821,
+    "ast_hash": "f1a6e7760db8ef00ad7c973b25088b2e",
+    "semantic_hash": "f1a6e7760db8ef00ad7c973b25088b2e"
+  },
+  "src/content/modules/part-05.md": {
+    "mtime": 1796235299.6712186,
+    "seen": 1796318404.2945893,
+    "ast_hash": "76ee776a2a0ae0d0943a11fc66bc3ab5",
+    "semantic_hash": "76ee776a2a0ae0d0943a11fc66bc3ab5"
+  },
+  "src/content/modules/part-06.md": {
+    "mtime": 1796235455.206426,
+    "seen": 1796318404.2945974,
+    "ast_hash": "2b9251e8484e3d14ef8c3efa6e1324c4",
+    "semantic_hash": "2b9251e8484e3d14ef8c3efa6e1324c4"
+  },
+  "src/content/modules/part-07.md": {
+    "mtime": 1796235572.0620801,
+    "seen": 1796318404.294605,
+    "ast_hash": "2da44e6261e52c6765e12be281a8b20b",
+    "semantic_hash": "2da44e6261e52c6765e12be281a8b20b"
+  },
+  "src/content/modules/part-08.md": {
+    "mtime": 1796235682.2983773,
+    "seen": 1796318404.2946124,
+    "ast_hash": "3096cfe6be8fda4193ed30b7df24c316",
+    "semantic_hash": "3096cfe6be8fda4193ed30b7df24c316"
+  },
+  "src/content/modules/part-09.md": {
+    "mtime": 1796235866.8781435,
+    "seen": 1796318404.2946205,
+    "ast_hash": "392187bd737e5b80f3eaa22c1dbd9082",
+    "semantic_hash": "392187bd737e5b80f3eaa22c1dbd9082"
+  },
+  "src/content/modules/part-10.md": {
+    "mtime": 1796236008.0013616,
+    "seen": 1796318404.2946277,
+    "ast_hash": "ce91b615318acbe91eae35f926d988fb",
+    "semantic_hash": "ce91b615318acbe91eae35f926d988fb"
+  },
+  "MAT114_Complete_Study_Book.pdf": {
+    "mtime": 1796242550.9670744,
+    "seen": 1796318404.2946355,
+    "ast_hash": "9a457e38d8521b2c9e57eb6a29371d8d",
+    "semantic_hash": "9a457e38d8521b2c9e57eb6a29371d8d"
+  },
+  "assets/unnamed.jpg": {
+    "mtime": 1796237904.934302,
+    "seen": 1796318404.2946427,
+    "ast_hash": "4cc4522ce70f5955aaedd357e0d28e44",
+    "semantic_hash": "4cc4522ce70f5955aaedd357e0d28e44"
+  },
+  "public/favicon.svg": {
+    "mtime": 1796238842.0795312,
+    "seen": 1796318404.29465,
+    "ast_hash": "0c19e9df85e38b02702b215e0e9948c8",
+    "semantic_hash": "0c19e9df85e38b02702b215e0e9948c8"
+  },
+  "public/pwa-192x192.png": {
+    "mtime": 1796239631.0362854,
+    "seen": 1796318404.2946575,
+    "ast_hash": "1f4825a9108925a590df09e2504dbcb1",
+    "semantic_hash": "1f4825a9108925a590df09e2504dbcb1"
+  },
+  "public/pwa-512x512.png": {
+    "mtime": 1796239631.0754395,
+    "seen": 1796318404.294665,
+    "ast_hash": "29635830b3033ecad429c0dd7bc01845",
+    "semantic_hash": "29635830b3033ecad429c0dd7bc01845"
+  },
+  "qa-screenshots/01-module-02-light.png": {
+    "mtime": 1796242567.0315592,
+    "seen": 1796318404.2946732,
+    "ast_hash": "b58426cc2edfcb22f5ed8c60a9cda95a",
+    "semantic_hash": "b58426cc2edfcb22f5ed8c60a9cda95a"
+  },
+  "qa-screenshots/02-module-05-dark.png": {
+    "mtime": 1796242569.0597582,
+    "seen": 1796318404.2946806,
+    "ast_hash": "6bf1772640d4925a0454352b90db440b",
+    "semantic_hash": "6bf1772640d4925a0454352b90db440b"
+  },
+  "qa-screenshots/03-exam-scratchpad.png": {
+    "mtime": 1796242570.5861168,
+    "seen": 1796318404.294688,
+    "ast_hash": "bcabca0f5a89ff59bfd20d41f4663416",
+    "semantic_hash": "bcabca0f5a89ff59bfd20d41f4663416"
+  },
+  "qa-screenshots/04-sandbox.png": {
+    "mtime": 1796242571.8274827,
+    "seen": 1796318404.2946954,
+    "ast_hash": "15178d3e13258b8e726133e2c5fa2b2d",
+    "semantic_hash": "15178d3e13258b8e726133e2c5fa2b2d"
+  },
+  "qa-screenshots/05-formulas.png": {
+    "mtime": 1796242573.172211,
+    "seen": 1796318404.2947028,
+    "ast_hash": "4abc2529de222a88b40457a8ab9a85bc",
+    "semantic_hash": "4abc2529de222a88b40457a8ab9a85bc"
+  },
+  "qa-screenshots/06-glossary.png": {
+    "mtime": 1796242574.7491622,
+    "seen": 1796318404.2947106,
+    "ast_hash": "8a468880665cb4541d140a76b0ebd6d0",
+    "semantic_hash": "8a468880665cb4541d140a76b0ebd6d0"
+  },
+  "qa-screenshots/07-book-cover.png": {
+    "mtime": 1796242576.9711416,
+    "seen": 1796318404.2947183,
+    "ast_hash": "1e6f420143db9828b2a01123d17f7838",
+    "semantic_hash": "1e6f420143db9828b2a01123d17f7838"
+  },
+  "qa-screenshots/08-book-toc.png": {
+    "mtime": 1796242577.2873075,
+    "seen": 1796318404.294726,
+    "ast_hash": "d9d00234670025e6dcd2feebc76c7dc0",
+    "semantic_hash": "d9d00234670025e6dcd2feebc76c7dc0"
+  },
+  "qa-screenshots/09-book-mod01.png": {
+    "mtime": 1796242577.6994488,
+    "seen": 1796318404.2947335,
+    "ast_hash": "7a9cd9be89d53267c7373e079775d8c4",
+    "semantic_hash": "7a9cd9be89d53267c7373e079775d8c4"
+  },
+  "qa-screenshots/10-book-mod09-table.png": {
+    "mtime": 1796242578.0235236,
+    "seen": 1796318404.2947419,
+    "ast_hash": "14e3c69b831ff8a3e3d4fb8997b0e9a7",
+    "semantic_hash": "14e3c69b831ff8a3e3d4fb8997b0e9a7"
+  }
+}

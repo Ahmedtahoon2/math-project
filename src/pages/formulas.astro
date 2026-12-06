@@ -1,0 +1,183 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { MODULES } from '@/lib/modules-meta';
+
+const formulasData = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'public/data/formulas.json'), 'utf8')
+);
+const ankiManifest = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'public/anki/anki-manifest.json'), 'utf8')
+);
+---
+
+<BaseLayout title="ورقة القوانين وبطاقات Anki | MAT114">
+  <div class="mx-auto max-w-5xl space-y-8 pb-14">
+    <!-- Header -->
+    <div class="print-hide rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <span class="rounded-md bg-[var(--crimson-primary)] px-2.5 py-0.5 text-xs font-extrabold text-white">
+          {formulasData.totalRows} قاعدة وقانون • {ankiManifest.totalCards} بطاقة Anki
+        </span>
+        <h1 class="mt-2 text-2xl font-extrabold text-[var(--text-primary)]">
+          ورقة القوانين الشاملة وتصدير <bdi dir="ltr" class="en-term">Anki</bdi>
+        </h1>
+        <p class="mt-1 text-xs text-[var(--text-secondary)]">
+          تجميع آلي كامل لجميع جداول القوانين من الوحدات 1–10 مع ملفات بطاقات <bdi dir="ltr" class="en-term">Anki MathJax</bdi> جاهزة للاستيراد.
+        </p>
+      </div>
+      <button
+        id="print-formulas-btn"
+        type="button"
+        class="rounded-xl bg-[#8F1A1D] px-4 py-2.5 text-xs font-extrabold text-white hover:bg-[#6B1215]"
+      >
+        طباعة ورقة القوانين (PDF / Sheet)
+      </button>
+    </div>
+
+    <!-- Anki Deck Export Panel -->
+    <section class="print-hide rounded-2xl border border-[var(--crimson-primary)]/30 bg-[var(--crimson-tint)] p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-base font-extrabold text-[var(--crimson-text)]">
+            تنزيل حزم بطاقات الاسترجاع المتباعد (Anki Decks)
+          </h2>
+          <p class="mt-0.5 text-xs text-[var(--text-secondary)]">
+            تشمل التعريفات والنظريات وجداول القوانين بصيغة <bdi dir="ltr" class="en-term">UTF-8 TSV + MathJax</bdi>.
+          </p>
+        </div>
+        <a
+          href={`/anki/${ankiManifest.allDeckFile}`}
+          download
+          class="rounded-xl bg-[#8F1A1D] px-4 py-2 text-xs font-extrabold text-white shadow-sm hover:bg-[#6B1215]"
+        >
+          تحميل الحزمة الكاملة ({ankiManifest.totalCards} بطاقة)
+        </a>
+      </div>
+
+      <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+        {
+          ankiManifest.modules.map((m: { moduleNum: number; padded: string; fileName: string; count: number }) => (
+            <a
+              href={`/anki/${m.fileName}`}
+              download
+              class="flex items-center justify-between rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-3 py-2 text-xs font-bold hover:border-[#8F1A1D]"
+            >
+              <span>الوحدة {m.padded}</span>
+              <span class="rounded bg-[var(--crimson-tint)] px-1.5 py-0.5 text-[11px] text-[var(--crimson-text)]">
+                {m.count} بطاقة
+              </span>
+            </a>
+          ))
+        }
+      </div>
+
+      <div class="rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3.5 text-xs space-y-1">
+        <div class="font-extrabold text-[var(--text-primary)]">طريقة الاستيراد في برنامج Anki (3 خطوات):</div>
+        <ol class="list-decimal pr-5 space-y-0.5 text-[var(--text-secondary)]">
+          <li>افتح Anki على الكمبيوتر أو الهاتف واختر <strong>Import File (استيراد ملف)</strong> ثم اختر ملف <code>.txt</code>.</li>
+          <li>تأكد من تفعيل خيار <strong>Allow HTML in fields (السماح بـ HTML في الحقول)</strong> (التطبيق يقرأ ترويسة <code>#separator:tab</code> تلقائياً).</li>
+          <li>طابق العمود 1 بـ <strong>Front</strong>، والعمود 2 بـ <strong>Back</strong>، والعمود 3 بـ <strong>Tags</strong> ثم اضغط استيراد.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Module Filter Pills -->
+    <div class="print-hide flex flex-wrap gap-1.5" id="formula-filter-bar">
+      <button
+        type="button"
+        data-filter-mod="all"
+        class="formula-pill rounded-lg bg-[#8F1A1D] px-3 py-1.5 text-xs font-extrabold text-white"
+      >
+        جميع الوحدات (1–10)
+      </button>
+      {
+        MODULES.map((m) => (
+          <button
+            type="button"
+            data-filter-mod={String(m.num)}
+            class="formula-pill rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-bold hover:border-[#8F1A1D]"
+          >
+            الوحدة {m.padded}
+          </button>
+        ))
+      }
+    </div>
+
+    <!-- Formula Tables -->
+    <div class="space-y-8">
+      {
+        formulasData.modules.map((mod: { moduleNum: number; padded: string; headers: string[]; rows: string[][] }) => {
+          const meta = MODULES.find((x) => x.num === mod.moduleNum);
+          return (
+            <section class="formula-mod-section module-prose" data-formula-mod={String(mod.moduleNum)}>
+              <h2 class="flex items-center justify-between">
+                <span>
+                  الوحدة {mod.padded}: {meta?.titleAr}
+                </span>
+                <a
+                  href={`/modules/${meta?.slug}`}
+                  class="print-hide text-xs font-bold text-[var(--crimson-text)] hover:underline"
+                >
+                  فتح الوحدة ←
+                </a>
+              </h2>
+              <div class="table-scroll-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      {mod.headers.map((h) => (
+                        <th set:html={h} />
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {mod.rows.map((row) => (
+                      <tr>
+                        {row.map((cell) => (
+                          <td set:html={cell} />
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          );
+        })
+      }
+    </div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      document.getElementById('print-formulas-btn')?.addEventListener('click', () => {
+        const wasDark = document.documentElement.classList.contains('dark');
+        if (wasDark) document.documentElement.classList.remove('dark');
+        setTimeout(() => {
+          window.print();
+          if (wasDark) document.documentElement.classList.add('dark');
+        }, 50);
+      });
+
+      const pills = document.querySelectorAll('.formula-pill');
+      const sections = document.querySelectorAll('.formula-mod-section');
+      pills.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-filter-mod');
+          pills.forEach((p) => {
+            const active = p === btn;
+            p.classList.toggle('bg-[#8F1A1D]', active);
+            p.classList.toggle('text-white', active);
+            p.classList.toggle('bg-[var(--bg-surface)]', !active);
+          });
+          sections.forEach((sec) => {
+            const mod = sec.getAttribute('data-formula-mod');
+            sec.classList.toggle('hidden', target !== 'all' && mod !== target);
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

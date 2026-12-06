@@ -1,0 +1,190 @@
+---
+import { MODULES, type ModuleMeta } from '@/lib/modules-meta';
+import type { TocHeading } from '@/lib/markdown';
+
+interface Props {
+  activeSlug?: string;
+  currentPath?: string;
+  toc?: TocHeading[];
+}
+
+const { activeSlug, currentPath = '/', toc = [] } = Astro.props;
+
+const midtermModules = MODULES.filter((m) => m.group === 'midterm');
+const finalModules = MODULES.filter((m) => m.group === 'final');
+
+const tools = [
+  { href: '/exam', label: 'محاكي الاختبارات (159 سؤال)', icon: 'exam' },
+  { href: '/mistakes', label: 'بنك الأخطاء والمراجعة', icon: 'mistakes' },
+  { href: '/formulas', label: 'ورقة القوانين وبطاقات Anki', icon: 'formulas' },
+  { href: '/sandbox', label: 'مختبر الدوال التفاعلي', icon: 'sandbox' },
+  { href: '/glossary', label: 'المعجم ثنائي اللغة', icon: 'glossary' },
+  { href: '/full-book', label: 'الكتاب الكامل للطباعة (PDF)', icon: 'book' },
+];
+---
+
+<aside
+  id="app-sidebar"
+  class="print-hide fixed inset-y-0 right-0 z-40 w-76 translate-x-full border-l border-[var(--border-subtle)] bg-[var(--bg-surface)] transition-transform duration-200 lg:static lg:translate-x-0 lg:shrink-0"
+  aria-label="القائمة الجانبية للمنهج"
+>
+  <div class="flex h-full flex-col overflow-y-auto px-3.5 py-4">
+    <!-- Overall Progress -->
+    <div class="mb-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
+      <div class="flex items-center justify-between text-xs font-bold text-[var(--text-secondary)]">
+        <span>تقدّم المنهج</span>
+        <span id="sidebar-progress-text" class="text-[var(--crimson-text)]">0 / 10</span>
+      </div>
+      <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-[var(--border-subtle)]">
+        <div
+          id="sidebar-progress-bar"
+          class="h-full rounded-full bg-[var(--crimson-primary)] transition-all duration-300"
+          style="width: 0%"
+        ></div>
+      </div>
+    </div>
+
+    <!-- In-Page TOC if on a module page -->
+    {
+      toc.length > 0 && (
+        <div class="mb-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] p-3">
+          <div class="mb-2 text-xs font-extrabold tracking-wide text-[var(--crimson-text)]">
+            محتويات الوحدة الحالية
+          </div>
+          <nav id="module-toc" class="max-h-56 space-y-1 overflow-y-auto pl-1 text-xs">
+            {toc
+              .filter((h) => h.level <= 3)
+              .map((h) => (
+                <a
+                  href={`#${h.id}`}
+                  data-toc-id={h.id}
+                  class={`toc-link block rounded-md px-2 py-1 leading-snug text-[var(--text-secondary)] transition hover:bg-[var(--crimson-tint)] hover:text-[var(--crimson-text)] ${
+                    h.level === 3 ? 'pr-4 text-[11px]' : 'font-bold'
+                  }`}
+                >
+                  {h.text}
+                </a>
+              ))}
+          </nav>
+        </div>
+      )
+    }
+
+    <!-- Midterm Modules -->
+    <div class="mb-3">
+      <div class="mb-1.5 px-2 text-[11px] font-extrabold uppercase tracking-wider text-[var(--text-muted)]">
+        نطاق الميدتيرم (الوحدات 1 – 7)
+      </div>
+      <ul class="space-y-1">
+        {
+          midtermModules.map((m: ModuleMeta) => {
+            const isActive = activeSlug === m.slug;
+            return (
+              <li>
+                <a
+                  href={`/modules/${m.slug}`}
+                  class={`flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-xs font-semibold transition ${
+                    isActive
+                      ? 'bg-[var(--crimson-primary)] text-white shadow-sm'
+                      : 'text-[var(--text-primary)] hover:bg-[var(--crimson-tint)] hover:text-[var(--crimson-text)]'
+                  }`}
+                >
+                  <span
+                    class={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[11px] font-extrabold ${
+                      isActive
+                        ? 'bg-white/20 text-white'
+                        : 'bg-[var(--crimson-tint)] text-[var(--crimson-text)]'
+                    }`}
+                  >
+                    {m.padded}
+                  </span>
+                  <span class="line-clamp-2 flex-1 leading-snug">{m.titleAr}</span>
+                  <span
+                    data-module-check={String(m.num)}
+                    class="hidden shrink-0 text-emerald-500"
+                    title="مكتمل"
+                  >
+                    ✓
+                  </span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+
+    <!-- Final Modules -->
+    <div class="mb-4">
+      <div class="mb-1.5 px-2 text-[11px] font-extrabold uppercase tracking-wider text-[var(--text-muted)]">
+        نطاق النهائي (الوحدات 8 – 10)
+      </div>
+      <ul class="space-y-1">
+        {
+          finalModules.map((m: ModuleMeta) => {
+            const isActive = activeSlug === m.slug;
+            return (
+              <li>
+                <a
+                  href={`/modules/${m.slug}`}
+                  class={`flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-xs font-semibold transition ${
+                    isActive
+                      ? 'bg-[var(--crimson-primary)] text-white shadow-sm'
+                      : 'text-[var(--text-primary)] hover:bg-[var(--crimson-tint)] hover:text-[var(--crimson-text)]'
+                  }`}
+                >
+                  <span
+                    class={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-[11px] font-extrabold ${
+                      isActive
+                        ? 'bg-white/20 text-white'
+                        : 'bg-[var(--crimson-tint)] text-[var(--crimson-text)]'
+                    }`}
+                  >
+                    {m.padded}
+                  </span>
+                  <span class="line-clamp-2 flex-1 leading-snug">{m.titleAr}</span>
+                  <span
+                    data-module-check={String(m.num)}
+                    class="hidden shrink-0 text-emerald-500"
+                    title="مكتمل"
+                  >
+                    ✓
+                  </span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+
+    <!-- Study Tools -->
+    <div class="mt-auto border-t border-[var(--border-subtle)] pt-3">
+      <div class="mb-1.5 px-2 text-[11px] font-extrabold uppercase tracking-wider text-[var(--text-muted)]">
+        أدوات الدراسة والمراجعة
+      </div>
+      <ul class="space-y-1">
+        {
+          tools.map((t) => {
+            const active = currentPath === t.href || currentPath === `${t.href}/`;
+            return (
+              <li>
+                <a
+                  href={t.href}
+                  class={`flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
+                    active
+                      ? 'bg-[var(--crimson-tint-strong)] text-[var(--crimson-text)] font-bold'
+                      : 'text-[var(--text-secondary)] hover:bg-[var(--bg-canvas)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  <span class="h-1.5 w-1.5 rounded-full bg-[var(--crimson-primary)]"></span>
+                  <span>{t.label}</span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+  </div>
+</aside>

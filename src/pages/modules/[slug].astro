@@ -1,0 +1,336 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ModuleLabHost from '@/components/labs/ModuleLabHost';
+import { MODULES, getModuleByNum, type ModuleMeta } from '@/lib/modules-meta';
+import { renderModuleMarkdown } from '@/lib/markdown';
+
+export async function getStaticPaths() {
+  return MODULES.map((m) => ({
+    params: { slug: m.slug },
+    props: { moduleMeta: m },
+  }));
+}
+
+interface Props {
+  moduleMeta: ModuleMeta;
+}
+
+const { moduleMeta } = Astro.props;
+const filePath = path.resolve(process.cwd(), 'src/content/modules', moduleMeta.file);
+const rawMarkdown = fs.readFileSync(filePath, 'utf8');
+const rendered = await renderModuleMarkdown(rawMarkdown);
+
+const prevMod = getModuleByNum(moduleMeta.num - 1);
+const nextMod = getModuleByNum(moduleMeta.num + 1);
+---
+
+<BaseLayout
+  title={`الوحدة ${moduleMeta.padded}: ${moduleMeta.titleAr} | MAT114`}
+  description={moduleMeta.subtitleAr}
+  activeSlug={moduleMeta.slug}
+  toc={rendered.toc}
+>
+  <article
+    data-pagefind-body
+    data-module-num={String(moduleMeta.num)}
+    class="mx-auto max-w-4xl pb-16"
+  >
+    <!-- Module Top Header Bar -->
+    <div class="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="rounded-md bg-[var(--crimson-primary)] px-2.5 py-0.5 text-xs font-extrabold text-white">
+            الوحدة {moduleMeta.padded}
+          </span>
+          <span class="text-xs font-bold text-[var(--text-muted)]">
+            {moduleMeta.group === 'midterm' ? 'نطاق الميدتيرم' : 'نطاق النهائي'}
+          </span>
+        </div>
+        <h1 class="mt-1.5 text-xl font-extrabold text-[var(--text-primary)] sm:text-2xl">
+          {moduleMeta.titleAr}
+        </h1>
+        <p class="text-xs text-[var(--text-muted)]">
+          <bdi dir="ltr" class="en-term">{moduleMeta.titleEn}</bdi>
+        </p>
+      </div>
+
+      <div class="print-hide flex flex-wrap items-center gap-2">
+        <button
+          id="global-recall-toggle"
+          type="button"
+          class="rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] px-3 py-1.5 text-xs font-bold text-[var(--text-primary)] transition hover:border-[var(--crimson-primary)]"
+        >
+          وضع الاسترجاع النشط: مفعّل
+        </button>
+        <button
+          id="module-complete-btn"
+          data-module-id={String(moduleMeta.num)}
+          type="button"
+          class="rounded-lg border border-[var(--crimson-primary)] bg-[var(--crimson-tint)] px-3 py-1.5 text-xs font-extrabold text-[var(--crimson-text)] transition hover:bg-[var(--crimson-primary)] hover:text-white"
+        >
+          تحديد كمكتمل ✓
+        </button>
+      </div>
+    </div>
+
+    <!-- Interactive Math Lab for this Module (Modules 1-6, 8-10) -->
+    {
+      moduleMeta.labId && moduleMeta.labTitleAr && (
+        <ModuleLabHost client:visible labId={moduleMeta.labId} labTitleAr={moduleMeta.labTitleAr} />
+      )
+    }
+
+    <!-- Module Content (100% Verbatim Lossless) -->
+    <div id="module-prose-root" class="module-prose" set:html={rendered.html} />
+
+    <!-- Prev / Next Navigation -->
+    <nav class="print-hide mt-12 grid gap-3 border-t border-[var(--border-subtle)] pt-6 sm:grid-cols-2">
+      {
+        prevMod ? (
+          <a
+            href={`/modules/${prevMod.slug}`}
+            class="flex flex-col rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 transition hover:border-[var(--crimson-primary)]"
+          >
+            <span class="text-[11px] font-bold text-[var(--text-muted)]">→ الوحدة السابقة</span>
+            <span class="mt-1 text-sm font-extrabold text-[var(--text-primary)]">
+              {prevMod.padded}. {prevMod.titleAr}
+            </span>
+          </a>
+        ) : (
+          <div />
+        )
+      }
+      {
+        nextMod && (
+          <a
+            href={`/modules/${nextMod.slug}`}
+            class="flex flex-col items-end rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4 text-left transition hover:border-[var(--crimson-primary)]"
+          >
+            <span class="text-[11px] font-bold text-[var(--text-muted)]">الوحدة التالية ←</span>
+            <span class="mt-1 text-sm font-extrabold text-[var(--text-primary)]">
+              {nextMod.padded}. {nextMod.titleAr}
+            </span>
+          </a>
+        )
+      }
+    </nav>
+  </article>
+
+  <!-- Floating Bilingual Glossary Tooltip -->
+  <div
+    id="glossary-tooltip"
+    class="print-hide pointer-events-auto fixed z-50 hidden w-72 rounded-xl border border-[var(--crimson-primary)]/40 bg-[var(--bg-canvas)] p-3.5 shadow-xl"
+    role="tooltip"
+  >
+    <div class="flex items-start justify-between gap-2">
+      <div>
+        <div id="gt-en" dir="ltr" class="text-xs font-extrabold text-[var(--crimson-text)]"></div>
+        <div id="gt-ar" class="text-sm font-extrabold text-[var(--text-primary)]"></div>
+      </div>
+      <button id="gt-close" type="button" class="text-xs font-bold text-[var(--text-muted)] hover:text-[var(--text-primary)]">✕</button>
+    </div>
+    <p id="gt-desc" class="mt-1.5 text-xs leading-relaxed text-[var(--text-secondary)]"></p>
+    <a id="gt-link" href="/glossary" class="mt-2 inline-block text-[11px] font-bold text-[var(--crimson-text)] underline">
+      الانتقال للوحدة المُعرِّفة ←
+    </a>
+  </div>
+
+  <script is:inline>
+    (() => {
+      // 1. Module completion toggle
+      const completeBtn = document.getElementById('module-complete-btn');
+      const modId = completeBtn?.getAttribute('data-module-id');
+      function syncCompleteBtn() {
+        if (!completeBtn || !modId) return;
+        const list = JSON.parse(localStorage.getItem('mat114_completed_modules') || '[]').map(String);
+        const done = list.includes(modId);
+        completeBtn.textContent = done ? 'مكتملة (اضغط للإلغاء) ✓' : 'تحديد كمكتمل ✓';
+        completeBtn.classList.toggle('bg-[var(--crimson-primary)]', done);
+        completeBtn.classList.toggle('text-white', done);
+      }
+      syncCompleteBtn();
+      completeBtn?.addEventListener('click', () => {
+        if (!modId) return;
+        const list = JSON.parse(localStorage.getItem('mat114_completed_modules') || '[]').map(String);
+        const idx = list.indexOf(modId);
+        if (idx >= 0) list.splice(idx, 1);
+        else list.push(modId);
+        localStorage.setItem('mat114_completed_modules', JSON.stringify(list));
+        syncCompleteBtn();
+        window.dispatchEvent(new Event('mat114-progress-updated'));
+      });
+
+      // 2. Scroll-spy for TOC
+      const tocLinks = document.querySelectorAll('.toc-link');
+      if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+        const headings = Array.from(document.querySelectorAll('#module-prose-root h2, #module-prose-root h3'));
+        const obs = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                const id = entry.target.getAttribute('id');
+                tocLinks.forEach((a) => {
+                  const active = a.getAttribute('data-toc-id') === id;
+                  a.classList.toggle('bg-[var(--crimson-tint)]', active);
+                  a.classList.toggle('text-[var(--crimson-text)]', active);
+                  a.classList.toggle('font-bold', active);
+                });
+                break;
+              }
+            }
+          },
+          { rootMargin: '-80px 0px -70% 0px' }
+        );
+        headings.forEach((h) => obs.observe(h));
+      }
+
+      // 3. Step-by-Step Solution Reveal (Active Recall vs Reading Mode)
+      let recallMode = localStorage.getItem('mat114_recall_mode') || 'active';
+      const recallToggle = document.getElementById('global-recall-toggle');
+      const callouts = Array.from(document.querySelectorAll('[data-step-callout="true"]'));
+
+      const calloutStates = callouts.map((el) => {
+        const steps = Array.from(el.querySelectorAll('.step-item'));
+        const controls = document.createElement('div');
+        controls.className = 'step-controls print-hide';
+
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.className = 'step-btn step-btn-primary';
+        nextBtn.textContent = 'الخطوة التالية';
+
+        const showAllBtn = document.createElement('button');
+        showAllBtn.type = 'button';
+        showAllBtn.className = 'step-btn';
+        showAllBtn.textContent = 'إظهار الحل بالكامل';
+
+        const hideBtn = document.createElement('button');
+        hideBtn.type = 'button';
+        hideBtn.className = 'step-btn';
+        hideBtn.textContent = 'إعادة إخفاء';
+
+        const counter = document.createElement('span');
+        counter.className = 'step-counter';
+
+        controls.append(nextBtn, showAllBtn, hideBtn, counter);
+        el.querySelector('.callout-body')?.appendChild(controls);
+
+        const state = {
+          el,
+          steps,
+          revealed: recallMode === 'reading' ? steps.length : 0,
+          nextBtn,
+          showAllBtn,
+          hideBtn,
+          counter,
+        };
+
+        const render = () => {
+          const total = state.steps.length;
+          state.steps.forEach((s, idx) => {
+            s.classList.toggle('step-hidden', idx >= state.revealed);
+          });
+          state.counter.textContent = `خطوة ${state.revealed} من ${total}`;
+          state.nextBtn.disabled = state.revealed >= total;
+          state.showAllBtn.disabled = state.revealed >= total;
+          state.hideBtn.disabled = state.revealed === 0;
+        };
+
+        nextBtn.addEventListener('click', () => {
+          if (state.revealed < state.steps.length) {
+            state.revealed++;
+            render();
+          }
+        });
+        showAllBtn.addEventListener('click', () => {
+          state.revealed = state.steps.length;
+          render();
+        });
+        hideBtn.addEventListener('click', () => {
+          state.revealed = 0;
+          render();
+        });
+
+        render();
+        return { state, render };
+      });
+
+      function updateRecallButton() {
+        if (!recallToggle) return;
+        recallToggle.textContent =
+          recallMode === 'active'
+            ? 'وضع الاسترجاع النشط: مفعّل'
+            : 'وضع القراءة الكاملة: مفعّل';
+      }
+      updateRecallButton();
+
+      recallToggle?.addEventListener('click', () => {
+        recallMode = recallMode === 'active' ? 'reading' : 'active';
+        localStorage.setItem('mat114_recall_mode', recallMode);
+        updateRecallButton();
+        calloutStates.forEach(({ state, render }) => {
+          state.revealed = recallMode === 'reading' ? state.steps.length : 0;
+          render();
+        });
+      });
+
+      // 4. .en-term Hover/Tap Bilingual Glossary Tooltips
+      const tooltip = document.getElementById('glossary-tooltip');
+      const gtEn = document.getElementById('gt-en');
+      const gtAr = document.getElementById('gt-ar');
+      const gtDesc = document.getElementById('gt-desc');
+      const gtLink = document.getElementById('gt-link');
+      document.getElementById('gt-close')?.addEventListener('click', () => tooltip?.classList.add('hidden'));
+
+      fetch('/data/glossary.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (!data || !Array.isArray(data.terms)) return;
+          const dict = new Map();
+          data.terms.forEach((t) => dict.set(t.term.toLowerCase(), t));
+
+          document.querySelectorAll('#module-prose-root .en-term').forEach((el) => {
+            const raw = (el.getAttribute('data-term') || el.textContent || '').trim().toLowerCase();
+            if (dict.has(raw)) {
+              el.setAttribute('data-has-glossary', 'true');
+            }
+          });
+
+          const showFor = (target) => {
+            const key = (target.getAttribute('data-term') || target.textContent || '').trim().toLowerCase();
+            const item = dict.get(key);
+            if (!item || !tooltip) return;
+            if (gtEn) gtEn.textContent = item.term;
+            if (gtAr) gtAr.textContent = item.arTitle;
+            if (gtDesc) gtDesc.textContent = item.explanation;
+            if (gtLink) gtLink.setAttribute('href', `/modules/${item.moduleSlug}`);
+
+            const rect = target.getBoundingClientRect();
+            const top = Math.min(window.innerHeight - 170, Math.max(12, rect.bottom + 8));
+            const left = Math.min(window.innerWidth - 300, Math.max(12, rect.left));
+            tooltip.style.top = `${top}px`;
+            tooltip.style.left = `${left}px`;
+            tooltip.classList.remove('hidden');
+          };
+
+          const root = document.getElementById('module-prose-root');
+          root?.addEventListener('click', (e) => {
+            const termEl = e.target?.closest?.('.en-term[data-has-glossary="true"]');
+            if (termEl) {
+              e.stopPropagation();
+              showFor(termEl);
+            } else if (!e.target?.closest?.('#glossary-tooltip')) {
+              tooltip?.classList.add('hidden');
+            }
+          });
+          root?.addEventListener('mouseover', (e) => {
+            const termEl = e.target?.closest?.('.en-term[data-has-glossary="true"]');
+            if (termEl) showFor(termEl);
+          });
+        })
+        .catch(() => {});
+    })();
+  </script>
+</BaseLayout>

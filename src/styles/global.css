@@ -1,0 +1,529 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #FFFFFF;
+  --bg-surface: #FAFAFA;
+  --bg-elevated: #FFFFFF;
+  --text-primary: #1F2937;
+  --text-secondary: #4B5563;
+  --text-muted: #6B7280;
+  --border-subtle: #E4E4E7;
+  --border-strong: #D4D4D8;
+
+  --crimson-primary: #8F1A1D;
+  --crimson-hover: #6B1215;
+  --crimson-tint: #FDF2F2;
+  --crimson-tint-strong: #FEE2E2;
+  --crimson-text: #8F1A1D;
+
+  --callout-def-border: #8F1A1D;
+  --callout-def-bg: #FDF2F2;
+  --callout-thm-border: #1E3A8A;
+  --callout-thm-bg: #EFF6FF;
+  --callout-prf-border: #475569;
+  --callout-prf-bg: #F8FAFC;
+  --callout-ex-border: #047857;
+  --callout-ex-bg: #ECFDF5;
+  --callout-note-border: #B45309;
+  --callout-note-bg: #FFFBEB;
+}
+
+.dark {
+  --bg-canvas: #09090B;
+  --bg-surface: #111114;
+  --bg-elevated: #18181B;
+  --text-primary: #F4F4F5;
+  --text-secondary: #D4D4D8;
+  --text-muted: #A1A1AA;
+  --border-subtle: #27272A;
+  --border-strong: #3F3F46;
+
+  --crimson-primary: #8F1A1D;
+  --crimson-hover: #A82327;
+  --crimson-tint: rgba(143, 26, 29, 0.16);
+  --crimson-tint-strong: rgba(143, 26, 29, 0.28);
+  --crimson-text: #F06469;
+
+  --callout-def-border: #F06469;
+  --callout-def-bg: rgba(143, 26, 29, 0.12);
+  --callout-thm-border: #60A5FA;
+  --callout-thm-bg: rgba(30, 58, 138, 0.18);
+  --callout-prf-border: #94A3B8;
+  --callout-prf-bg: rgba(71, 85, 105, 0.16);
+  --callout-ex-border: #34D399;
+  --callout-ex-bg: rgba(4, 120, 87, 0.14);
+  --callout-note-border: #FBBF24;
+  --callout-note-bg: rgba(180, 83, 9, 0.15);
+}
+
+html {
+  font-family: "Cairo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.85;
+  font-feature-settings: "kern" 1;
+}
+
+/* KaTeX BiDi & Overflow Isolation */
+.katex {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-size: 1.04em;
+}
+
+.katex-display {
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.55rem 0.25rem;
+  margin: 0.75rem 0;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+.katex .text {
+  font-family: "Cairo", KaTeX_Main, serif;
+}
+
+/* Inline English Terms BiDi */
+.en-term {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-weight: 600;
+  font-size: 0.94em;
+}
+
+.module-prose .en-term[data-has-glossary="true"] {
+  border-bottom: 1px dashed var(--crimson-text);
+  cursor: help;
+  transition: background-color 0.15s ease;
+}
+
+.module-prose .en-term[data-has-glossary="true"]:hover {
+  background-color: var(--crimson-tint);
+  border-radius: 3px;
+}
+
+/* Interactive Figures Isolation */
+figure.math-figure {
+  direction: ltr;
+  unicode-bidi: isolate;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.875rem;
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+/* Mafs Theme Overrides */
+.math-figure .MafsView {
+  --mafs-bg: #ffffff;
+  --mafs-fg: #1f2937;
+  --mafs-origin-color: #9ca3af;
+  --mafs-line-color: #e4e4e7;
+  --mafs-blue: #1e3a8a;
+  --mafs-red: #8f1a1d;
+  --mafs-green: #047857;
+  --mafs-yellow: #b45309;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.dark .math-figure .MafsView {
+  --mafs-bg: #111114;
+  --mafs-fg: #f4f4f5;
+  --mafs-origin-color: #52525b;
+  --mafs-line-color: #27272a;
+  --mafs-red: #f06469;
+  --mafs-blue: #60a5fa;
+  --mafs-green: #34d399;
+}
+
+/* Prose Typography */
+.module-prose h1,
+.module-prose h2,
+.module-prose h3,
+.module-prose h4 {
+  font-weight: 800;
+  color: var(--text-primary);
+  scroll-margin-top: 5.5rem;
+  line-height: 1.45;
+}
+
+.module-prose h1 {
+  font-size: 1.85rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  color: var(--crimson-text);
+}
+
+.module-prose h2 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--border-subtle);
+}
+
+.module-prose h3 {
+  font-size: 1.22rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.65rem;
+  color: var(--crimson-text);
+}
+
+.module-prose h4 {
+  font-size: 1.08rem;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.module-prose p {
+  margin: 0.75rem 0;
+}
+
+.module-prose ul,
+.module-prose ol {
+  margin: 0.75rem 0;
+  padding-inline-start: 1.5rem;
+}
+
+.module-prose ul {
+  list-style-type: disc;
+}
+
+.module-prose ol {
+  list-style-type: decimal;
+}
+
+.module-prose li {
+  margin: 0.35rem 0;
+}
+
+.module-prose hr {
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+  margin: 2rem 0;
+}
+
+.module-prose pre {
+  direction: ltr;
+  unicode-bidi: isolate;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  margin: 1.25rem 0;
+}
+
+.module-prose code:not(pre code) {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.3rem;
+  font-size: 0.88em;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Tables */
+.table-scroll-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+}
+
+.module-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.module-prose thead {
+  background-color: var(--crimson-primary);
+  color: #FFFFFF;
+}
+
+.module-prose th {
+  padding: 0.75rem 0.9rem;
+  text-align: right;
+  font-weight: 700;
+  border-bottom: 2px solid var(--crimson-hover);
+}
+
+.module-prose td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.module-prose tbody tr:nth-child(even) {
+  background-color: var(--bg-surface);
+}
+
+/* Academic Callouts */
+.academic-callout {
+  margin: 1.4rem 0;
+  border-radius: 0.85rem;
+  border: 1px solid var(--border-subtle);
+  border-inline-start-width: 5px;
+  padding: 1rem 1.15rem;
+  background-color: var(--bg-surface);
+}
+
+.callout-definition {
+  border-inline-start-color: var(--callout-def-border);
+  background-color: var(--callout-def-bg);
+}
+
+.callout-theorem {
+  border-inline-start-color: var(--callout-thm-border);
+  background-color: var(--callout-thm-bg);
+}
+
+.callout-proof {
+  border-inline-start-color: var(--callout-prf-border);
+  background-color: var(--callout-prf-bg);
+  border-style: dashed;
+  border-inline-start-style: solid;
+}
+
+.callout-example {
+  border-inline-start-color: var(--callout-ex-border);
+  background-color: var(--callout-ex-bg);
+}
+
+.callout-note {
+  border-inline-start-color: var(--callout-note-border);
+  background-color: var(--callout-note-bg);
+}
+
+.callout-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.55rem;
+  font-weight: 700;
+}
+
+.callout-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.callout-definition .callout-icon,
+.callout-definition .callout-badge {
+  color: var(--callout-def-border);
+}
+
+.callout-theorem .callout-icon,
+.callout-theorem .callout-badge {
+  color: var(--callout-thm-border);
+}
+
+.callout-proof .callout-icon,
+.callout-proof .callout-badge {
+  color: var(--callout-prf-border);
+}
+
+.callout-example .callout-icon,
+.callout-example .callout-badge {
+  color: var(--callout-ex-border);
+}
+
+.callout-note .callout-icon,
+.callout-note .callout-badge {
+  color: var(--callout-note-border);
+}
+
+.callout-badge {
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  background-color: var(--bg-canvas);
+  border: 1px solid currentColor;
+}
+
+.callout-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.callout-body > :first-child {
+  margin-top: 0;
+}
+
+.callout-body > :last-child {
+  margin-bottom: 0;
+}
+
+/* Step-by-Step Active Recall Reveal (Module pages only) */
+.step-item.step-hidden {
+  display: none !important;
+}
+
+.step-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border-strong);
+}
+
+.step-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  transition: all 0.15s ease;
+}
+
+.step-btn:hover:not(:disabled) {
+  border-color: var(--crimson-primary);
+  color: var(--crimson-text);
+}
+
+.step-btn-primary {
+  background-color: var(--crimson-primary);
+  border-color: var(--crimson-primary);
+  color: #FFFFFF;
+}
+
+.step-btn-primary:hover:not(:disabled) {
+  background-color: var(--crimson-hover);
+  color: #FFFFFF;
+}
+
+.step-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.step-counter {
+  margin-inline-start: auto;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/* Full Book Print Route overrides */
+.book-print-root .step-item.step-hidden {
+  display: revert !important;
+}
+
+.book-print-root .step-controls {
+  display: none !important;
+}
+
+/* Commercial-Grade Print Rules */
+@page {
+  size: A4;
+  margin: 18mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #1F2937 !important;
+    font-size: 10.5pt;
+    line-height: 1.65;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .print-hide,
+  .print\:hidden,
+  .step-controls,
+  nav,
+  aside {
+    display: none !important;
+  }
+
+  .step-item.step-hidden {
+    display: revert !important;
+  }
+
+  .book-module-section {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .book-cover-page {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .book-toc-page {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .callout-header {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .callout-definition,
+  .callout-note,
+  .katex-display,
+  figure.math-figure,
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Allow long worked examples & proofs to break naturally across pages */
+  .callout-example,
+  .callout-proof,
+  .callout-theorem {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .katex-display {
+    overflow-x: visible !important;
+    max-width: 100% !important;
+  }
+
+  .table-scroll-wrap {
+    overflow: visible !important;
+    border: none !important;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+}

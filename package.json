@@ -1,0 +1,53 @@
+{
+  "name": "mat114-study-platform",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "generate-data": "node scripts/process-questions.mjs && node scripts/build-anki.mjs && node scripts/extract-glossary.mjs && node scripts/extract-formulas.mjs",
+    "prebuild": "npm run generate-data",
+    "dev": "astro dev",
+    "build": "astro build && npx pagefind --site dist && node scripts/inject-pagefind-sw.mjs",
+    "preview": "astro preview",
+    "export-pdf": "node scripts/export-pdf.mjs",
+    "audit": "node scripts/audit-build.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "npx astro check"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "npm@12",
+  "dependencies": {
+    "@astrojs/react": "^4.2.1",
+    "@tailwindcss/vite": "^4.1.4",
+    "@vite-pwa/astro": "^1.0.1",
+    "astro": "^5.7.10",
+    "hast-util-to-string": "^3.0.1",
+    "katex": "^0.16.21",
+    "lucide-react": "^0.487.0",
+    "mafs": "^0.21.0",
+    "mathjs": "^14.2.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "rehype-katex": "^7.0.1",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.1",
+    "tailwindcss": "^4.1.4",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/mathjs": "^9.4.2",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "pagefind": "^1.3.0",
+    "playwright": "^1.51.1",
+    "typescript": "^5.8.2"
+  }
+}

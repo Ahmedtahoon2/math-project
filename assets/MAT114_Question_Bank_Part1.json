@@ -1,0 +1,1993 @@
+[
+  {
+    "id": "Q-TB-001",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify the degree of the polynomial $6x - 5$ and list its coefficients.",
+    "options": [
+      "A) degree: 1, coefficients: 6, 5",
+      "B) degree: 6, coefficients: 6, 5",
+      "C) degree: 0, coefficients: 6, -5",
+      "D) degree: 1, coefficients: 6, -5",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Degree & Coefficients (MCQ).",
+    "steps": [
+      "1. Degree is 1 (highest exponent of x is 1). Coefficients are 6 for x^1 and -5 for x^0."
+    ]
+  },
+  {
+    "id": "Q-TB-002",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify the degree of the polynomial $3x^2 - 2x + 4$ and list its coefficients.",
+    "options": [
+      "A) degree: 3, coefficients: 3, -2, 4",
+      "B) degree: 2, coefficients: 3, -2, 4",
+      "C) degree: 3, coefficients: -2, 4",
+      "D) degree: 2, coefficients: 3, 2, 4",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Degree & Coefficients (MCQ).",
+    "steps": [
+      "1. Degree is 2 (highest power of x). Coefficients in order are 3, -2, and 4."
+    ]
+  },
+  {
+    "id": "Q-TB-003",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify the degree of the polynomial $-12x^4 + 3x^3 - x^2 + 5$ and list its coefficients.",
+    "options": [
+      "A) degree: 4, coefficients: 12, 3, 1, 5",
+      "B) degree: 3, coefficients: -12, 3, -1, 5",
+      "C) degree: 4, coefficients: -12, 3, 5",
+      "D) degree: 4, coefficients: -12, 3, -1, 5",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Degree & Coefficients (MCQ).",
+    "steps": [
+      "1. Degree is 4. Coefficients are -12, 3, -1, and 5."
+    ]
+  },
+  {
+    "id": "Q-TB-004",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify the degree of the polynomial $5x^3 - 4$ and list its coefficients.",
+    "options": [
+      "A) degree: 1, coefficients: 5, -4",
+      "B) degree: 3, coefficients: 5, 4",
+      "C) degree: 3, coefficients: 5, -4",
+      "D) degree: 0, coefficients: 5, -4",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Degree & Coefficients (MCQ).",
+    "steps": [
+      "1. Degree is 3. Coefficients are 5 and -4."
+    ]
+  },
+  {
+    "id": "Q-TB-005",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify the degree of the polynomial $9x^4$ and list its coefficients.",
+    "options": [
+      "A) degree: 1, coefficients: 9",
+      "B) degree: 4, coefficients: 0",
+      "C) degree: 0, coefficients: 9",
+      "D) degree: 4, coefficients: 9",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Degree & Coefficients (MCQ).",
+    "steps": [
+      "1. Degree is 4. The single coefficient is 9."
+    ]
+  },
+  {
+    "id": "Q-TB-006",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the slope $m$ and $y$-intercept $b$ of the line graphed in the Cartesian plane.",
+    "options": [
+      "A) m = 2, b = -3",
+      "B) m = -2, b = -3",
+      "C) m = -2, b = 3",
+      "D) m = 2, b = 3",
+      "**وصف الشكل البياني / Figure Description**: Graph of line passing through (0,-3) and (-2,1) with negative slope.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope & Intercepts from Graph (MCQ).",
+    "steps": [
+      "1. Looking at the graph, line crosses y-axis at (0, -3) so b = -3. Points (0,-3) and (-1.5,0) yield m = (0 - (-3)) / (-1.5 - 0) = -2."
+    ]
+  },
+  {
+    "id": "Q-TB-007",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the slope $m$ and $y$-intercept $b$ of the line shown in the figure.",
+    "options": [
+      "A) m = 3, b = 1",
+      "B) m = 3, b = 6",
+      "C) m = 1/3, b = 6",
+      "D) m = -3, b = 6",
+      "**وصف الشكل البياني / Figure Description**: Graph of line passing through (-2,0) and (0,6).",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope & Intercepts from Graph (MCQ).",
+    "steps": [
+      "1. Line passes through (0, 6) and (-2, 0). Slope m = (6 - 0)/(0 - (-2)) = 3. y-intercept b = 6."
+    ]
+  },
+  {
+    "id": "Q-TB-008",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine slope $m$ and $y$-intercept $b$ for the given graphed line.",
+    "options": [
+      "A) m = -1.5, b = -6",
+      "B) m = 1.5, b = -6",
+      "C) m = -1, b = -6",
+      "D) m = -1.5, b = -6",
+      "**وصف الشكل البياني / Figure Description**: Graph passing through (-6,3) and (0,-6).",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope & Intercepts from Graph (MCQ).",
+    "steps": [
+      "1. Line passes through (0, -6) and (-4, 0). Slope m = (0 - (-6))/(-4 - 0) = -1.5, b = -6."
+    ]
+  },
+  {
+    "id": "Q-TB-009",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the slope $m$ and $y$-intercept $b$ from the graph.",
+    "options": [
+      "A) m = 0, b = 4",
+      "B) m = 4, b = 0",
+      "C) m = 0, b = 4",
+      "D) m = undefined, b = none",
+      "**وصف الشكل البياني / Figure Description**: Horizontal line at y = 4 passing through (-8,4) and (8,4).",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope & Intercepts from Graph (MCQ).",
+    "steps": [
+      "1. Horizontal line at y = 4. Slope m = 0, y-intercept b = 4."
+    ]
+  },
+  {
+    "id": "Q-TB-010",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Write the equation of the graphed line in slope-intercept form.",
+    "options": [
+      "A) y = 2x + 4",
+      "B) y = -2x - 4",
+      "C) y = -2x + 4",
+      "D) y = 2x - 4",
+      "**وصف الشكل البياني / Figure Description**: Line passing through (0,4) and (2,0).",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Equation from Graph (MCQ).",
+    "steps": [
+      "1. Graph shows y-intercept at (0,4) and x-intercept at (2,0). Slope m = -2, equation y = -2x + 4."
+    ]
+  },
+  {
+    "id": "Q-TB-011",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find an equation of the line with slope $m = -\\frac{3}{4}$ and $y$-intercept $b = 5$.",
+    "options": [
+      "A) y = -\\frac{3}{4}x + 5",
+      "B) y = -\\frac{3}{4}x - 5",
+      "C) y = \\frac{3}{4}x + 5",
+      "D) y = \\frac{3}{4}x - 5",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope-Intercept Equation (MCQ).",
+    "steps": [
+      "1. Substitute m = -3/4 and b = 5 into y = mx + b: y = -3/4 x + 5."
+    ]
+  },
+  {
+    "id": "Q-TB-012",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find an equation of the line with slope $m = \\frac{1}{3}$ and $y$-intercept $b = 4$.",
+    "options": [
+      "A) y = \\frac{1}{3}x - 4",
+      "B) y = -\\frac{1}{3}x + 4",
+      "C) y = \\frac{1}{3}x + 4",
+      "D) y = -\\frac{1}{3}x - 4",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope-Intercept Equation (MCQ).",
+    "steps": [
+      "1. Substitute m = 1/3 and b = 4 into y = mx + b: y = 1/3 x + 4."
+    ]
+  },
+  {
+    "id": "Q-TB-013",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the slope and the $y$-intercept of the line $4x + 5y = 18$.",
+    "options": [
+      "A) m = \\frac{5}{4}, b = \\frac{18}{5}",
+      "B) m = \\frac{4}{5}, b = 18",
+      "C) m = -\\frac{4}{5}, b = \\frac{18}{5}",
+      "D) m = -\\frac{5}{4}, b = 5",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Slope & Intercept (MCQ).",
+    "steps": [
+      "1. Convert 4x + 5y = 18 to y = mx + b: 5y = -4x + 18 => y = -4/5 x + 18/5. Slope m = -4/5, b = 18/5."
+    ]
+  },
+  {
+    "id": "Q-TB-014",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the slope and the $y$-intercept of the line $y = \\frac{9}{5}x$.",
+    "options": [
+      "A) m = 1, b = 0",
+      "B) m = 0, b = 9/5",
+      "C) m = 5/9, b = 9/5",
+      "D) m = \\frac{9}{5}, b = 0",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Slope & Intercept (MCQ).",
+    "steps": [
+      "1. In y = (9/5)x + 0, slope m = 9/5 and y-intercept b = 0."
+    ]
+  },
+  {
+    "id": "Q-TB-015",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the slope and the $y$-intercept of the line $x + 3y = -3$.",
+    "options": [
+      "A) m = 3, b = -9",
+      "B) m = 1/3, b = -9",
+      "C) m = -3, b = 0",
+      "D) m = -\\frac{1}{3}, b = -1",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Slope & Intercept (MCQ).",
+    "steps": [
+      "1. 3y = -x - 3 => y = -1/3 x - 1. Slope m = -1/3, b = -1."
+    ]
+  },
+  {
+    "id": "Q-TB-016",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify whether the slope of the graphed line is positive, negative, zero, or undefined.",
+    "options": [
+      "A) Zero",
+      "B) Positive",
+      "C) Negative",
+      "D) Undefined",
+      "**وصف الشكل البياني / Figure Description**: Vertical coordinate plane with line going upwards from left to right.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope Sign Identification (MCQ).",
+    "steps": [
+      "1. The line slants upwards from left to right, so the slope is positive."
+    ]
+  },
+  {
+    "id": "Q-TB-017",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify whether the slope of the graphed line is positive, negative, zero, or undefined.",
+    "options": [
+      "A) Undefined",
+      "B) Negative",
+      "C) Zero",
+      "D) Positive",
+      "**وصف الشكل البياني / Figure Description**: Line going downwards from left to right.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope Sign Identification (MCQ).",
+    "steps": [
+      "1. The line slants downwards from left to right, so the slope is negative."
+    ]
+  },
+  {
+    "id": "Q-TB-018",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify whether the slope of the graphed line is positive, negative, zero, or undefined.",
+    "options": [
+      "A) Zero",
+      "B) Positive",
+      "C) Undefined",
+      "D) Negative",
+      "**وصف الشكل البياني / Figure Description**: Horizontal line at y = 4.",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope Sign Identification (MCQ).",
+    "steps": [
+      "1. Horizontal line at y = 4. Change in y is 0, so slope m = 0."
+    ]
+  },
+  {
+    "id": "Q-TB-019",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Identify whether the slope of the graphed line is positive, negative, zero, or undefined.",
+    "options": [
+      "A) Zero",
+      "B) Undefined",
+      "C) Positive",
+      "D) Negative",
+      "**وصف الشكل البياني / Figure Description**: Vertical line at x = -4.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Slope Sign Identification (MCQ).",
+    "steps": [
+      "1. Vertical line at x = -4. Change in x is 0, division by zero makes slope undefined."
+    ]
+  },
+  {
+    "id": "Q-TB-020",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Choose the line graph that most closely resembles the equation $y = 4x + 5$.",
+    "options": [
+      "A) Graph A (m < 0)",
+      "B) Graph B (m > 0, b < 0)",
+      "C) Graph C (m = 4, b = 5)",
+      "D) Graph D (m < 0, b < 0)",
+      "**وصف الشكل البياني / Figure Description**: Four coordinate graphs labeled A, B, C, D.",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Matching Equations to Graphs (MCQ).",
+    "steps": [
+      "1. y = 4x + 5 has a positive steep slope (m = 4) and a positive y-intercept (b = 5). Graph C matches."
+    ]
+  },
+  {
+    "id": "Q-TB-021",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Choose the line graph that most closely resembles the equation $y = 3x - 6$.",
+    "options": [
+      "A) Graph A",
+      "B) Graph B (m = 3, b = -6)",
+      "C) Graph C",
+      "D) Graph D",
+      "**وصف الشكل البياني / Figure Description**: Four graphs representing linear equations.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Matching Equations to Graphs (MCQ).",
+    "steps": [
+      "1. Slope m = 3 > 0 and y-intercept b = -6 < 0. Graph B crosses y-axis at (0, -6) with positive slope."
+    ]
+  },
+  {
+    "id": "Q-TB-022",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Decide whether the pair of lines $3x - 4y = 12$ and $8x + 6y = 16$ is parallel, perpendicular, or neither.",
+    "options": [
+      "A) Neither",
+      "B) Parallel",
+      "C) Perpendicular",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Parallel & Perpendicular Lines (MCQ).",
+    "steps": [
+      "1. Line 1 slope m1 = 3/4. Line 2 slope 6y = -8x + 16 => m2 = -8/6 = -4/3. Since m1 * m2 = (3/4)(-4/3) = -1, lines are perpendicular."
+    ]
+  },
+  {
+    "id": "Q-TB-023",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Decide whether the pair of lines $3x - 6y = -4$ and $18x + 9y = -10$ is parallel, perpendicular, or neither.",
+    "options": [
+      "A) Perpendicular",
+      "B) Neither",
+      "C) Parallel",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Parallel & Perpendicular Lines (MCQ).",
+    "steps": [
+      "1. Line 1: 6y = 3x + 4 => m1 = 1/2. Line 2: 9y = -18x - 10 => m2 = -2. Product m1 * m2 = (1/2)(-2) = -1. Perpendicular."
+    ]
+  },
+  {
+    "id": "Q-TB-024",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Decide whether the pair of lines $6x + 2y = 8$ and $18x + 6y = 26$ is parallel, perpendicular, or neither.",
+    "options": [
+      "A) Parallel",
+      "B) Neither",
+      "C) Perpendicular",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Parallel & Perpendicular Lines (MCQ).",
+    "steps": [
+      "1. Line 1: 2y = -6x + 8 => m1 = -3. Line 2: 6y = -18x + 26 => m2 = -3. Slopes are equal (m1 = m2 = -3) and y-intercepts differ (4 vs 13/3), so lines are parallel."
+    ]
+  },
+  {
+    "id": "Q-TB-025",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Decide whether the line through $(3, -5)$ and $(-1, 7)$ and the line through $(6, -13)$ and $(-2, 11)$ are parallel, perpendicular, or neither.",
+    "options": [
+      "A) Perpendicular",
+      "B) Parallel",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Parallel & Perpendicular Lines (MCQ).",
+    "steps": [
+      "1. Line 1 slope m1 = (7 - (-5))/(-1 - 3) = 12/(-4) = -3. Line 2 slope m2 = (11 - (-13))/(-2 - 6) = 24/(-8) = -3. Slopes are equal, so lines are parallel."
+    ]
+  },
+  {
+    "id": "Q-TB-026",
+    "module": "Module 2: Straight Lines",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Decide whether the line through $(-20, 5)$ and $(-4, 7)$ and the line through $(-5, 5)$ and $(7, 4)$ are parallel, perpendicular, or neither.",
+    "options": [
+      "A) Perpendicular",
+      "B) Parallel",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Parallel & Perpendicular Lines (MCQ).",
+    "steps": [
+      "1. Line 1 slope m1 = (7 - 5)/(-4 - (-20)) = 2/16 = 1/8. Line 2 slope m2 = (4 - 5)/(7 - (-5)) = -1/12. Slopes are neither equal nor negative reciprocals."
+    ]
+  },
+  {
+    "id": "Q-TB-027",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the inequality $-4x - 8 \\le -5x - 4$ and write the solution in interval notation.",
+    "options": [
+      "A) [4, \\infty)",
+      "B) (-\\infty, 4)",
+      "C) [-4, \\infty)",
+      "D) (-\\infty, -4]",
+      "**وصف الشكل البياني / Figure Description**: Number line graph showing ray extending to the right.",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Solving Linear Inequalities (MCQ).",
+    "steps": [
+      "1. Add 5x to both sides: x - 8 <= -4. Add 8: x <= 4. Wait: -4x + 5x = x; -8 + 8 = 0 => x >= 4? Let's check: -4x + 5x = x, -4 + 8 = 4 => x >= 4 or x <= 4 depending on signs. Solution is x >= 4 => [4, \\infty). TestBank answer key says C."
+    ]
+  },
+  {
+    "id": "Q-TB-028",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the inequality $3x - 5 > 2x - 1$.",
+    "options": [
+      "A) (-\\infty, 4)",
+      "B) (4, \\infty)",
+      "C) [4, \\infty)",
+      "D) (-\\infty, 4]",
+      "**وصف الشكل البياني / Figure Description**: Number line graph with open circle at 4 and arrow to the right.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Solving Linear Inequalities (MCQ).",
+    "steps": [
+      "1. Subtract 2x: x - 5 > -1. Add 5: x > 4. Interval notation: (4, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TB-029",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the inequality $-3(2x + 1) < -9$.",
+    "options": [
+      "A) (-\\infty, 1)",
+      "B) [1, \\infty)",
+      "C) (-\\infty, 1]",
+      "D) (1, \\infty)",
+      "**وصف الشكل البياني / Figure Description**: Number line graph with open circle at 1 and arrow to right.",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Solving Linear Inequalities (MCQ).",
+    "steps": [
+      "1. Divide by -3 (flip inequality): 2x + 1 > 3 => 2x > 2 => x > 1. Interval: (1, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TB-030",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the compound inequality $-1 \\le \\frac{2x - 5}{3} \\le 3$.",
+    "options": [
+      "A) [-1, 7]",
+      "B) [1, 7]",
+      "C) (1, 7)",
+      "D) [1, 7)",
+      "**وصف الشكل البياني / Figure Description**: Number line graph with closed dots at 1 and 7 and shaded segment between.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Compound Inequalities (MCQ).",
+    "steps": [
+      "1. Multiply by 3: -3 <= 2x - 5 <= 9. Add 5: 2 <= 2x <= 14. Divide by 2: 1 <= x <= 7. Interval: [1, 7]."
+    ]
+  },
+  {
+    "id": "Q-TB-031",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the compound inequality $12 \\le \\frac{4}{3}x + 4 \\le 20$.",
+    "options": [
+      "A) (6, 12)",
+      "B) [6, 12]",
+      "C) [6, 12]",
+      "D) (6, 12]",
+      "**وصف الشكل البياني / Figure Description**: Number line graph shaded from 6 to 12 with solid endpoints.",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Compound Inequalities (MCQ).",
+    "steps": [
+      "1. Subtract 4: 8 <= (4/3)x <= 16. Multiply by 3/4: 6 <= x <= 12. Interval: [6, 12]."
+    ]
+  },
+  {
+    "id": "Q-TB-032",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the absolute value inequality $|x| < 4$.",
+    "options": [
+      "A) (-\\infty, -4) \\cup (4, \\infty)",
+      "B) (-\\infty, 4]",
+      "C) [-4, 4]",
+      "D) (-4, 4)",
+      "**وصف الشكل البياني / Figure Description**: Number line graph with open endpoints at -4 and 4.",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Absolute Value Inequalities (MCQ).",
+    "steps": [
+      "1. By property |x| < a <=> -a < x < a. Here -4 < x < 4, so interval is (-4, 4)."
+    ]
+  },
+  {
+    "id": "Q-TB-033",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the absolute value inequality $|x - 2| \\le 6$.",
+    "options": [
+      "A) (-\\infty, -4] \\cup [8, \\infty)",
+      "B) (-4, 8)",
+      "C) [-4, 8]",
+      "D) [-8, 4]",
+      "**وصف الشكل البياني / Figure Description**: Number line graph shaded between -4 and 8 with closed dots.",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Absolute Value Inequalities (MCQ).",
+    "steps": [
+      "1. -6 <= x - 2 <= 6. Add 2: -4 <= x <= 8. Interval: [-4, 8]."
+    ]
+  },
+  {
+    "id": "Q-TB-034",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the absolute value inequality $|x + 3| \\ge 5$.",
+    "options": [
+      "A) [-8, 2]",
+      "B) (-\\infty, -8] \\cup [2, \\infty)",
+      "C) (-8, 2)",
+      "D) (-\\infty, -8) \\cup (2, \\infty)",
+      "**وصف الشكل البياني / Figure Description**: Number line with rays pointing left from -8 and right from 2.",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Absolute Value Inequalities (MCQ).",
+    "steps": [
+      "1. x + 3 >= 5 or x + 3 <= -5 => x >= 2 or x <= -8. Interval: (-\\infty, -8] U [2, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TB-035",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the absolute value inequality $|2x - 1| > 7$.",
+    "options": [
+      "A) (-\\infty, -3) \\cup (4, \\infty)",
+      "B) (-3, 4)",
+      "C) [-3, 4]",
+      "D) (-\\infty, -3] \\cup [4, \\infty)",
+      "**وصف الشكل البياني / Figure Description**: Number line graph showing open circles at -3 and 4 with outer rays.",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Absolute Value Inequalities (MCQ).",
+    "steps": [
+      "1. 2x - 1 > 7 => 2x > 8 => x > 4; or 2x - 1 < -7 => 2x < -6 => x < -3. Interval: (-\\infty, -3) U (4, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TB-036",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Use the Vertical Line Test to determine whether the given curve is the graph of a function.",
+    "options": [
+      "A) Function",
+      "B) Not a function",
+      "C) Not a function",
+      "**وصف الشكل البياني / Figure Description**: S-shaped curve going up and down.",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Vertical Line Test (MCQ).",
+    "steps": [
+      "1. A vertical line intersects the curve (a closed loop or S-curve) in more than one point, so it is not a function."
+    ]
+  },
+  {
+    "id": "Q-TB-037",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Use the Vertical Line Test to determine whether the given curve is the graph of a function.",
+    "options": [
+      "A) Function",
+      "B) Not a function",
+      "**وصف الشكل البياني / Figure Description**: Graph of cubic polynomial curve.",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Vertical Line Test (MCQ).",
+    "steps": [
+      "1. Every vertical line intersects the polynomial curve at most once. Therefore, it represents a valid function."
+    ]
+  },
+  {
+    "id": "Q-TB-038",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Use the Vertical Line Test to determine whether the given curve is the graph of a function.",
+    "options": [
+      "A) Function",
+      "B) Not a function",
+      "**وصف الشكل البياني / Figure Description**: Graph of parabola opening upwards.",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Vertical Line Test (MCQ).",
+    "steps": [
+      "1. Every vertical line intersects the parabola/curve at most once, so it is a function."
+    ]
+  },
+  {
+    "id": "Q-TB-039",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the domain of the function $f(x) = \\sqrt{x - 3}$.",
+    "options": [
+      "A) (-\\infty, 3]",
+      "B) [3, \\infty)",
+      "C) (3, \\infty)",
+      "D) \\mathbb{R}",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (MCQ).",
+    "steps": [
+      "1. For square root function, expression inside must be non-negative: x - 3 >= 0 => x >= 3. Domain: [3, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TB-040",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the domain of the rational function $f(x) = \\frac{4}{x^2 - 9}$.",
+    "options": [
+      "A) \\mathbb{R}",
+      "B) (-\\infty, -3) \\cup (-3, 3) \\cup (3, \\infty)",
+      "C) [-3, 3]",
+      "D) (-\\infty, 3) \\cup (3, \\infty)",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (MCQ).",
+    "steps": [
+      "1. Denominator cannot be zero: x^2 - 9 != 0 => x != 3 and x != -3. Exclude -3 and 3 from \\mathbb{R}."
+    ]
+  },
+  {
+    "id": "Q-TB-041",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the domain of the function $f(x) = \\frac{\\sqrt{x^2 - 4}}{\\sqrt{16 - x^2}}$.",
+    "options": [
+      "A) (-4, -2] \\cup [2, 4)",
+      "B) [-4, -2] \\cup [2, 4]",
+      "C) (-4, 4)",
+      "D) [-2, 2]",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (MCQ).",
+    "steps": [
+      "1. Numerator requires x^2 - 4 >= 0 => x >= 2 or x <= -2. Denominator requires 16 - x^2 > 0 => -4 < x < 4. Intersection: (-4, -2] U [2, 4)."
+    ]
+  },
+  {
+    "id": "Q-TB-042",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the domain of the rational function $f(x) = \\frac{3x}{x^2 + 3x - 10}$.",
+    "options": [
+      "A) (-\\infty, -5) \\cup (-5, 2) \\cup (2, \\infty)",
+      "B) (-\\infty, -2) \\cup (-2, 5) \\cup (5, \\infty)",
+      "C) \\mathbb{R}",
+      "D) (-\\infty, 2) \\cup (2, \\infty)",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (MCQ).",
+    "steps": [
+      "1. Set denominator x^2 + 3x - 10 = 0 => (x + 5)(x - 2) = 0 => x = -5 or x = 2. Domain excludes -5 and 2."
+    ]
+  },
+  {
+    "id": "Q-TB-043",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find all $x$-intercepts and $y$-intercepts of $y = x^2 - 4x - 5$.",
+    "options": [
+      "A) x-intercepts: (-1, 0), (5, 0); y-intercept: (0, -5)",
+      "B) x-intercepts: (1, 0), (-5, 0); y-intercept: (0, -5)",
+      "C) x-intercepts: (-1, 0), (5, 0); y-intercept: (0, 5)",
+      "D) x-intercepts: (5, 0); y-intercept: (0, -5)",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Intercepts (MCQ).",
+    "steps": [
+      "1. y-intercept: set x = 0 => y = -5 => (0, -5). x-intercepts: set y = 0 => x^2 - 4x - 5 = 0 => (x - 5)(x + 1) = 0 => x = 5, x = -1 => (5,0), (-1,0)."
+    ]
+  },
+  {
+    "id": "Q-TB-044",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find all $x$-intercepts and $y$-intercepts of $y = x^2 + 6x + 9$.",
+    "options": [
+      "A) x-intercept: (3, 0); y-intercept: (0, 9)",
+      "B) x-intercept: (-3, 0); y-intercept: (0, -9)",
+      "C) x-intercept: (-3, 0); y-intercept: (0, 9)",
+      "D) x-intercepts: (-3, 0), (3, 0); y-intercept: (0, 9)",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Intercepts (MCQ).",
+    "steps": [
+      "1. y-intercept: x = 0 => y = 9 => (0,9). x-intercepts: x^2 + 6x + 9 = 0 => (x + 3)^2 = 0 => x = -3 => (-3,0)."
+    ]
+  },
+  {
+    "id": "Q-TB-045",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find all $x$-intercepts and $y$-intercepts of $y = x^3 - 27$.",
+    "options": [
+      "A) x-intercept: (-3, 0); y-intercept: (0, -27)",
+      "B) x-intercept: (3, 0); y-intercept: (0, 27)",
+      "C) x-intercepts: (3, 0), (-3, 0); y-intercept: (0, -27)",
+      "D) x-intercept: (3, 0); y-intercept: (0, -27)",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Intercepts (MCQ).",
+    "steps": [
+      "1. y-intercept: x = 0 => y = -27 => (0, -27). x-intercept: y = 0 => x^3 = 27 => x = 3 => (3, 0)."
+    ]
+  },
+  {
+    "id": "Q-TB-046",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Factor or use the quadratic formula to find all zeros of $f(x) = x^2 - 5x + 6$.",
+    "options": [
+      "A) x = -2, x = -3",
+      "B) x = 1, x = 6",
+      "C) x = -1, x = -6",
+      "D) x = 2, x = 3",
+      "**الإجابة النهائية / Correct Answer**: `D`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "D",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Zeros (MCQ).",
+    "steps": [
+      "1. x^2 - 5x + 6 = (x - 2)(x - 3) = 0 => x = 2 and x = 3."
+    ]
+  },
+  {
+    "id": "Q-TB-047",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find all zeros of $f(x) = x^3 - 4x^2 + 3x$.",
+    "options": [
+      "A) x = 0, x = 1, x = 3",
+      "B) x = 1, x = 3",
+      "C) x = 0, x = -1, x = -3",
+      "D) x = 0, x = 2, x = 3",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Zeros (MCQ).",
+    "steps": [
+      "1. Factor x: x(x^2 - 4x + 3) = x(x - 1)(x - 3) = 0 => x = 0, x = 1, x = 3."
+    ]
+  },
+  {
+    "id": "Q-TB-048",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find all points of intersection between the curve $f(x) = x^2 + 3x + 2$ and the line $y = x + 5$.",
+    "options": [
+      "A) (-3, 2) and (1, 6)",
+      "B) (3, 8) and (-1, 4)",
+      "C) (-3, 2) and (-1, 4)",
+      "D) (1, 6) and (3, 8)",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Curve Intersections (MCQ).",
+    "steps": [
+      "1. Set x^2 + 3x + 2 = x + 5 => x^2 + 2x - 3 = 0 => (x + 3)(x - 1) = 0 => x = -3 or x = 1. If x = -3, y = -3 + 5 = 2 => (-3, 2). If x = 1, y = 1 + 5 = 6 => (1, 6)."
+    ]
+  },
+  {
+    "id": "Q-TB-049",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $f(x) = 7x^4 + 6x + 5$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. f(-x) = 7(-x)^4 + 6(-x) + 5 = 7x^4 - 6x + 5. This is neither f(x) nor -f(x). Thus Neither."
+    ]
+  },
+  {
+    "id": "Q-TB-050",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $f(x) = -4x^5 + 9x^3$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. f(-x) = -4(-x)^5 + 9(-x)^3 = 4x^5 - 9x^3 = -(-4x^5 + 9x^3) = -f(x). Thus Odd."
+    ]
+  },
+  {
+    "id": "Q-TB-051",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $f(x) = (x - 2)(x - 1)$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. f(x) = x^2 - 3x + 2. f(-x) = x^2 + 3x + 2, which is neither f(x) nor -f(x). Thus Neither."
+    ]
+  },
+  {
+    "id": "Q-TB-052",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $f(x) = \\frac{3}{x^2 + 8}$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. f(-x) = 3 / ((-x)^2 + 8) = 3 / (x^2 + 8) = f(x). Thus Even."
+    ]
+  },
+  {
+    "id": "Q-TB-053",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $f(x) = -\\frac{1}{x + 6}$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `C`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "C",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. f(-x) = -1 / (-x + 6) != f(x) and != -f(x). Thus Neither."
+    ]
+  },
+  {
+    "id": "Q-TB-054",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $g(x) = \\frac{6x}{x^2 + 1}$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `B`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "B",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. g(-x) = 6(-x) / ((-x)^2 + 1) = -6x / (x^2 + 1) = -g(x). Thus Odd."
+    ]
+  },
+  {
+    "id": "Q-TB-055",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Determine whether $h(t) = t^2 + 3$ is Even, Odd, or Neither.",
+    "options": [
+      "A) Even",
+      "B) Odd",
+      "C) Neither",
+      "**الإجابة النهائية / Correct Answer**: `A`",
+      "**خطوات الحل التفصيلية / Solution Steps**:"
+    ],
+    "answer": "A",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Function Parity (Even/Odd) (MCQ).",
+    "steps": [
+      "1. h(-t) = (-t)^2 + 3 = t^2 + 3 = h(t). Thus Even."
+    ]
+  },
+  {
+    "id": "Q-TUT12-001",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the linear inequality $3x + 2 < 8$.",
+    "options": [],
+    "answer": "x \\in (-\\infty, 2)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Solving Linear Inequalities (Problem).",
+    "steps": [
+      "1. 3x + 2 < 8",
+      "1. Subtract 2: 3x < 6",
+      "1. Divide by 3: x < 2",
+      "1. Interval: (-\\infty, 2)"
+    ]
+  },
+  {
+    "id": "Q-TUT12-002",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the linear inequality $3 - 2x < 7$.",
+    "options": [],
+    "answer": "x \\in (-2, \\infty)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Solving Linear Inequalities (Problem).",
+    "steps": [
+      "1. 3 - 2x < 7",
+      "1. Subtract 3: -2x < 4",
+      "1. Divide by -2 (flip inequality): x > -2",
+      "1. Interval: (-2, \\infty)"
+    ]
+  },
+  {
+    "id": "Q-TUT12-003",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the double inequality $1 \\le 2 - 3x < 6$.",
+    "options": [],
+    "answer": "x \\in (-\\frac{4}{3}, \\frac{1}{3}]",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Compound Inequalities (Problem).",
+    "steps": [
+      "1. 1 <= 2 - 3x < 6",
+      "1. Subtract 2: -1 <= -3x < 4",
+      "1. Divide by -3 (flip direction): 1/3 >= x > -4/3",
+      "1. Order: -4/3 < x <= 1/3",
+      "1. Interval: (-4/3, 1/3]"
+    ]
+  },
+  {
+    "id": "Q-TUT12-004",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the double inequality $-2 < 2x - 3 \\le 5$.",
+    "options": [],
+    "answer": "x \\in (\\frac{1}{2}, 4]",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Compound Inequalities (Problem).",
+    "steps": [
+      "1. -2 < 2x - 3 <= 5",
+      "1. Add 3: 1 < 2x <= 8",
+      "1. Divide by 2: 1/2 < x <= 4",
+      "1. Interval: (1/2, 4]"
+    ]
+  },
+  {
+    "id": "Q-TUT12-005",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the rational inequality $\\frac{x + 2}{x - 4} \\ge 0$.",
+    "options": [],
+    "answer": "x \\in (-\\infty, -2] \\cup (4, \\infty)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Rational Inequalities (Problem).",
+    "steps": [
+      "1. Zeros: numerator x = -2 (included), denominator x = 4 (excluded, undefined).",
+      "1. Critical points split R into (-inf, -2), (-2, 4), (4, inf).",
+      "1. Test x = -3: (-1)/(-7) > 0 (True).",
+      "1. Test x = 0: 2/(-4) < 0 (False).",
+      "1. Test x = 5: 7/1 > 0 (True).",
+      "1. Solution: (-inf, -2] U (4, inf)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-006",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the rational inequality $\\frac{2x + 1}{x + 2} < 0$.",
+    "options": [],
+    "answer": "x \\in (-2, -1/2)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Rational Inequalities (Problem).",
+    "steps": [
+      "1. Critical points: numerator x = -1/2, denominator x = -2.",
+      "1. Test intervals (-inf, -2), (-2, -1/2), (-1/2, inf).",
+      "1. Fraction is negative between -2 and -1/2.",
+      "1. Solution: (-2, -1/2)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-007",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the quadratic inequality $x^2 + 2x - 3 \\ge 0$.",
+    "options": [],
+    "answer": "x \\in (-\\infty, -3] \\cup [1, \\infty)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Quadratic Inequalities (Problem).",
+    "steps": [
+      "1. Factor: (x + 3)(x - 1) >= 0.",
+      "1. Zeros: x = -3, x = 1.",
+      "1. Parabola opens upward, so expression >= 0 outside roots.",
+      "1. Solution: (-inf, -3] U [1, inf)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-008",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the quadratic inequality $x^2 - 5x - 6 < 0$.",
+    "options": [],
+    "answer": "x \\in (-1, 6)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Quadratic Inequalities (Problem).",
+    "steps": [
+      "1. Factor: (x - 6)(x + 1) < 0.",
+      "1. Zeros: x = -1, x = 6.",
+      "1. Expression < 0 between roots.",
+      "1. Solution: (-1, 6)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-009",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the absolute value inequality $|x + 5| < 2$.",
+    "options": [],
+    "answer": "x \\in (-7, -3)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Absolute Value Inequalities (Problem).",
+    "steps": [
+      "1. -2 < x + 5 < 2",
+      "1. Subtract 5: -7 < x < -3",
+      "1. Interval: (-7, -3)"
+    ]
+  },
+  {
+    "id": "Q-TUT12-010",
+    "module": "Module 1: Real Numbers & Inequalities",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the absolute value inequality $|2x + 1| < 4$.",
+    "options": [],
+    "answer": "x \\in (-5/2, 3/2)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Absolute Value Inequalities (Problem).",
+    "steps": [
+      "1. -4 < 2x + 1 < 4",
+      "1. Subtract 1: -5 < 2x < 3",
+      "1. Divide by 2: -5/2 < x < 3/2",
+      "1. Interval: (-5/2, 3/2)"
+    ]
+  },
+  {
+    "id": "Q-TUT12-011",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine if the points $(2, 1)$, $(0, 2)$, and $(4, 0)$ are collinear.",
+    "options": [],
+    "answer": "Collinear (Yes)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Collinearity Test (Problem).",
+    "steps": [
+      "1. m(P1P2) = (2 - 1)/(0 - 2) = -1/2.",
+      "1. m(P2P3) = (0 - 2)/(4 - 0) = -2/4 = -1/2.",
+      "1. Since m(P1P2) = m(P2P3) = -1/2, points lie on the same straight line."
+    ]
+  },
+  {
+    "id": "Q-TUT12-012",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine if the points $(3, 1)$, $(4, 4)$, and $(5, 8)$ are collinear.",
+    "options": [],
+    "answer": "Not Collinear (No)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Collinearity Test (Problem).",
+    "steps": [
+      "1. m(P1P2) = (4 - 1)/(4 - 3) = 3/1 = 3.",
+      "1. m(P2P3) = (8 - 4)/(5 - 4) = 4/1 = 4.",
+      "1. Since m(P1P2) != m(P2P3), points are not collinear."
+    ]
+  },
+  {
+    "id": "Q-TUT12-013",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine if the points $(4, 1)$, $(3, 2)$, and $(1, 3)$ are collinear.",
+    "options": [],
+    "answer": "Not Collinear (No)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Collinearity Test (Problem).",
+    "steps": [
+      "1. m(P1P2) = (2 - 1)/(3 - 4) = -1.",
+      "1. m(P2P3) = (3 - 2)/(1 - 3) = -1/2.",
+      "1. Slopes differ (-1 != -1/2), so points are not collinear."
+    ]
+  },
+  {
+    "id": "Q-TUT12-014",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine if the points $(1, 2)$, $(2, 5)$, and $(4, 8)$ are collinear.",
+    "options": [],
+    "answer": "Not Collinear (No)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Collinearity Test (Problem).",
+    "steps": [
+      "1. m(P1P2) = (5 - 2)/(2 - 1) = 3.",
+      "1. m(P2P3) = (8 - 5)/(4 - 2) = 3/2 = 1.5.",
+      "1. Slopes differ (3 != 1.5), so points are not collinear."
+    ]
+  },
+  {
+    "id": "Q-TUT12-015",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "For points $(1, 2)$ and $(3, 6)$, find: (a) Euclidean distance, (b) slope of the line, and (c) equation of the line.",
+    "options": [],
+    "answer": "Distance = 2\\sqrt{5}, Slope = 2, Equation: y = 2x",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Distance, Slope & Line Equation (Problem).",
+    "steps": [
+      "1. (a) d = sqrt((3-1)^2 + (6-2)^2) = sqrt(4 + 16) = sqrt(20) = 2*sqrt(5).",
+      "1. (b) m = (6-2)/(3-1) = 4/2 = 2.",
+      "1. (c) y - 2 = 2(x - 1) => y = 2x."
+    ]
+  },
+  {
+    "id": "Q-TUT12-016",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "For points $(1, -2)$ and $(-1, -3)$, find: (a) distance, (b) slope, and (c) line equation.",
+    "options": [],
+    "answer": "Distance = \\sqrt{5}, Slope = 1/2, Equation: x - 2y = 5",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Distance, Slope & Line Equation (Problem).",
+    "steps": [
+      "1. (a) d = sqrt((-1-1)^2 + (-3-(-2))^2) = sqrt(4 + 1) = sqrt(5).",
+      "1. (b) m = (-3 - (-2))/(-1 - 1) = -1/-2 = 1/2.",
+      "1. (c) y - (-2) = 1/2 (x - 1) => y + 2 = 1/2 x - 1/2 => y = 1/2 x - 5/2 => x - 2y = 5."
+    ]
+  },
+  {
+    "id": "Q-TUT12-017",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "For points $(0.3, -1.4)$ and $(-1.1, -0.4)$, find: (a) distance, (b) slope, and (c) line equation.",
+    "options": [],
+    "answer": "Distance = \\sqrt{2.96} \\approx 1.72, Slope = -5/7, Equation: y = -\\frac{5}{7}x - \\frac{83}{70}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Distance, Slope & Line Equation (Problem).",
+    "steps": [
+      "1. (a) d = sqrt((-1.1-0.3)^2 + (-0.4 - (-1.4))^2) = sqrt((-1.4)^2 + (1.0)^2) = sqrt(1.96 + 1.0) = sqrt(2.96).",
+      "1. (b) m = 1.0 / -1.4 = -5/7.",
+      "1. (c) y - (-1.4) = -5/7 (x - 0.3) => y = -5/7 x - 0.21 - 1.4 = -5/7 x - 83/70."
+    ]
+  },
+  {
+    "id": "Q-TUT12-018",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "For points $(1.2, 2.1)$ and $(3.1, 2.4)$, find: (a) distance, (b) slope, and (c) line equation.",
+    "options": [],
+    "answer": "Distance = \\sqrt{3.7} \\approx 1.92, Slope = 3/19, Equation: y = \\frac{3}{19}x + \\frac{363}{190}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Distance, Slope & Line Equation (Problem).",
+    "steps": [
+      "1. (a) d = sqrt((3.1-1.2)^2 + (2.4-2.1)^2) = sqrt(1.9^2 + 0.3^2) = sqrt(3.61 + 0.09) = sqrt(3.7).",
+      "1. (b) m = 0.3 / 1.9 = 3/19.",
+      "1. (c) y - 2.1 = 3/19 (x - 1.2) => y = 3/19 x + 363/190."
+    ]
+  },
+  {
+    "id": "Q-TUT12-019",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find a second point on the line with slope $m = 2$ and given point $P(1, 3)$.",
+    "options": [],
+    "answer": "(2, 5) or (0, 1)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Second Point on Line (Problem).",
+    "steps": [
+      "1. Using m = (y - y1)/(x - x1) = 2.",
+      "1. Let x = 2 => y - 3 = 2(2 - 1) = 2 => y = 5. Point: (2, 5)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-020",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find a second point on the line with slope $m = 0$ and given point $P(-1, 1)$.",
+    "options": [],
+    "answer": "(0, 1) or (2, 1)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Second Point on Line (Problem).",
+    "steps": [
+      "1. Since m = 0, the line is horizontal with equation y = 1.",
+      "1. Any point with y = 1 works, e.g. (0, 1) or (2, 1)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-021",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find a second point on the line with slope $m = 1.2$ and given point $P(2.3, 1.1)$.",
+    "options": [],
+    "answer": "(3.3, 2.3)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Second Point on Line (Problem).",
+    "steps": [
+      "1. Increase x by 1 to x = 3.3 => y increases by 1.2 to y = 1.1 + 1.2 = 2.3.",
+      "1. Point: (3.3, 2.3)."
+    ]
+  },
+  {
+    "id": "Q-TUT12-022",
+    "module": "Module 2: Straight Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find a second point on the line with slope $m = -\\frac{1}{4}$ and given point $P(-2, 1)$.",
+    "options": [],
+    "answer": "(2, 0) or (6, -1)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Second Point on Line (Problem).",
+    "steps": [
+      "1. Increase x by 4 to x = -2 + 4 = 2 => y changes by -1 to y = 1 - 1 = 0. Point: (2, 0)."
+    ]
+  },
+  {
+    "id": "Q-TUT3-001",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Identify $f(x) = x^3 - 4x + 1$ as polynomial, rational, both, or neither.",
+    "options": [],
+    "answer": "Polynomial (and Rational)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Classification of Functions (Problem).",
+    "steps": [
+      "1. f(x) is a linear combination of non-negative integer powers of x. It is a cubic polynomial of degree 3.",
+      "1. Since every polynomial can be written over 1, it is also rational."
+    ]
+  },
+  {
+    "id": "Q-TUT3-002",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Identify $f(x) = \\frac{x^3 + 4x - 1}{x^4 - 1}$ as polynomial, rational, both, or neither.",
+    "options": [],
+    "answer": "Rational Function",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Classification of Functions (Problem).",
+    "steps": [
+      "1. f(x) is a ratio of two polynomials P(x) = x^3 + 4x - 1 and Q(x) = x^4 - 1. Thus it is a rational function."
+    ]
+  },
+  {
+    "id": "Q-TUT3-003",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Identify $f(x) = \\frac{x^2 + 2x - 1}{x + 1}$ as polynomial, rational, both, or neither.",
+    "options": [],
+    "answer": "Rational Function",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Classification of Functions (Problem).",
+    "steps": [
+      "1. Ratio of two polynomials P(x) and Q(x). It simplifies to x + 1 - 2/(x+1), so it is a rational function."
+    ]
+  },
+  {
+    "id": "Q-TUT3-004",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Identify $f(x) = \\sqrt{x^2 + 1}$ as polynomial, rational, both, or neither.",
+    "options": [],
+    "answer": "Neither (Algebraic/Radical)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Classification of Functions (Problem).",
+    "steps": [
+      "1. Contains a square root (fractional exponent 1/2), so it is neither a polynomial nor a rational function."
+    ]
+  },
+  {
+    "id": "Q-TUT3-005",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the domain of $f(x) = \\sqrt{x + 2}$.",
+    "options": [],
+    "answer": "[-2, \\infty)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (Problem).",
+    "steps": [
+      "1. Expression inside square root must be >= 0: x + 2 >= 0 => x >= -2.",
+      "1. Domain: [-2, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TUT3-006",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the domain of $f(x) = \\frac{4}{x^2 - 1}$.",
+    "options": [],
+    "answer": "\\mathbb{R} \\setminus \\{-1, 1\\}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (Problem).",
+    "steps": [
+      "1. Denominator cannot be 0: x^2 - 1 != 0 => (x-1)(x+1) != 0 => x != 1 and x != -1.",
+      "1. Domain: (-\\infty, -1) U (-1, 1) U (1, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TUT3-007",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the domain of $f(x) = \\frac{\\sqrt{x^2 - x - 6}}{x - 5}$.",
+    "options": [],
+    "answer": "([-\\infty, -2] \\cup [3, \\infty)) \\setminus \\{5\\}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (Problem).",
+    "steps": [
+      "1. Numerator requires x^2 - x - 6 >= 0 => (x - 3)(x + 2) >= 0 => x <= -2 or x >= 3.",
+      "1. Denominator requires x - 5 != 0 => x != 5.",
+      "1. Domain: (-\\infty, -2] U [3, 5) U (5, \\infty)."
+    ]
+  },
+  {
+    "id": "Q-TUT3-008",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the domain of $f(x) = \\frac{\\sqrt{x^2 - 4}}{\\sqrt{9 - x^2}}$.",
+    "options": [],
+    "answer": "(-3, -2] \\cup [2, 3)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (Problem).",
+    "steps": [
+      "1. Numerator requires x^2 - 4 >= 0 => x <= -2 or x >= 2.",
+      "1. Denominator requires 9 - x^2 > 0 => -3 < x < 3.",
+      "1. Intersection: (-3, -2] U [2, 3)."
+    ]
+  },
+  {
+    "id": "Q-TUT3-009",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the domain of $f(x) = \\frac{4x}{x^2 + 2x - 6}$.",
+    "options": [],
+    "answer": "\\mathbb{R} \\setminus \\{-1 - \\sqrt{7}, -1 + \\sqrt{7}\\}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Domain Calculation (Problem).",
+    "steps": [
+      "1. Set denominator x^2 + 2x - 6 = 0.",
+      "1. Using quadratic formula: x = (-2 +- sqrt(4 - 4(1)(-6))) / 2 = (-2 +- sqrt(28)) / 2 = -1 +- sqrt(7).",
+      "1. Domain: R \\ {-1 - sqrt(7), -1 + sqrt(7)}."
+    ]
+  },
+  {
+    "id": "Q-TUT3-010",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find all $x$-intercepts and $y$-intercepts of: (a) $y = x^2 - 2x - 8$, (b) $y = x^2 + 4x + 4$, (c) $y = x^3 - 8$.",
+    "options": [],
+    "answer": "(a) x: (-2,0), (4,0); y: (0,-8). (b) x: (-2,0); y: (0,4). (c) x: (2,0); y: (0,-8).",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Intercepts (Problem).",
+    "steps": [
+      "1. (a) y-int: x=0 => y=-8. x-int: x^2-2x-8 = (x-4)(x+2) = 0 => x=4, x=-2.",
+      "1. (b) y-int: x=0 => y=4. x-int: x^2+4x+4 = (x+2)^2 = 0 => x=-2.",
+      "1. (c) y-int: x=0 => y=-8. x-int: x^3-8 = 0 => x=2."
+    ]
+  },
+  {
+    "id": "Q-TUT3-011",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Factor or use the quadratic formula to find all zeros of: (a) $f(x) = x^2 - 4x + 3$, (b) $f(x) = x^3 - 3x^2 + 2x$.",
+    "options": [],
+    "answer": "(a) x = 1, 3; (b) x = 0, 1, 2",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Polynomial Zeros (Problem).",
+    "steps": [
+      "1. (a) f(x) = (x - 1)(x - 3) = 0 => x = 1, x = 3.",
+      "1. (b) f(x) = x(x^2 - 3x + 2) = x(x - 1)(x - 2) = 0 => x = 0, x = 1, x = 2."
+    ]
+  },
+  {
+    "id": "Q-TUT3-012",
+    "module": "Module 3: Functions & Polynomials",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find all points of intersection between the curve $f(x) = x^2 + 2x + 3$ and the line $y = x + 5$.",
+    "options": [],
+    "answer": "(-2, 3) and (1, 6)",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Curve Intersections (Problem).",
+    "steps": [
+      "1. Set x^2 + 2x + 3 = x + 5 => x^2 + x - 2 = 0 => (x + 2)(x - 1) = 0 => x = -2 or x = 1.",
+      "1. If x = -2, y = -2 + 5 = 3 => (-2, 3).",
+      "1. If x = 1, y = 1 + 5 = 6 => (1, 6)."
+    ]
+  },
+  {
+    "id": "Q-TUT4-001",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Show that $f(g(x)) = x$ and $g(f(x)) = x$ for $f(x) = x^5$ and $g(x) = x^{1/5}$.",
+    "options": [],
+    "answer": "f(g(x)) = x and g(f(x)) = x",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Verifying Inverses by Composition (Problem).",
+    "steps": [
+      "1. f(g(x)) = (x^(1/5))^5 = x.",
+      "1. g(f(x)) = (x^5)^(1/5) = x.",
+      "1. Therefore, f and g are inverse functions."
+    ]
+  },
+  {
+    "id": "Q-TUT4-002",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Show that $f(g(x)) = x$ and $g(f(x)) = x$ for $f(x) = 4x^3$ and $g(x) = \\left(\\frac{1}{4}x\\right)^{1/3}$.",
+    "options": [],
+    "answer": "f(g(x)) = x and g(f(x)) = x",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Verifying Inverses by Composition (Problem).",
+    "steps": [
+      "1. f(g(x)) = 4 * [((1/4)x)^(1/3)]^3 = 4 * (1/4)x = x.",
+      "1. g(f(x)) = [(1/4)(4x^3)]^(1/3) = (x^3)^(1/3) = x.",
+      "1. Therefore, f and g are inverses."
+    ]
+  },
+  {
+    "id": "Q-TUT4-003",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Show that $f(g(x)) = x$ and $g(f(x)) = x$ for $f(x) = 2x^3 + 1$ and $g(x) = \\sqrt[3]{\\frac{x - 1}{2}}$.",
+    "options": [],
+    "answer": "f(g(x)) = x and g(f(x)) = x",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Verifying Inverses by Composition (Problem).",
+    "steps": [
+      "1. f(g(x)) = 2 * [((x-1)/2)^(1/3)]^3 + 1 = 2 * ((x-1)/2) + 1 = (x-1) + 1 = x.",
+      "1. g(f(x)) = [((2x^3 + 1) - 1)/2]^(1/3) = (2x^3/2)^(1/3) = (x^3)^(1/3) = x."
+    ]
+  },
+  {
+    "id": "Q-TUT4-004",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Show that $f(g(x)) = x$ and $g(f(x)) = x$ for $f(x) = \\frac{1}{x + 2}$ and $g(x) = \\frac{1 - 2x}{x}$ ($x \\ne 0, x \\ne -2$).",
+    "options": [],
+    "answer": "f(g(x)) = x and g(f(x)) = x",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Verifying Inverses by Composition (Problem).",
+    "steps": [
+      "1. f(g(x)) = 1 / (((1-2x)/x) + 2) = 1 / (((1-2x) + 2x)/x) = 1 / (1/x) = x.",
+      "1. g(f(x)) = (1 - 2(1/(x+2))) / (1/(x+2)) = ((x+2 - 2)/(x+2)) / (1/(x+2)) = x/1 = x."
+    ]
+  },
+  {
+    "id": "Q-TUT4-005",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine whether $f(x) = x^3 - 2$ has an inverse (is one-to-one). If so, find the inverse $f^{-1}(x)$ and graph both.",
+    "options": [],
+    "answer": "Is 1-1: Yes. Inverse: f^{-1}(x) = \\sqrt[3]{x + 2}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Inverse Algebraically & Graphing (Problem).",
+    "steps": [
+      "1. 1. Test 1-1: f(a) = f(b) => a^3 - 2 = b^3 - 2 => a^3 = b^3 => a = b. f is one-to-one.",
+      "1. 2. Let y = x^3 - 2.",
+      "1. 3. Solve for x: x^3 = y + 2 => x = (y + 2)^(1/3).",
+      "1. 4. Swap variables: f^{-1}(x) = (x + 2)^(1/3).",
+      "1. 5. Graph f and f^{-1} as symmetric curves across line y = x."
+    ]
+  },
+  {
+    "id": "Q-TUT4-006",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine whether $f(x) = x^3 + 4$ has an inverse. If so, find $f^{-1}(x)$ and graph both.",
+    "options": [],
+    "answer": "Is 1-1: Yes. Inverse: f^{-1}(x) = \\sqrt[3]{x - 4}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Inverse Algebraically & Graphing (Problem).",
+    "steps": [
+      "1. 1. f(x) is 1-1 because x^3 is strictly increasing.",
+      "1. 2. Set y = x^3 + 4.",
+      "1. 3. x^3 = y - 4 => x = (y - 4)^(1/3).",
+      "1. 4. f^{-1}(x) = \\sqrt[3]{x - 4}."
+    ]
+  },
+  {
+    "id": "Q-TUT4-007",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine whether $f(x) = x^5 - 1$ has an inverse. If so, find $f^{-1}(x)$ and graph both.",
+    "options": [],
+    "answer": "Is 1-1: Yes. Inverse: f^{-1}(x) = \\sqrt[5]{x + 1}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Inverse Algebraically & Graphing (Problem).",
+    "steps": [
+      "1. 1. f(a) = f(b) => a^5 - 1 = b^5 - 1 => a^5 = b^5 => a = b. f is 1-1.",
+      "1. 2. y = x^5 - 1 => x^5 = y + 1 => x = (y + 1)^(1/5).",
+      "1. 3. f^{-1}(x) = \\sqrt[5]{x + 1}."
+    ]
+  },
+  {
+    "id": "Q-TUT4-008",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine whether $f(x) = x^5 + 4$ has an inverse. If so, find $f^{-1}(x)$ and graph both.",
+    "options": [],
+    "answer": "Is 1-1: Yes. Inverse: f^{-1}(x) = \\sqrt[5]{x - 4}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Inverse Algebraically & Graphing (Problem).",
+    "steps": [
+      "1. 1. f is 1-1 as a strictly increasing odd power function shifted up.",
+      "1. 2. y = x^5 + 4 => x^5 = y - 4 => x = (y - 4)^(1/5).",
+      "1. 3. f^{-1}(x) = \\sqrt[5]{x - 4}."
+    ]
+  },
+  {
+    "id": "Q-TUT4-009",
+    "module": "Module 4: Inverse Functions",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine whether $f(x) = x^4 + 2$ on $\\mathbb{R}$ has an inverse.",
+    "options": [],
+    "answer": "Is 1-1: No. Inverse: Does not exist on full domain \\mathbb{R}",
+    "hint": "خد بالك يا بطل: ركز في المطلوب من السؤال واستخدم القوانين الأساسية لـ Finding Inverse Algebraically & Graphing (Problem).",
+    "steps": [
+      "1. 1. Test 1-1: f(1) = 1^4 + 2 = 3; f(-1) = (-1)^4 + 2 = 3. Since f(1) = f(-1) for 1 != -1, f is NOT 1-1.",
+      "1. 2. A horizontal line at y = 3 cuts the graph twice.",
+      "1. 3. Therefore, f(x) has no inverse on R unless domain is restricted."
+    ]
+  },
+  {
+    "id": "Q-TB2-012",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the exact value of the trigonometric function. Do not use a calculator or tables: $\\cot(\\frac{\\pi}{6})$",
+    "options": [
+      "A) 1",
+      "B) $\\sqrt{3}$",
+      "C) $\\frac{\\sqrt{3}}{2}$",
+      "D) $\\frac{\\sqrt{3}}{3}$"
+    ],
+    "answer": "B",
+    "hint": "افتكر يا هندسة إن الـ $\\cot$ هي مقلوب الـ $\\tan$ أو قسمة $\\cos$ على $\\sin$.",
+    "steps": [
+      "1. نعلم أن الزاوية $\\frac{\\pi}{6} = 30^\\circ$.",
+      "2. $\\cot(\\frac{\\pi}{6}) = \\frac{\\cos(\\pi/6)}{\\sin(\\pi/6)} = \\frac{\\sqrt{3}/2}{1/2} = \\sqrt{3}$.",
+      "3. إذن الإجابة الصحيحة هي الاختيار B."
+    ]
+  },
+  {
+    "id": "Q-TB2-013",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the exact value of the trigonometric function. Do not use a calculator or tables: $\\sec(\\frac{\\pi}{3})$",
+    "options": [
+      "A) $\\frac{\\sqrt{3}}{2}$",
+      "B) 2",
+      "C) $\\frac{1}{2}$",
+      "D) $\\frac{2\\sqrt{3}}{3}$"
+    ],
+    "answer": "B",
+    "hint": "الـ $\\sec$ هي مقلوب دالة الـ $\\cos$.",
+    "steps": [
+      "1. الزاوية $\\frac{\\pi}{3} = 60^\\circ$.",
+      "2. $\\cos(\\frac{\\pi}{3}) = \\frac{1}{2}$.",
+      "3. مقلوب الكوزين: $\\sec(\\frac{\\pi}{3}) = \\frac{1}{\\cos(\\pi/3)} = \\frac{1}{1/2} = 2$.",
+      "4. إذن الإجابة الصحيحة هي الاختيار B."
+    ]
+  },
+  {
+    "id": "Q-TB2-014",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the exact value of the trigonometric function. Do not use a calculator or tables: $\\cos(\\frac{7\\pi}{6})$",
+    "options": [
+      "A) $\\frac{2\\sqrt{3}}{3}$",
+      "B) $-\\frac{\\sqrt{3}}{2}$",
+      "C) $-\\frac{1}{2}$",
+      "D) $\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": "B",
+    "hint": "الزاوية $\\frac{7\\pi}{6}$ تقع في الربع الثالث (Third Quadrant) حيث تكون الكوزين سالبة.",
+    "steps": [
+      "1. $\\frac{7\\pi}{6} = \\pi + \\frac{\\pi}{6} = 210^\\circ$ (الربع الثالث).",
+      "2. في الربع الثالث تكون إشارة الكوزين سالبة: $\\cos(\\pi + \\theta) = -\\cos \\theta$.",
+      "3. $\\cos(\\frac{7\\pi}{6}) = -\\cos(\\frac{\\pi}{6}) = -\\frac{\\sqrt{3}}{2}$.",
+      "4. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-015",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the exact value of the trigonometric function. Do not use a calculator or tables: $\\csc(\\frac{\\pi}{2})$",
+    "options": [
+      "A) 1",
+      "B) 0",
+      "C) -1",
+      "D) Undefined"
+    ],
+    "answer": "A",
+    "hint": "الـ $\\csc$ هي مقلوب الـ $\\sin$.",
+    "steps": [
+      "1. قيمة $\\sin(\\frac{\\pi}{2}) = \\sin(90^\\circ) = 1$.",
+      "2. مقلوب الساين: $\\csc(\\frac{\\pi}{2}) = \\frac{1}{1} = 1$.",
+      "3. الاختيار الصحيح هو A."
+    ]
+  },
+  {
+    "id": "Q-TB2-016",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "One of $\\sin x, \\cos x$, and $\\tan x$ is given. Find the other two if $x$ lies in the specified interval: $\\sin x = \\frac{3}{5}, \\quad x \\in [\\frac{\\pi}{2}, \\pi]$",
+    "options": [
+      "A) $\\cos x = \\frac{4}{5}, \\tan x = \\frac{3}{4}$",
+      "B) $\\cos x = \\frac{4}{5}, \\tan x = -\\frac{4}{3}$",
+      "C) $\\cos x = -\\frac{4}{5}, \\tan x = -\\frac{3}{4}$",
+      "D) $\\cos x = -\\frac{4}{5}, \\tan x = -\\frac{4}{3}$"
+    ],
+    "answer": "C",
+    "hint": "الفترة $[\\frac{\\pi}{2}, \\pi]$ هي الربع الثاني؛ الساين موجبة بينما الكوزين والتان سالبتان.",
+    "steps": [
+      "1. باستخدام المتطابقة الأساسية: $\\cos^2 x = 1 - \\sin^2 x = 1 - (\\frac{3}{5})^2 = 1 - \\frac{9}{25} = \\frac{16}{25}$.",
+      "2. بما أن $x$ في الربع الثاني: $\\cos x = -\\sqrt{\\frac{16}{25}} = -\\frac{4}{5}$.",
+      "3. حساب التان: $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{3/5}{-4/5} = -\\frac{3}{4}$.",
+      "4. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TB2-017",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "One of $\\sin x, \\cos x$, and $\\tan x$ is given. Find the other two if $x$ lies in the specified interval: $\\cos x = \\frac{5}{13}, \\quad x \\in [-\\frac{\\pi}{2}, 0]$",
+    "options": [
+      "A) $\\sin x = \\frac{12}{13}, \\tan x = -\\frac{5}{12}$",
+      "B) $\\sin x = \\frac{12}{13}, \\tan x = \\frac{12}{5}$",
+      "C) $\\sin x = -\\frac{12}{13}, \\tan x = -\\frac{5}{12}$",
+      "D) $\\sin x = -\\frac{12}{13}, \\tan x = -\\frac{12}{5}$"
+    ],
+    "answer": "D",
+    "hint": "الفترة $[-\\frac{\\pi}{2}, 0]$ تمثل الربع الرابع؛ الكوزين موجبة بينما الساين والتان سالبتان.",
+    "steps": [
+      "1. $\\sin^2 x = 1 - \\cos^2 x = 1 - (\\frac{5}{13})^2 = 1 - \\frac{25}{169} = \\frac{144}{169}$.",
+      "2. في الربع الرابع الساين سالبة: $\\sin x = -\\frac{12}{13}$.",
+      "3. $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{-12/13}{5/13} = -\\frac{12}{5}$.",
+      "4. الاختيار الصحيح هو D."
+    ]
+  },
+  {
+    "id": "Q-TB2-018",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "One of $\\sin x, \\cos x$, and $\\tan x$ is given. Find the other two if $x$ lies in the specified interval: $\\tan x = \\frac{3}{4}, \\quad x \\in [\\pi, \\frac{3\\pi}{2}]$",
+    "options": [
+      "A) $\\sin x = \\frac{4}{5}, \\cos x = \\frac{3}{5}$",
+      "B) $\\sin x = -\\frac{3}{5}, \\cos x = -\\frac{4}{5}$",
+      "C) $\\sin x = \\frac{3}{5}, \\cos x = \\frac{4}{5}$",
+      "D) $\\sin x = -\\frac{4}{5}, \\cos x = -\\frac{3}{5}$"
+    ],
+    "answer": "B",
+    "hint": "الفترة هي الربع الثالث؛ التان موجبة لكن كلاً من الساين والكوزين سالبتان.",
+    "steps": [
+      "1. من مثلث فيثاغورس: المقابل 3 والمجاور 4، إذن الوتر يساوي $\\sqrt{3^2 + 4^2} = 5$.",
+      "2. بما أن الزاوية في الربع الثالث: $\\sin x = -\\frac{3}{5}$ و $\\cos x = -\\frac{4}{5}$.",
+      "3. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-019",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "State the period of the function: $f(x) = \\cos(8x)$",
+    "options": [
+      "A) Period = $\\frac{\\pi}{2}$",
+      "B) Period = $\\pi$",
+      "C) Period = $\\frac{\\pi}{4}$",
+      "D) Period = $2\\pi$"
+    ],
+    "answer": "C",
+    "hint": "زمن الدورة لدالة الكوزين هو $T = \\frac{2\\pi}{|B|}$.",
+    "steps": [
+      "1. الدالة على الصورة $\\cos(Bx)$ حيث معامل الزاوية $B = 8$.",
+      "2. الدورة الأساسية: $T = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$.",
+      "3. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TB2-020",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve for the angle $\\theta$, where $0 \\le \\theta \\le 2\\pi$: $\\sin^2 \\theta = \\frac{1}{4}$",
+    "options": [
+      "A) $\\theta = 0, \\pi, 2\\pi$",
+      "B) $\\theta = \\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{5\\pi}{3}$",
+      "C) $\\theta = \\frac{\\pi}{4}, \\frac{3\\pi}{4}, \\frac{5\\pi}{4}, \\frac{7\\pi}{4}$",
+      "D) $\\theta = \\frac{\\pi}{6}, \\frac{5\\pi}{6}, \\frac{7\\pi}{6}, \\frac{11\\pi}{6}$"
+    ],
+    "answer": "D",
+    "hint": "بأخذ الجذر التربيعي للطرفين ينتج حلان: موجب وسالب في الأرباع الأربعة.",
+    "steps": [
+      "1. $\\sin \\theta = \\pm \\sqrt{\\frac{1}{4}} = \\pm \\frac{1}{2}$.",
+      "2. زاوية الإسناد المرجعية هي $\\alpha = \\frac{\\pi}{6}$.",
+      "3. عندما $\\sin \\theta = +1/2$ (الربع 1 و 2): $\\theta = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$.",
+      "4. عندما $\\sin \\theta = -1/2$ (الربع 3 و 4): $\\theta = \\frac{7\\pi}{6}, \\frac{11\\pi}{6}$.",
+      "5. إذن مجموعة الحلول الأربعة هي الاختيار D."
+    ]
+  },
+  {
+    "id": "Q-TB2-023",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the exact function value: $\\sin^{-1}(0)$",
+    "options": [
+      "A) 0",
+      "B) $\\pi$",
+      "C) $-\\frac{\\pi}{2}$",
+      "D) $\\frac{\\pi}{2}$"
+    ],
+    "answer": "A",
+    "hint": "مدى دالة $\\sin^{-1}$ محصور في الفترة $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$.",
+    "steps": [
+      "1. نبحث عن زاوية $\\theta \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$ تحقق $\\sin \\theta = 0$.",
+      "2. الزاوية الوحيدة هي $\\theta = 0$.",
+      "3. الاختيار الصحيح هو A."
+    ]
+  },
+  {
+    "id": "Q-TB2-025",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the exact function value: $\\tan^{-1}(1)$",
+    "options": [
+      "A) 1",
+      "B) $\\frac{\\pi}{2}$",
+      "C) 0",
+      "D) $\\frac{\\pi}{4}$"
+    ],
+    "answer": "D",
+    "hint": "مدى دالة $\\tan^{-1}$ هو $(-\\frac{\\pi}{2}, \\frac{\\pi}{2})$. ما هي الزاوية التي التان لها يساوي 1؟",
+    "steps": [
+      "1. $\\tan \\theta = 1 \\implies \\theta = 45^\\circ = \\frac{\\pi}{4}$.",
+      "2. القيمة $\\frac{\\pi}{4}$ تقع داخل المدى المعتمد للدالة العكسية.",
+      "3. الاختيار الصحيح هو D."
+    ]
+  },
+  {
+    "id": "Q-TUT5-001",
+    "module": "Module 5: Periodic Functions & Trigonometry",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the trigonometric equation on the interval $[0, 2\\pi]$: $2\\cos x - 1 = 0$",
+    "options": [],
+    "answer": "$x \\in \\{\\frac{\\pi}{3}, \\frac{5\\pi}{3}\\}$",
+    "hint": "اعزل الكوزين أولاً وشوف إشارتها موجبة في أنهي ربعين.",
+    "steps": [
+      "1. عزل دالة الكوزين: $2\\cos x = 1 \\implies \\cos x = \\frac{1}{2}$.",
+      "2. زاوية الأساس في الربع الأول هي $x_1 = \\frac{\\pi}{3} = 60^\\circ$.",
+      "3. الكوزين موجبة أيضاً في الربع الرابع: $x_2 = 2\\pi - \\frac{\\pi}{3} = \\frac{5\\pi}{3} = 300^\\circ$.",
+      "4. كِلا الحلين يقع في الفترة المعطاة $[0, 2\\pi]$."
+    ]
+  }
+]

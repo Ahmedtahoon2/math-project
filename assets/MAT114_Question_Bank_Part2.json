@@ -1,0 +1,862 @@
+[
+  {
+    "id": "Q-TB2-028",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Find the domain for the indicated function: $f(x) = \\sqrt{x + 3}, \\quad g(x) = \\sqrt{x - 3}$; find the domain of $(f - g)(x)$.",
+    "options": [
+      "A) Domain: $x \\ge -3$",
+      "B) Domain: $x \\le 3$",
+      "C) Domain: $x > -3$",
+      "D) Domain: $x \\ge 3$"
+    ],
+    "answer": "D",
+    "hint": "مجال دالة الفرق هو تقاطع مجالي الدالتين: $\\text{Domain}(f) \\cap \\text{Domain}(g)$.",
+    "steps": [
+      "1. مجال دالة الجذر $f(x)$: ما تحت الجذر $x + 3 \\ge 0 \\implies x \\ge -3 \\implies [-3, \\infty)$.",
+      "2. مجال دالة الجذر $g(x)$: ما تحت الجذر $x - 3 \\ge 0 \\implies x \\ge 3 \\implies [3, \\infty)$.",
+      "3. التقاطع: $[-3, \\infty) \\cap [3, \\infty) = [3, \\infty)$ أي $x \\ge 3$.",
+      "4. الاختيار الصحيح هو D."
+    ]
+  },
+  {
+    "id": "Q-TB2-031",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "The graph of $y = x^2$ is shifted 2 units downward to a new position. Write the equation for the new graph.",
+    "options": [
+      "A) $y = x^2 + 2$",
+      "B) $y = (x - 2)^2$",
+      "C) $y = (x + 2)^2$",
+      "D) $y = x^2 - 2$"
+    ],
+    "answer": "D",
+    "hint": "الإزاحة الرأسية لأسفل تؤثر خارج الدالة بإشارة سالبة: $y = f(x) - c$.",
+    "steps": [
+      "1. الدالة الأصلية هي دالة القطع المكافئ $f(x) = x^2$.",
+      "2. إزاحة رأسية لأسفل بمقدار وحدتين تعني طرح 2 من مخرجات الدالة.",
+      "3. المعادلة الجديدة هي $y = x^2 - 2$.",
+      "4. الاختيار الصحيح هو D."
+    ]
+  },
+  {
+    "id": "Q-TB2-033",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "The graph of $y = x^2$ is shifted 6 units to the right to a new position. Write the equation for the new graph.",
+    "options": [
+      "A) $y = (x + 6)^2$",
+      "B) $y = x^2 - 6$",
+      "C) $y = (x - 6)^2$",
+      "D) $y = x^2 + 6$"
+    ],
+    "answer": "C",
+    "hint": "الإزاحة الأفقية لليمين تؤثر داخل القوس مع $x$ بعكس الإشارة: $y = f(x - c)$.",
+    "steps": [
+      "1. الإزاحة لليمين بمقدار 6 وحدات تستبدل كل $x$ بـ $(x - 6)$.",
+      "2. تصبح المعادلة $y = (x - 6)^2$.",
+      "3. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TB2-040",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Use the laws of exponents to simplify: $7^4 \\cdot 7^2$",
+    "options": [
+      "A) $49^8$",
+      "B) $14^6$",
+      "C) $7^6$",
+      "D) $7^8$"
+    ],
+    "answer": "C",
+    "hint": "عند ضرب الأساسات المتشابهة بنجمع الأسس: $a^m \\cdot a^n = a^{m+n}$.",
+    "steps": [
+      "1. الأساس المشترك هو 7.",
+      "2. نجمع الأسين: $4 + 2 = 6$.",
+      "3. الناتج هو $7^6$. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TB2-044",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "State the domain and range of the function: $f(x) = 3^x - 2$",
+    "options": [
+      "A) Domain: $(-\\infty, 0) \\cup (0, \\infty)$, Range: $(-2, \\infty)$",
+      "B) Domain: $(-\\infty, \\infty)$, Range: $(-2, \\infty)$",
+      "C) Domain: $(-\\infty, \\infty)$, Range: $(-\\infty, \\infty)$",
+      "D) Domain: $(-\\infty, \\infty)$, Range: $[-2, \\infty)$"
+    ],
+    "answer": "B",
+    "hint": "مجال الدالة الأسية دائماً $\\mathbb{R}$، ومدى $3^x$ هو $(0, \\infty)$، ثم تطرح 2.",
+    "steps": [
+      "1. مجال الدالة الأسية هو كامل خط الأعداد الحقيقية $(-\\infty, \\infty)$.",
+      "2. المقدار $3^x > 0$ دائماً لجميع قيم $x$.",
+      "3. بطرح 2: $3^x - 2 > -2 \\implies \\text{Range} = (-2, \\infty)$.",
+      "4. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-047",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Express $\\ln(4.5)$ in terms of $\\ln 2$ and $\\ln 3$.",
+    "options": [
+      "A) $2\\ln 3 + \\ln 2$",
+      "B) $2\\ln 3 - \\ln 2$",
+      "C) $\\ln 3 - 2\\ln 2$",
+      "D) $\\frac{2\\ln 3}{\\ln 2}$"
+    ],
+    "answer": "B",
+    "hint": "حول العدد 4.5 لكسر اعتيادي: $4.5 = \\frac{9}{2} = \\frac{3^2}{2}$.",
+    "steps": [
+      "1. كتابة $4.5 = \\frac{9}{2}$.",
+      "2. تطبيق قانون قسمة اللوغاريتمات: $\\ln(4.5) = \\ln(\\frac{9}{2}) = \\ln 9 - \\ln 2$.",
+      "3. بما أن $9 = 3^2$: $\\ln 9 = \\ln(3^2) = 2\\ln 3$.",
+      "4. إذن $\\ln(4.5) = 2\\ln 3 - \\ln 2$. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-050",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Rewrite the expression as a single logarithm: $\\ln(x^2 - 4) - \\ln(x + 2)$",
+    "options": [
+      "A) $\\ln(x - 2)$",
+      "B) $\\ln(x + 2)$",
+      "C) $\\ln(x - 4)$",
+      "D) $\\frac{\\ln(x^2 - 4)}{\\ln(x + 2)}$"
+    ],
+    "answer": "A",
+    "hint": "طرح اللوغاريتمات يتحول للوغاريتم قسمة، ثم حلل البسط كفرق بين مربعين.",
+    "steps": [
+      "1. دمج الطرفين بالقسمة: $\\ln(x^2 - 4) - \\ln(x + 2) = \\ln\\left(\\frac{x^2 - 4}{x + 2}\\right)$.",
+      "2. تحليل البسط: $x^2 - 4 = (x - 2)(x + 2)$.",
+      "3. اختصار القوس المشترك: $\\frac{(x - 2)(x + 2)}{x + 2} = x - 2$.",
+      "4. الناتج هو $\\ln(x - 2)$. الاختيار الصحيح هو A."
+    ]
+  },
+  {
+    "id": "Q-TB2-052",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify the expression: $e^{-\\ln(x^6)}$",
+    "options": [
+      "A) $-x^6$",
+      "B) $x^{-6}$",
+      "C) $\\frac{1}{x^6}$",
+      "D) $-6x$"
+    ],
+    "answer": "C",
+    "hint": "ارفع الإشارة السالبة لتكون أساً لـ $x^6$ قبل استخدام قاعدة الحذف $e^{\\ln u} = u$.",
+    "steps": [
+      "1. تطبيق قانون القوة: $-\\ln(x^6) = \\ln\\left((x^6)^{-1}\\right) = \\ln\\left(\\frac{1}{x^6}\\right)$.",
+      "2. قاعدة الحذف: $e^{\\ln(1/x^6)} = \\frac{1}{x^6}$.",
+      "3. الاختيار الصحيح هو C (وهو مكافئ أيضاً لـ $x^{-6}$)."
+    ]
+  },
+  {
+    "id": "Q-TB2-061",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve the equation for $t$: $e^{2t} = 49$",
+    "options": [
+      "A) $t = \\frac{\\ln 49}{2}$",
+      "B) $t = \\frac{e^{49}}{2}$",
+      "C) $t = \\ln 7$",
+      "D) $t = \\ln 49$"
+    ],
+    "answer": "C",
+    "hint": "أثر بـ $\\ln$ على الطرفين وبسط الناتج باستخدام $49 = 7^2$.",
+    "steps": [
+      "1. أخذ اللوغاريتم الطبيعي: $\\ln(e^{2t}) = \\ln 49$.",
+      "2. باستخدام خاصية الحذف: $2t = \\ln(7^2) = 2\\ln 7$.",
+      "3. بالقسمة على 2: $t = \\ln 7$.",
+      "4. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TUT6-029",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve for $x$: $e^x(x^2 - 1) = 0$",
+    "options": [],
+    "answer": "$x \\in \\{-1, 1\\}$",
+    "hint": "الدالة الأسية $e^x$ موجبة قطوعاً ومستحيل تساوي صفر، إذن القوس التاني هو اللي بيساوي صفر.",
+    "steps": [
+      "1. حاصل ضرب مقدارين يساوي صفراً: إما $e^x = 0$ أو $x^2 - 1 = 0$.",
+      "2. $e^x > 0$ لجميع $x \\in \\mathbb{R}$ (لا توجد حلول من هذا الجزء).",
+      "3. $x^2 - 1 = 0 \\implies x^2 = 1 \\implies x = \\pm 1$.",
+      "4. مجموعة الحل هي $\\{-1, 1\\}$."
+    ]
+  },
+  {
+    "id": "Q-TUT6-036",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Solve the logarithmic equation for $x$: $\\ln x + \\ln(x - 1) = \\ln 2$",
+    "options": [],
+    "answer": "$x = 2$",
+    "hint": "اجمع اللوغاريتمات لضرب، وحل المعادلة التربيعية، واختبر شرط المجال $x > 1$.",
+    "steps": [
+      "1. شرط المجال: $x > 0$ و $x - 1 > 0 \\implies x > 1$.",
+      "2. دمج الطرف الأيسر: $\\ln\\big(x(x - 1)\\big) = \\ln 2$.",
+      "3. بمساواة المدخلات: $x(x - 1) = 2 \\implies x^2 - x - 2 = 0$.",
+      "4. التحليل: $(x - 2)(x + 1) = 0 \\implies x = 2$ أو $x = -1$.",
+      "5. الحل $x = -1$ مرفوض لخروجه عن المجال، والحل المقبول هو $x = 2$."
+    ]
+  },
+  {
+    "id": "Q-MOD07-001",
+    "module": "Module 7: Midterm Synthesis & Review",
+    "type": "written",
+    "source": "Lecture",
+    "question": "Simplify the compound fraction into a single rational expression: $E = \\frac{\\frac{5}{x} + 3}{2 - \\frac{1}{x}}$",
+    "options": [],
+    "answer": "$\\frac{3x + 5}{2x - 1}$",
+    "hint": "اضرب حدي الكسر الكبير (البسط والمقام) في $x$ للتخلص من المقامات البسيطة.",
+    "steps": [
+      "1. نضرب البسط والمقام في $x$ (بشرط $x \\ne 0$).",
+      "2. البسط: $x \\cdot (\\frac{5}{x} + 3) = 5 + 3x = 3x + 5$.",
+      "3. المقام: $x \\cdot (2 - \\frac{1}{x}) = 2x - 1$.",
+      "4. الكسر في أبسط صورة هو $\\frac{3x + 5}{2x - 1}$."
+    ]
+  },
+  {
+    "id": "Q-MOD07-002",
+    "module": "Module 7: Midterm Synthesis & Review",
+    "type": "written",
+    "source": "Lecture",
+    "question": "Find the equation of the line perpendicular to the horizontal line $y = 1$ and passing through the point $(0, -1)$.",
+    "options": [],
+    "answer": "$x = 0$ (the $y$-axis)",
+    "hint": "أي مستقيم عمودي على خط أفقي هو خط رأسي معادلته $x = \\text{constant}$.",
+    "steps": [
+      "1. المستقيم $y = 1$ هو خط أفقي تماماً موازٍ لمحور السينات.",
+      "2. الخط العمودي عليه يجب أن يكون خطاً رأسياً موازياً لمحور الصادات، وصيغته $x = k$.",
+      "3. بما أنه يمر بالنقطة $(0, -1)$، فإن الإحداثي السيني هو $x = 0$.",
+      "4. المعادلة النهائية هي $x = 0$ (وهو محور الصادات نفسه)."
+    ]
+  },
+  {
+    "id": "Q-MOD07-003",
+    "module": "Module 7: Midterm Synthesis & Review",
+    "type": "written",
+    "source": "Lecture",
+    "question": "Find the inverse function $f^{-1}(x)$ and state its domain for $f(x) = \\sqrt{x} - 3, \\quad x \\ge 0$.",
+    "options": [],
+    "answer": "$f^{-1}(x) = (x + 3)^2, \\quad x \\ge -3$",
+    "hint": "لا تنسَ أن مجال الدالة العكسية هو مدى الدالة الأصلية: $\\text{Domain}(f^{-1}) = \\text{Range}(f)$.",
+    "steps": [
+      "1. نحدد مدى $f(x)$: بما أن $\\sqrt{x} \\ge 0$ فإن $y = \\sqrt{x} - 3 \\ge -3 \\implies \\text{Range}(f) = [-3, \\infty)$.",
+      "2. نضع $y = \\sqrt{x} - 3 \\implies \\sqrt{x} = y + 3 \\implies x = (y + 3)^2$.",
+      "3. نبدل المتغيرات: $f^{-1}(x) = (x + 3)^2$.",
+      "4. نقيد المجال بالمدى الأصلي: $x \\ge -3$ (ضروري لكي تكون الدالة أحادية)."
+    ]
+  },
+  {
+    "id": "Q-TUT8-001",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the limit: $\\lim_{x \\to -1} \\frac{x^2 + x}{x^2 - x - 2}$",
+    "options": [],
+    "answer": "$\\frac{1}{3}$",
+    "hint": "التعويض المباشر يعطي $0/0$، حلل البسط والمقام واختصر العامل الصفري $(x + 1)$.",
+    "steps": [
+      "1. التعويض المباشر: $\\frac{(-1)^2 + (-1)}{(-1)^2 - (-1) - 2} = \\frac{0}{0}$ (صيغة عدم تعيين).",
+      "2. تحليل البسط بأخذ عامل مشترك: $x^2 + x = x(x + 1)$.",
+      "3. تحليل المقام: $x^2 - x - 2 = (x + 1)(x - 2)$.",
+      "4. اختصار $(x + 1)$: $\\lim_{x \\to -1} \\frac{x}{x - 2} = \\frac{-1}{-1 - 2} = \\frac{-1}{-3} = \\frac{1}{3}$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-002",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the limit: $\\lim_{x \\to 3} \\frac{3x - 9}{x^2 - 5x + 6}$",
+    "options": [],
+    "answer": "3",
+    "hint": "أخرج 3 عاملاً مشتركاً من البسط وحلل المقام لـ $(x - 3)(x - 2)$.",
+    "steps": [
+      "1. التعويض المباشر: $\\frac{3(3) - 9}{3^2 - 5(3) + 6} = \\frac{0}{0}$.",
+      "2. تحليل البسط: $3(x - 3)$.",
+      "3. تحليل المقام: $(x - 3)(x - 2)$.",
+      "4. اختصار $(x - 3)$: $\\lim_{x \\to 3} \\frac{3}{x - 2} = \\frac{3}{3 - 2} = 3$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-009",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the trigonometric limit: $\\lim_{x \\to 0} \\frac{\\sin x}{\\tan x}$",
+    "options": [],
+    "answer": "1",
+    "hint": "عوض عن $\\tan x$ بـ $\\frac{\\sin x}{\\cos x}$ واختصر الساين.",
+    "steps": [
+      "1. كتابة $\\tan x = \\frac{\\sin x}{\\cos x}$.",
+      "2. $\\frac{\\sin x}{\\tan x} = \\sin x \\cdot \\frac{\\cos x}{\\sin x} = \\cos x$.",
+      "3. بالتعويض المباشر عن $x = 0$: $\\lim_{x \\to 0} \\cos x = \\cos(0) = 1$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-013",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the radical limit by multiplying by the conjugate: $\\lim_{x \\to 0} \\frac{\\sqrt{x + 4} - 2}{x}$",
+    "options": [],
+    "answer": "$\\frac{1}{4}$",
+    "hint": "اضرب البسط والمقام في مرافق البسط وهو $(\\sqrt{x + 4} + 2)$.",
+    "steps": [
+      "1. التعويض المباشر يعطي $0/0$.",
+      "2. الضرب في المرافق: $\\lim_{x \\to 0} \\frac{(\\sqrt{x + 4} - 2)(\\sqrt{x + 4} + 2)}{x(\\sqrt{x + 4} + 2)}$.",
+      "3. تبسيط البسط: $(\\sqrt{x+4})^2 - 2^2 = x + 4 - 4 = x$.",
+      "4. اختصار $x$ في البسط مع $x$ في المقام: $\\lim_{x \\to 0} \\frac{1}{\\sqrt{x + 4} + 2} = \\frac{1}{\\sqrt{4} + 2} = \\frac{1}{4}$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-016",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the limit using the general power difference theorem or factoring: $\\lim_{x \\to 4} \\frac{x^3 - 64}{x - 4}$",
+    "options": [],
+    "answer": "48",
+    "hint": "لاحظ أن $64 = 4^3$، استخدم قاعدة الفرق بين مكعبين أو قانون الأسس $\\lim_{x\\to a}\\frac{x^m-a^m}{x^n-a^n} = \\frac{m}{n}a^{m-n}$.",
+    "steps": [
+      "1. طريقة التحليل: $x^3 - 64 = (x - 4)(x^2 + 4x + 16)$.",
+      "2. اختصار $(x - 4)$: $\\lim_{x \\to 4} (x^2 + 4x + 16) = 4^2 + 4(4) + 16 = 16 + 16 + 16 = 48$.",
+      "3. طريقة القانون: $\\frac{3}{1} \\cdot 4^{3-1} = 3 \\cdot 16 = 48$."
+    ]
+  },
+  {
+    "id": "Q-TUT9-021",
+    "module": "Module 9: Continuity, Infinite Limits & Asymptotes",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Investigate the continuity of the function at $x = 2$: $f(x) = \\begin{cases} 2x, & x < 2 \\\\ x^2, & x \\ge 2 \\end{cases}$",
+    "options": [],
+    "answer": "Continuous at $x = 2$",
+    "hint": "افحص الشروط الثلاثة: هل $f(2)$ معرّفة؟ وهل $\\text{LHL} = \\text{RHL}$؟ وهل النهاية تساوي القيمة؟",
+    "steps": [
+      "1. قيمة الدالة: $f(2) = (2)^2 = 4$ (معرفة).",
+      "2. النهاية اليسرى: $\\lim_{x \\to 2^-} (2x) = 2(2) = 4$.",
+      "3. النهاية اليمنى: $\\lim_{x \\to 2^+} (x^2) = (2)^2 = 4$.",
+      "4. النهاية الكلية موجودة وتساوي 4.",
+      "5. بما أن $\\lim_{x \\to 2} f(x) = f(2) = 4$، فالدالة متصلة تماماً عند $x = 2$."
+    ]
+  },
+  {
+    "id": "Q-TUT9-022",
+    "module": "Module 9: Continuity, Infinite Limits & Asymptotes",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Determine whether the function is continuous at $x = -1$ and justify your answer: $f(x) = \\begin{cases} x^2 + 1, & x < -1 \\\\ 3x + 1, & x \\ge -1 \\end{cases}$",
+    "options": [],
+    "answer": "Discontinuous at $x = -1$ (Jump Discontinuity)",
+    "hint": "احسب النهاية من اليمين والنهاية من اليسار عند $-1$.",
+    "steps": [
+      "1. قيمة الدالة: $f(-1) = 3(-1) + 1 = -2$ (معرفة).",
+      "2. النهاية اليسرى: $\\lim_{x \\to -1^-} (x^2 + 1) = (-1)^2 + 1 = 2$.",
+      "3. النهاية اليمنى: $\\lim_{x \\to -1^+} (3x + 1) = 3(-1) + 1 = -2$.",
+      "4. بما أن $\\text{LHL} \\ne \\text{RHL}$ ($2 \\ne -2$)، فإن النهاية الكلية غير موجودة (D.N.E).",
+      "5. الدالة غير متصلة عند $x = -1$ ونوع الانفصال قفزي (Jump Discontinuity)."
+    ]
+  },
+  {
+    "id": "Q-TUT9-025",
+    "module": "Module 9: Continuity, Infinite Limits & Asymptotes",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the horizontal asymptote of the rational function: $f(x) = \\frac{2x^2 + 3}{6x^2 - x + 1}$",
+    "options": [],
+    "answer": "Horizontal Asymptote: $y = \\frac{1}{3}$",
+    "hint": "درجة البسط تساوي درجة المقام، اقسم معامل أعلى قوة في البسط على معامل أعلى قوة في المقام.",
+    "steps": [
+      "1. نحسب النهاية عند اللانهاية: $\\lim_{x \\to \\infty} \\frac{2x^2 + 3}{6x^2 - x + 1}$.",
+      "2. بالقسمة على $x^2$: $\\lim_{x \\to \\infty} \\frac{2 + 3/x^2}{6 - 1/x + 1/x^2} = \\frac{2 + 0}{6 - 0 + 0} = \\frac{2}{6} = \\frac{1}{3}$.",
+      "3. خط التقارب الأفقي هو المستقيم $y = \\frac{1}{3}$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-001",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the derivative of the polynomial: $f(x) = x^2 - 3x + 10$",
+    "options": [],
+    "answer": "$f'(x) = 2x - 3$",
+    "hint": "طبق قاعدة القوة: مشتقة $x^n$ هي $n x^{n-1}$ ومشتقة الثابت صفر.",
+    "steps": [
+      "1. مشتقة $x^2$ هي $2x$.",
+      "2. مشتقة $-3x$ هي $-3$.",
+      "3. مشتقة الثابت 10 هي 0.",
+      "4. $f'(x) = 2x - 3$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-002",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find $f'(x)$ using the Product Rule: $f(x) = (x^2 - 1)(x^3 - 2x + 1)$",
+    "options": [],
+    "answer": "$f'(x) = 5x^4 - 9x^2 + 2x + 2$",
+    "hint": "قاعدة الضرب: مشتقة الأولى × الثانية + الأولى × مشتقة الثانية.",
+    "steps": [
+      "1. الأولى $u = x^2 - 1 \\implies u' = 2x$.",
+      "2. الثانية $v = x^3 - 2x + 1 \\implies v' = 3x^2 - 2$.",
+      "3. $f'(x) = 2x(x^3 - 2x + 1) + (x^2 - 1)(3x^2 - 2)$.",
+      "4. الفك والتبسيط: $(2x^4 - 4x^2 + 2x) + (3x^4 - 5x^2 + 2) = 5x^4 - 9x^2 + 2x + 2$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-005",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the derivative using the Chain Rule: $f(x) = \\sqrt{x^3 + 1}$",
+    "options": [],
+    "answer": "$f'(x) = \\frac{3x^2}{2\\sqrt{x^3 + 1}}$",
+    "hint": "مشتقة الجذر التربيعي السريعة: مشتقة ما تحت الجذر على ضعف الجذر.",
+    "steps": [
+      "1. الدالة ما تحت الجذر هي $g(x) = x^3 + 1$.",
+      "2. مشتقة ما تحت الجذر هي $g'(x) = 3x^2$.",
+      "3. تطبيق القاعدة: $f'(x) = \\frac{g'(x)}{2\\sqrt{g(x)}} = \\frac{3x^2}{2\\sqrt{x^3 + 1}}$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-007",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the equations of the tangent line and the normal line to the curve $f(x) = \\sqrt{x^2 + 16}$ at $x = 3$.",
+    "options": [],
+    "answer": "Tangent: $y = \\frac{3}{5}x + \\frac{16}{5}$, Normal: $y = -\\frac{5}{3}x + 10$",
+    "hint": "احسب $y_0 = f(3)$، ثم المشتقة للحصول على ميل المماس $m_T = f'(3)$، وميل العمودي $m_N = -1/m_T$.",
+    "steps": [
+      "1. نقطة التماس: $y_0 = \\sqrt{3^2 + 16} = \\sqrt{25} = 5 \\implies P(3, 5)$.",
+      "2. المشتقة: $f'(x) = \\frac{2x}{2\\sqrt{x^2 + 16}} = \\frac{x}{\\sqrt{x^2 + 16}}$.",
+      "3. ميل المماس: $m_T = f'(3) = \\frac{3}{5}$.",
+      "4. معادلة المماس: $y - 5 = \\frac{3}{5}(x - 3) \\implies y = \\frac{3}{5}x + \\frac{16}{5}$.",
+      "5. ميل العمودي: $m_N = -\\frac{5}{3}$.",
+      "6. معادلة العمودي: $y - 5 = -\\frac{5}{3}(x - 3) \\implies y = -\\frac{5}{3}x + 10$."
+    ]
+  },
+  {
+    "id": "Q-LEC10-009",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Lecture",
+    "question": "Find the derivative of the transcendental function: $f(x) = x^5 \\cos x$",
+    "options": [],
+    "answer": "$f'(x) = 5x^4 \\cos x - x^5 \\sin x$",
+    "hint": "طبق قاعدة حاصل الضرب مع مشتقة الكوزين وهي $-\\sin x$.",
+    "steps": [
+      "1. $f'(x) = (x^5)' \\cdot \\cos x + x^5 \\cdot (\\cos x)'$.",
+      "2. $(x^5)' = 5x^4$ و $(\\cos x)' = -\\sin x$.",
+      "3. $f'(x) = 5x^4 \\cos x - x^5 \\sin x$."
+    ]
+  },
+  {
+    "id": "Q-LEC10-010",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Lecture",
+    "question": "Find the derivative using the exponential chain rule: $f(x) = 3e^{x^2}$",
+    "options": [],
+    "answer": "$f'(x) = 6x e^{x^2}$",
+    "hint": "مشتقة $e^{u}$ هي $e^{u} \\cdot u'$.",
+    "steps": [
+      "1. الدالة في الأس هي $u = x^2 \\implies u' = 2x$.",
+      "2. المشتقة: $f'(x) = 3 \\cdot e^{x^2} \\cdot (2x) = 6x e^{x^2}$."
+    ]
+  },
+  {
+    "id": "Q-LEC10-011",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Lecture",
+    "question": "Find the derivative of the inverse trigonometric composite function: $f(x) = \\cos^{-1}(3x^2)$",
+    "options": [],
+    "answer": "$f'(x) = \\frac{-6x}{\\sqrt{1 - 9x^4}}$",
+    "hint": "مشتقة $\\cos^{-1}(u)$ هي $\\frac{-u'}{\\sqrt{1 - u^2}}$.",
+    "steps": [
+      "1. الزاوية $u = 3x^2 \\implies u' = 6x$.",
+      "2. مربع الزاوية: $u^2 = (3x^2)^2 = 9x^4$.",
+      "3. تطبيق القاعدة: $f'(x) = \\frac{-6x}{\\sqrt{1 - 9x^4}}$."
+    ]
+  },
+  {
+    "id": "Q-TB2-041",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Use the laws of exponents to simplify: $6^{-6} \\cdot 6^9$",
+    "options": [
+      "A) $36^{54}$",
+      "B) $36^3$",
+      "C) $6^3$",
+      "D) $6^{-54}$"
+    ],
+    "answer": "C",
+    "hint": "اجمع الأسس للأساس 6: $-6 + 9 = 3$.",
+    "steps": [
+      "1. الأساس مشترك هو 6.",
+      "2. جمع الأسس: $-6 + 9 = 3$.",
+      "3. الناتج هو $6^3$. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TB2-042",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify using laws of exponents: $\\frac{32^2}{8^2}$",
+    "options": [
+      "A) $4^4$",
+      "B) $4^2$",
+      "C) $\\frac{1}{4^2}$",
+      "D) 4"
+    ],
+    "answer": "B",
+    "hint": "بما أن الأس متساوي في البسط والمقام، ادمج القسمة داخل قوس واحد: $(\\frac{32}{8})^2$.",
+    "steps": [
+      "1. $\\frac{32^2}{8^2} = (\\frac{32}{8})^2$.",
+      "2. $\\frac{32}{8} = 4$.",
+      "3. الناتج هو $4^2 = 16$. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-043",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify: $(4^{-6})^{-4}$",
+    "options": [
+      "A) $4^{10}$",
+      "B) $4^{24}$",
+      "C) $\\frac{1}{4^{24}}$",
+      "D) $\\frac{1}{4^{10}}$"
+    ],
+    "answer": "B",
+    "hint": "قوة القوة بنضرب الأسس في بعض: $(-6) \\times (-4) = +24$.",
+    "steps": [
+      "1. نضرب الأس الداخلي في الأس الخارجي: $(-6) \\cdot (-4) = 24$.",
+      "2. الناتج هو $4^{24}$. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-045",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "State the domain and range of: $f(x) = e^x + 1$",
+    "options": [
+      "A) Domain: $(-\\infty, \\infty)$, Range: $[1, \\infty)$",
+      "B) Domain: $(-\\infty, \\infty)$, Range: $(1, \\infty)$",
+      "C) Domain: $(-\\infty, 0) \\cup (0, \\infty)$, Range: $(1, \\infty)$",
+      "D) Domain: $(-\\infty, \\infty)$, Range: $(-\\infty, \\infty)$"
+    ],
+    "answer": "B",
+    "hint": "مدى $e^x$ هو $(0, \\infty)$، وبإضافة 1 يصبح $(1, \\infty)$.",
+    "steps": [
+      "1. مجال الدالة الأسية هو $\\mathbb{R}$.",
+      "2. $e^x > 0 \\implies e^x + 1 > 1$.",
+      "3. المدى هو $(1, \\infty)$ بدون إغلاق القوس لأن $e^x \\ne 0$. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-048",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Rewrite using logarithmic properties: $\\ln(\\frac{x}{4})$",
+    "options": [
+      "A) $\\frac{\\ln x}{\\ln 4}$",
+      "B) $\\ln x + \\ln 4$",
+      "C) $\\ln x - \\ln 4$",
+      "D) $\\ln 4 - \\ln x$"
+    ],
+    "answer": "C",
+    "hint": "لوغاريتم القسمة هو طرح اللوغاريتمات.",
+    "steps": [
+      "1. $\\ln(\\frac{a}{b}) = \\ln a - \\ln b$.",
+      "2. $\\ln(\\frac{x}{4}) = \\ln x - \\ln 4$. الاختيار الصحيح هو C."
+    ]
+  },
+  {
+    "id": "Q-TB2-049",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify: $\\ln(x^5)$",
+    "options": [
+      "A) $(\\ln x)^5$",
+      "B) $5\\ln x$",
+      "C) $5 + \\ln x$",
+      "D) $e^5 \\ln x$"
+    ],
+    "answer": "B",
+    "hint": "الأس داخل اللوغاريتم ينزل كمعامل أمامي: $\\ln(u^n) = n\\ln u$.",
+    "steps": [
+      "1. تطبيق قاعدة القوة في اللوغاريتمات.",
+      "2. $\\ln(x^5) = 5\\ln x$. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-053",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify: $e^{\\ln x + \\ln y}$",
+    "options": [
+      "A) $x + y$",
+      "B) $xy$",
+      "C) $e^{xy}$",
+      "D) $\\frac{x}{y}$"
+    ],
+    "answer": "B",
+    "hint": "اجمع اللوغاريتمات في لوغاريتم حاصل ضرب أولاً: $\\ln x + \\ln y = \\ln(xy)$.",
+    "steps": [
+      "1. $\\ln x + \\ln y = \\ln(xy)$.",
+      "2. $e^{\\ln(xy)} = xy$. الاختيار الصحيح هو B."
+    ]
+  },
+  {
+    "id": "Q-TB2-055",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify: $\\ln(e^{5x})$",
+    "options": [
+      "A) $5x$",
+      "B) $5e^x$",
+      "C) $e^{5x}$",
+      "D) $x^5$"
+    ],
+    "answer": "A",
+    "hint": "قاعدة الحذف: $\\ln(e^u) = u$.",
+    "steps": [
+      "1. دالة اللوغاريتم الطبيعي هي المعكوس المباشر للدالة الأسية الطبيعية.",
+      "2. $\\ln(e^{5x}) = 5x$. الاختيار الصحيح هو A."
+    ]
+  },
+  {
+    "id": "Q-TB2-057",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Solve for the dependent variable $y$: $\\ln y = 6x + 2$",
+    "options": [
+      "A) $y = e^{6x + 2}$",
+      "B) $y = e^{6x} + 2$",
+      "C) $y = \\frac{6x + 2}{e}$",
+      "D) $y = \\ln(6x + 2)$"
+    ],
+    "answer": "A",
+    "hint": "ارفع الطرفين كأساس للعدد الطبيعي $e$.",
+    "steps": [
+      "1. $e^{\\ln y} = e^{6x + 2}$.",
+      "2. $y = e^{6x + 2}$. الاختيار الصحيح هو A."
+    ]
+  },
+  {
+    "id": "Q-TB2-062",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify the expression: $\\log_3(\\frac{1}{3})$",
+    "options": [
+      "A) 3",
+      "B) 0",
+      "C) 1",
+      "D) -1"
+    ],
+    "answer": "D",
+    "hint": "ما هو الأس الذي نرفع إليه الأساس 3 ليعطي $\\frac{1}{3} = 3^{-1}$؟",
+    "steps": [
+      "1. $\\frac{1}{3} = 3^{-1}$.",
+      "2. $\\log_3(3^{-1}) = -1$. الاختيار الصحيح هو D."
+    ]
+  },
+  {
+    "id": "Q-TB2-063",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify the expression: $\\log_9(\\frac{1}{81})$",
+    "options": [
+      "A) -2",
+      "B) 9",
+      "C) -9",
+      "D) 2"
+    ],
+    "answer": "A",
+    "hint": "لاحظ أن $81 = 9^2 \\implies \\frac{1}{81} = 9^{-2}$.",
+    "steps": [
+      "1. $\\frac{1}{81} = 9^{-2}$.",
+      "2. $\\log_9(9^{-2}) = -2$. الاختيار الصحيح هو A."
+    ]
+  },
+  {
+    "id": "Q-TB2-064",
+    "module": "Module 6: Exponents, Logarithms & Transformations",
+    "type": "mcq",
+    "source": "TestBank",
+    "question": "Simplify the expression: $\\log_{10}(10)$",
+    "options": [
+      "A) 0",
+      "B) -1",
+      "C) 10",
+      "D) 1"
+    ],
+    "answer": "D",
+    "hint": "لوغاريتم أي أساس لنفسه يساوي دائماً 1: $\\log_b b = 1$.",
+    "steps": [
+      "1. $10^1 = 10$.",
+      "2. $\\log_{10}(10) = 1$. الاختيار الصحيح هو D."
+    ]
+  },
+  {
+    "id": "Q-TUT8-005",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the limit: $\\lim_{x \\to 3} \\frac{x^2 - x - 6}{x - 3}$",
+    "options": [],
+    "answer": "5",
+    "hint": "حلل البسط إلى $(x - 3)(x + 2)$ ثم احذف العامل الصفري.",
+    "steps": [
+      "1. التعويض المباشر: $\\frac{3^2 - 3 - 6}{3 - 3} = \\frac{0}{0}$.",
+      "2. تحليل البسط: $(x - 3)(x + 2)$.",
+      "3. اختصار $(x - 3)$: $\\lim_{x \\to 3} (x + 2) = 3 + 2 = 5$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-008",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the limit: $\\lim_{x \\to 1} \\frac{x^3 - 1}{x^2 + 2x - 3}$",
+    "options": [],
+    "answer": "$\\frac{3}{4}$",
+    "hint": "حلل البسط كفرق بين مكعبين والمقام كمقدار ثلاثي.",
+    "steps": [
+      "1. التعويض المباشر يعطي $0/0$.",
+      "2. تحليل البسط: $x^3 - 1 = (x - 1)(x^2 + x + 1)$.",
+      "3. تحليل المقام: $x^2 + 2x - 3 = (x - 1)(x + 3)$.",
+      "4. اختصار $(x - 1)$: $\\lim_{x \\to 1} \\frac{x^2 + x + 1}{x + 3} = \\frac{1 + 1 + 1}{1 + 3} = \\frac{3}{4}$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-011",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the exponential limit: $\\lim_{x \\to 0} \\frac{x e^{-2x + 1}}{x^2 + x}$",
+    "options": [],
+    "answer": "$e$",
+    "hint": "أخرج $x$ عاملاً مشتركاً من المقام واختصرها مع $x$ في البسط.",
+    "steps": [
+      "1. التعويض المباشر يعطي $0/0$.",
+      "2. المقام: $x^2 + x = x(x + 1)$.",
+      "3. اختصار $x$: $\\lim_{x \\to 0} \\frac{e^{-2x + 1}}{x + 1}$.",
+      "4. التعويض المباشر بـ $x = 0$: $\\frac{e^1}{0 + 1} = e$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-012",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the trigonometric reciprocal limit: $\\lim_{x \\to 0} x^2 \\csc^2 x$",
+    "options": [],
+    "answer": "1",
+    "hint": "$\\csc x = \\frac{1}{\\sin x}$، إذن $x^2 \\csc^2 x = (\\frac{x}{\\sin x})^2$.",
+    "steps": [
+      "1. إعادة كتابة النهاية: $\\lim_{x \\to 0} \\left(\\frac{x}{\\sin x}\\right)^2$.",
+      "2. نعلم أن $\\lim_{x \\to 0} \\frac{x}{\\sin x} = 1$.",
+      "3. الناتج هو $(1)^2 = 1$."
+    ]
+  },
+  {
+    "id": "Q-TUT8-014",
+    "module": "Module 8: Limits & Indeterminate Forms",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Evaluate the limit: $\\lim_{x \\to 0} \\frac{2x}{3 - \\sqrt{x + 9}}$",
+    "options": [],
+    "answer": "-12",
+    "hint": "اضرب في مرافق المقام $(3 + \\sqrt{x + 9})$.",
+    "steps": [
+      "1. التعويض المباشر يعطي $0/0$.",
+      "2. الضرب في مرافق المقام: $\\lim_{x \\to 0} \\frac{2x(3 + \\sqrt{x + 9})}{(3 - \\sqrt{x + 9})(3 + \\sqrt{x + 9})}$.",
+      "3. تبسيط المقام: $9 - (x + 9) = -x$.",
+      "4. اختصار $x$: $\\lim_{x \\to 0} \\frac{2(3 + \\sqrt{x + 9})}{-1} = -2(3 + 3) = -12$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-003",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the derivative of $f(x) = \\frac{x^3 + 2x^2 - 1}{x}$.",
+    "options": [],
+    "answer": "$f'(x) = \\frac{2x^3 + 2x^2 + 1}{x^2}$",
+    "hint": "يمكنك توزيع البسط على المقام أولاً لتصبح $x^2 + 2x - x^{-1}$ ثم الاشتقاق مباشرة.",
+    "steps": [
+      "1. تبسيط الدالة بالقسمة حداً بحداً: $f(x) = x^2 + 2x - x^{-1}$.",
+      "2. اشتقاق كل حد بقاعدة القوة: $f'(x) = 2x + 2 - (-1)x^{-2} = 2x + 2 + \\frac{1}{x^2}$.",
+      "3. توحيد المقامات: $f'(x) = \\frac{2x^3 + 2x^2 + 1}{x^2}$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-004",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the derivative of $f(x) = \\frac{1}{(x^2 + 4)^3}$.",
+    "options": [],
+    "answer": "$f'(x) = \\frac{-6x}{(x^2 + 4)^4}$",
+    "hint": "ارفع المقام بأس سالب: $f(x) = (x^2 + 4)^{-3}$ وطبق قاعدة السلسلة.",
+    "steps": [
+      "1. $f(x) = (x^2 + 4)^{-3}$.",
+      "2. $f'(x) = -3(x^2 + 4)^{-4} \\cdot \\frac{d}{dx}(x^2 + 4) = -3(x^2 + 4)^{-4} \\cdot (2x)$.",
+      "3. $f'(x) = \\frac{-6x}{(x^2 + 4)^4}$."
+    ]
+  },
+  {
+    "id": "Q-TUT10-008",
+    "module": "Module 10: The Derivative & Tangent Lines",
+    "type": "written",
+    "source": "Tutorial",
+    "question": "Find the equations of the tangent line and the normal line to $f(x) = \\frac{6}{x^2 + 4}$ at $x = -2$.",
+    "options": [],
+    "answer": "Tangent: $y = \\frac{3}{8}x + \\frac{3}{2}$, Normal: $y = -\\frac{8}{3}x - \\frac{55}{12}$",
+    "hint": "احسب $y_0 = f(-2) = 6/8 = 3/4$، واشتق لإيجاد الميل $m_T = f'(-2)$.",
+    "steps": [
+      "1. نقطة التماس: $P(-2, 3/4)$.",
+      "2. المشتقة: $f'(x) = \\frac{-12x}{(x^2 + 4)^2}$.",
+      "3. ميل المماس: $m_T = f'(-2) = \\frac{-12(-2)}{((-2)^2 + 4)^2} = \\frac{24}{64} = \\frac{3}{8}$.",
+      "4. معادلة المماس: $y - 3/4 = \\frac{3}{8}(x + 2) \\implies y = \\frac{3}{8}x + \\frac{3}{2}$.",
+      "5. ميل العمودي: $m_N = -\\frac{8}{3}$.",
+      "6. معادلة العمودي: $y - 3/4 = -\\frac{8}{3}(x + 2) \\implies y = -\\frac{8}{3}x - \\frac{55}{12}$."
+    ]
+  }
+]
